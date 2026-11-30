@@ -50,7 +50,7 @@ FX = {'hero_dawn': 'dawn'}   # living art (assets/living/living.js) over these h
 THERO = {'hero_guides': 'guides', 'hero_dungeons': 'dungeons', 'hero_professions': 'professions', 'hero_faq': 'faq',
          'hero_news': 'news', 'hero_leveling': 'leveling', 'hero_classes': 'classes', 'hero_races': 'races',
          'hero_ukrainian': 'ukrainian', 'hero_requirements': None, 'hero_roster': 'roster',
-         'hero_bestrace': 'bestrace', 'hero_tierlist': 'tierlist', 'hero_night': None, 'hero_dusk': None}   # hero_night: the home night scene (Launch day); hero_dusk: Name reservation
+         'hero_bestrace': 'bestrace', 'hero_tierlist': 'tierlist', 'hero_night': None, 'hero_dusk': None, 'hero_day': None}   # hero_night: the home night scene (Launch day); hero_dusk: Name reservation; hero_day: What changed
 THERO_CUT = {'hero_bestrace': '.5', 'hero_tierlist': '.65'}   # phone cut other than .9 (tools/make_images.CUTS)
 THERO_W = (960, 1440, 1920, 2560)
 THERO_BIG = THERO_W + (3840,)   # the hero picture itself: 3440 and 4K screens take the 3840
@@ -435,7 +435,8 @@ def render_block(kind, data, lang, root, inner=False):
     if kind == 'raw':
         return L(data, lang)
     if kind == 'news':                                            # our notes from NEWS, newest first: heading + one line «what changes for you»
-        items = ''.join(f'<a class="nitem" href="{escape(n["url"])}" target="_blank" rel="noopener"' + (f' data-cls="{n["cls"]}"' if n.get('cls') else '') + '>'
+        items = ''.join((f'<a class="nitem" href="{root}{n["page"]}"' if n.get('page') else f'<a class="nitem" href="{escape(n["url"])}" target="_blank" rel="noopener"')   # 'page': a note about our own page
+                        + (f' data-cls="{n["cls"]}"' if n.get('cls') else '') + '>'
                         f'<time datetime="{n["date"]}">{".".join(reversed(n["date"].split("-")))}</time>'
                         f'<b>{E(n["title"], lang)}</b><p>{E(n.get("so") or n["text"], lang)}</p></a>'   # the full text is the source behind the link
                         for n in sorted(NEWS, key=lambda n: n['date'], reverse=True))
@@ -593,7 +594,7 @@ def guide_tiles(guides):
     return [{'t': x['title'], 'd': x['tile'], 'href': f'guides/{x["slug"]}/', 'art': x.get('tile_art') or x.get('hero') or x['art']} for x in guides]
 
 
-PINNED = ('launch-checklist', 'launch-day')   # «Other guides»: the two launch pages first, then the guides after this one
+PINNED = ('changes', 'launch-day', 'launch-checklist')   # «Other guides»: what changed and the launch pages first, then the guides after this one
 
 
 def more_order(others, slug):
@@ -624,11 +625,12 @@ def hub_body(lang, root):
     at = next((i for i, x in enumerate(tiles) if x['href'] == 'guides/leveling/'), -1) + 1
     tiles[at:at] = [CLASS_HUB_TILE, BUILDS_HUB_TILE]   # «Builds by class» leads to /guides/builds/
     tiles += section_tiles() + SITE_TILES[1:]
-    for href in ('guides/launch-day/', 'guides/launch-checklist/'):   # «Day 1» and «Launch day» head the page as two banners: the other 16 fill whole rows
+    for href in ('guides/launch-day/', 'guides/changes/'):   # «What changed» and «Launch day» head the page as two banners
         top = next((i for i, x in enumerate(tiles) if x['href'] == href), None)
         if top is not None:
             tiles.insert(0, dict(tiles.pop(top), wide=True))
-    return '', f'<section class="gsec bare" id="all">{render_block("tiles", tiles, lang, root)}</section>'
+    # the hub grid: 4 columns from 1100 px, the two banners share the first row, the last row is filled by guide.src.html (.hubt)
+    return '', f'<section class="gsec bare" id="all"><div class="ttiles gtiles hubt">{tile_links(tiles, lang, root)}</div></section>'
 
 
 JS = {}   # slug -> JS живой части; наполняется в задачах 3, 5, 7, 8, 9

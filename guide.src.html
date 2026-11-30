@@ -114,6 +114,14 @@
 .gtiles > .wide:has(+ .wide), .gtiles > .wide + .wide { min-height: 200px; }
 @media (min-width: 1100px) { .gtiles > .wide:has(+ .wide), .gtiles > .wide + .wide { grid-column: span 2; min-height: 250px; } }
 @media (min-width: 2200px) { .gtiles > .wide:has(+ .wide), .gtiles > .wide + .wide { min-height: 320px; } }
+/* /guides/ (build_guides.hub_body): 4 columns from 1100 px whatever the count; two banners make the first row, tiles start each
+   row at child 4n+3, and the last tiles widen to close the last row (5 left: 2+1+1 / 2+2; 2 left: 2+2; 3 left: 2+1+1) */
+@media (min-width: 1100px) {
+  .gtiles.hubt { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .hubt:has(> .ttile:last-child:nth-child(4n+3)) > .ttile:is(:nth-last-child(5), :nth-last-child(2), :last-child),
+  .hubt > .ttile:nth-last-child(2):nth-child(4n+3), .hubt > .ttile:last-child:nth-child(4n+4),
+  .hubt > .ttile:nth-last-child(3):nth-child(4n+3) { grid-column: span 2; }
+}
 /* titles and captions on one line across a row: two lines kept for each, the caption cut after two */
 @media (min-width: 720px) {
   .gtiles .ttile b { min-height: 2.4em; display: flex; align-items: flex-end; }
