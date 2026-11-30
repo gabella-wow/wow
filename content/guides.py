@@ -289,7 +289,7 @@ GUIDES.append({
                          'There are three packs: the Skyborne Heroic Pack, the Epic Pack with 30 days of game time, and the Warcraft Forever Collection, on sale until 11.01.2027. Prices differ by region: check the Battle.net shop. A pack is only needed for the Skyborne race: the other eight races and all nine classes do not need to be bought.',
                          'Наборів три: Skyborne Heroic Pack, Epic Pack з 30 днями ігрового часу і Warcraft Forever Collection, що продається до 11.01.2027. Ціна своя в кожному регіоні: дивіться магазин Battle.net. Набір потрібен лише заради раси Скайборн: решту восьми рас і всі дев’ять класів докуповувати не потрібно.')]},
                 {'id': 'reserve', 'q': t('Когда занимать имя?', 'When can I reserve a name?', 'Коли бронювати ім’я?'),
-                 'a': [t('Ранний резерв для владельцев Heroic, Epic и Collection шёл с 27.10 по 03.11 и закончился. Теперь имя занимают при создании персонажа.',
+                 'a': [t('Ранний резерв для владельцев Heroic, Epic и Collection шёл с 27.10 по 03.11 и закончился. Теперь занять имя можно при создании персонажа.',
                          'Early reservation for Heroic, Epic and Collection owners ran from 27.10 to 03.11 and has ended. Now you claim a name when you create a character.',
                          'Ранній резерв для власників Heroic, Epic і Collection тривав з 27.10 по 03.11 і закінчився. Тепер ім’я займають під час створення персонажа.')]},
                 {'id': 'surname', 'q': t('Зачем фамилия и можно ли взять то же имя, что у друга?', 'Why a surname, and can two people share a name?', 'Навіщо прізвище і чи можна взяти те саме ім’я, що в друга?'),
