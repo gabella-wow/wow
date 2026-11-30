@@ -1,5 +1,5 @@
 {
- "version": "553883c07637",
+ "version": "a8a25805c1b3",
  "dungeons": [
   {
    "key": "ragefire_chasm",
@@ -310,8 +310,8 @@
    "verified": false
   },
   {
-   "key": "alcaz_island_prison",
-   "en": "Alcaz Island Prison",
+   "key": "alcaz_prison",
+   "en": "Alcaz Prison",
    "ru": null,
    "min": 48,
    "max": 53,
