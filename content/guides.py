@@ -3563,7 +3563,7 @@ CALC_PLATE = {
 GUIDES.append({
     'slug': 'builds', 'art': 'paladin', 'hub': False, 'footer': True,
     'title': spec_builds.BUILDS_TITLE, 'lead': spec_builds.BUILDS_LEAD, 'tile': spec_builds.BUILDS_TILE,
-    'pills': [spec_builds.BETA, t('9 классов, 27 спеков', '9 classes, 27 specs', '9 класів, 27 спеціалізацій'), spec_builds.LATER],
+    'pills': [spec_builds.BETA, t('9 классов, 27 спеков', '9 classes, 27 specs', '9 класів, 27 спеціалізацій')],
     'sources': [('Wowhead: Forever Talent Calculator', 'https://www.wowhead.com/forever/talent-calc'),
                 ('Wowhead: Forever Class Guides', 'https://www.wowhead.com/forever/guides/classes')]
                + [x for g in spec_builds.SPEC_BUILDS for x in g['sources'] if x[0].startswith('Icy Veins') and x[0].endswith('Talent Calculator')],
