@@ -309,17 +309,17 @@ GUIDES.append({
                          'No: you can only group within one mode. Modes at launch: Normal, PvP, RP and RP-PvP, Hardcore comes later. In PvP an account can have only one faction.',
                          'Ні: групуватися можна лише в межах одного режиму. Режими на старті: звичайний, PvP, RP і RP-PvP, Hardcore запустять пізніше. У PvP на акаунті може бути лише одна фракція.')]},
                 {'id': 'group-choice', 'q': t('Какой регион, режим и фракцию выбрать, чтобы играть с друзьями?', 'Which region, mode and faction should we pick to play with friends?', 'Який регіон, режим і фракцію обрати, щоб грати з друзями?'),
-                 'a': [t('Одни и те же на всех. Регионы разделены, межрегиональной игры нет, поэтому берите регион с лучшим пингом для большинства. Группа собирается только внутри одного режима, а Альянс и Орда не встают в одну группу ни в каком режиме. В PvP на аккаунте одна фракция, так что договоритесь о ней до создания персонажей на старте 05.11.',
-                         'The same for everyone. Regions are separate and there is no cross-region play, so pick the region with the best ping for most of you. Groups form only within one mode, and Alliance and Horde cannot group in any mode. In PvP an account has only one faction, so agree on it before you create characters at launch.',
-                         'Однакові для всіх. Регіони розділені, міжрегіональної гри немає, тож беріть регіон із найкращим пінгом для більшості. Група збирається лише в межах одного режиму, а Альянс і Орда не стають в одну групу в жодному режимі. У PvP на акаунті одна фракція, тож домовтеся про неї до створення персонажів на старті 05.11.')]},
+                 'a': [t('Одни и те же на всех. Регионы разделены, межрегиональной игры нет, поэтому берите регион с лучшим пингом для большинства. Группа собирается только внутри одного режима, а Альянс и Орда не встают в одну группу ни в каком режиме. В PvP на аккаунте одна фракция, так что договоритесь о ней до создания персонажей.',
+                         'The same for everyone. Regions are separate and there is no cross-region play, so pick the region with the best ping for most of you. Groups form only within one mode, and Alliance and Horde cannot group in any mode. In PvP an account has only one faction, so agree on it before you create characters.',
+                         'Однакові для всіх. Регіони розділені, міжрегіональної гри немає, тож беріть регіон із найкращим пінгом для більшості. Група збирається лише в межах одного режиму, а Альянс і Орда не стають в одну групу в жодному режимі. У PvP на акаунті одна фракція, тож домовтеся про неї до створення персонажів.')]},
                 {'id': 'servers', 'q': t('Какие серверы и есть ли русские?', 'Which servers are there, and are there language servers?', 'Які сервери і чи є окремі мовні?'),
                  'a': [t('Реалмов нет: в каждом регионе по одному серверу на режим (обычный, PvP, RP, RP-PvP), игроков разводят слои. Регионы: Америка и Океания, Европа, Корея, Тайвань. Отдельных русских серверов нет, русский язык выбирают в настройках клиента.',
                          'There are no realms: each region has one server per mode (Normal, PvP, RP, RP-PvP), and layers split the players. Regions: Americas and Oceania, Europe, Korea, Taiwan. There are no separate language servers: the language is set in the client.',
                          'Реалмів немає: у кожному регіоні по одному серверу на режим (звичайний, PvP, RP, RP-PvP), гравців розводять шари. Регіони: Америка й Океанія, Європа, Корея, Тайвань. Окремих мовних серверів немає, мову обирають у налаштуваннях клієнта.')]},
                 {'id': 'where', 'q': t('Где найти группу?', 'Where do I find a group?', 'Де знайти групу?'),
-                 'a': [t('На сайте и в Discord. Соберите группу в конструкторе и поделитесь ссылкой. На Discord-сервере Gabella собирают группы на старт 05.11 и договариваются о регионе, режиме и фракции.',
-                         'On this site and on Discord. Build a party in the group builder and share the link. On the Gabella Discord server groups form for the Nov 4–5 launch, and players agree on region, mode and faction.',
-                         'На сайті та в Discord. Зберіть групу в конструкторі й поділіться посиланням. На Discord-сервері Gabella збирають групи на старт 05.11 і домовляються про регіон, режим і фракцію.')],
+                 'a': [t('На сайте и в Discord. Соберите группу в конструкторе и поделитесь ссылкой. На Discord-сервере Gabella собирают группы и договариваются о регионе, режиме и фракции.',
+                         'On this site and on Discord. Build a party in the group builder and share the link. On the Gabella Discord server groups form and players agree on region, mode and faction.',
+                         'На сайті та в Discord. Зберіть групу в конструкторі й поділіться посиланням. На Discord-сервері Gabella збирають групи й домовляються про регіон, режим і фракцію.')],
                  'link': (t('Discord Gabella', 'Gabella Discord', 'Discord Gabella'), DISCORD_AT['faq'])},
                 {'id': 'profile', 'q': t('Что такое ранг и рамки в профиле?', 'What are rank and frames in the profile?', 'Що таке ранг і рамки в профілі?'),
                  'a': [t('Это ваш профиль на сайте, к самой игре он не относится.',
@@ -593,7 +593,7 @@ GUIDES.append({
 # ---------- Прокачка 1–60 (переехали #legacy и #camp главной) ----------
 
 KIT = {'id': 'kit', 'title': t('Что взять и сделать при прокачке', 'What to take and make while leveling', 'Що взяти й зробити на прокачуванні'), 'blocks': [
-            ('text', [t('Здесь то, что игрок делает сам: еда, бинты, зелья, масла и зачарования. Данные беты до 30 уровня (Wowhead, 4–26 октября 2026); рецепты для 31–60 уровней станут известны после старта, где данных нет, так и написано.', 'What a player can make alone: food, bandages, potions, oils and enchants. The data comes from the beta up to level 30 (Wowhead, Oct 4–26, 2026); recipes for levels 31–60 will be known after launch, and where there is no data we say so.', 'Те, що гравець робить сам: їжа, бинти, зілля, олії та зачарування. Дані бети до 30 рівня (Wowhead, 4–26 жовтня 2026); рецепти для рівнів 31–60 стануть відомі після старту, де даних немає, так і написано.')]),
+            ('text', [t('Здесь то, что игрок делает сам: еда, бинты, зелья, масла и зачарования. Данные беты до 30 уровня (Wowhead, 4–26 октября 2026); рецептов для 31–60 уровней здесь пока нет; где данных нет, так и написано.', 'What a player can make alone: food, bandages, potions, oils and enchants. The data comes from the beta up to level 30 (Wowhead, Oct 4–26, 2026); recipes for levels 31–60 are not here yet, and where there is no data we say so.', 'Те, що гравець робить сам: їжа, бинти, зілля, олії та зачарування. Дані бети до 30 рівня (Wowhead, 4–26 жовтня 2026); рецептів для рівнів 31–60 тут поки немає; де даних немає, так і написано.')]),
             ('text', [t('Цена — наша оценка по материалам: «дёшево», если они падают с врагов или продаются торговцем, «средне», если нужны травы, руда или Merchant’s Favor. Цен на аукционе до старта нет.', 'Price is our estimate from the materials: “cheap” if they drop from enemies or a vendor sells them, “medium” if you need herbs, ore or Merchant’s Favor. There are no auction prices before launch.', 'Ціна — наша оцінка за матеріалами: «дешево», якщо вони падають з ворогів або їх продає торговець, «середньо», якщо потрібні трави, руда чи Merchant’s Favor. Цін на аукціоні до старту немає.')]),
             ('tabs', [
                 {'id': 'food', 't': t('Еда', 'Food', 'Їжа'), 'blocks': [('text', [t('Кулинария — вспомогательная профессия, основное место не занимает. Любая готовая еда даёт Well Fed XP Boost: +5% опыта за убийства на 15 минут (за задания нет). Варить нужно у огня: у своего костра или у очага в трактире. Приправы Mild Spices и Soothing Spices продают торговцы в городах.', 'Cooking is a secondary profession and takes no primary slot. Cooked food gives Well Fed XP Boost: +5% experience from kills for 15 minutes (not from quests). You cook at a fire: your own campfire or an inn hearth. Mild Spices and Soothing Spices are sold by vendors in cities.', 'Кулінарія — допоміжна професія, основний слот не займає. Будь-яка готова їжа дає Well Fed XP Boost: +5% досвіду за вбивства на 15 хвилин (за завдання ні). Варити треба біля вогню: біля власного вогнища чи каміна в таверні. Приправи Mild Spices і Soothing Spices продають торговці в містах.')]),
@@ -705,7 +705,7 @@ KIT = {'id': 'kit', 'title': t('Что взять и сделать при пр�
                 ['Gnomeregan', 'Acidic Walkers, Spidertank Oilrag'],
                 ['Scarlet Monastery: Graveyard', 'Bloodmage Mantle']]}),
                 ('text', [t('Комплекты Silky и Azure Silk усиливают только урон Льда, и носить их может лишь сам портной. Предметы других спеков мы добавим поимённо после проверки в игре.', 'The Silky and Azure Silk pieces boost only Frost damage, and only the tailor who made them can wear them. We will add the items of other specs by name after checking in the game.', 'Комплекти Silky та Azure Silk підсилюють лише шкоду Криги, і носити їх може лише сам кравець. Предмети інших спеків ми додамо поіменно після перевірки в грі.')])]}]),
-            ('tip', t('Кулинарию и Первую помощь стоит взять каждому: основные места они не занимают, а учителя стоят в столицах и городках у стартовых зон. Всё до 30 уровня сверено с бетой, остальное сверим после старта.', 'Everyone should take Cooking and First Aid: they use no primary slots, and trainers stand in capitals and in towns near the starting zones. Everything up to level 30 is checked against the beta; the rest we will check after launch.', 'Кулінарію та Першу допомогу варто взяти кожному: основні слоти вони не займають, а вчителі стоять у столицях і містечках біля стартових зон. Усе до 30 рівня звірено з бетою, решту звіримо після старту.')),
+            ('tip', t('Кулинарию и Первую помощь стоит взять каждому: основные места они не занимают, а учителя стоят в столицах и городках у стартовых зон. Всё до 30 уровня сверено с бетой, остальное с игрой пока не сверено.', 'Everyone should take Cooking and First Aid: they use no primary slots, and trainers stand in capitals and in towns near the starting zones. Everything up to level 30 is checked against the beta; the rest is not yet checked against the game.', 'Кулінарію та Першу допомогу варто взяти кожному: основні слоти вони не займають, а вчителі стоять у столицях і містечках біля стартових зон. Усе до 30 рівня звірено з бетою, решту з грою поки не звірено.')),
         ]}
 
 GUIDES.append({
@@ -754,9 +754,9 @@ GUIDES.append({
                         'Your race’s starting zone quests up to level 10, then the route below. Talents unlock at level 10.',
                         'Завдання стартової зони своєї раси до 10 рівня, далі — маршрут нижче. Таланти відкриваються на 10 рівні.')},
                 {'t': t('Кулинария сразу', 'Cooking right away', 'Кулінарія одразу'),
-                 'd': t('Костёр по Кулинарии становится лагерем: по Warcraft Tavern 140 навыка дают 5 мест, 220 — 10 (по Icy Veins 90 и 200, уточним на старте). Готовая еда даёт +5% опыта за врагов.',
-                        'A Cooking campfire becomes a camp: per Warcraft Tavern, 140 skill gives 5 slots and 220 gives 10 (per Icy Veins 90 and 200; we’ll confirm at launch). Cooked food gives +5% experience from enemies.',
-                        'Вогнище з Кулінарії стає табором: за Warcraft Tavern 140 навички дають 5 місць, 220 — 10 (за Icy Veins 90 і 200, уточнимо на старті). Готова їжа дає +5% досвіду за ворогів.')},
+                 'd': t('Костёр по Кулинарии становится лагерем: по Warcraft Tavern 140 навыка дают 5 мест, 220 — 10 (по Icy Veins 90 и 200, источники расходятся). Готовая еда даёт +5% опыта за врагов.',
+                        'A Cooking campfire becomes a camp: per Warcraft Tavern, 140 skill gives 5 slots and 220 gives 10 (per Icy Veins 90 and 200; sources differ). Cooked food gives +5% experience from enemies.',
+                        'Вогнище з Кулінарії стає табором: за Warcraft Tavern 140 навички дають 5 місць, 220 — 10 (за Icy Veins 90 і 200, джерела розходяться). Готова їжа дає +5% досвіду за ворогів.')},
                 {'t': t('Две профессии', 'Two professions', 'Дві професії'),
                  'd': t('Травничество, Горное дело и Снятие шкур кормят деньгами и ставят свои объекты в лагере. Пары под класс — в гайде по профессиям.',
                         'Herbalism, Mining and Skinning bring in money and place their own camp objects. Pairs for your class are in the professions guide.',
@@ -898,9 +898,9 @@ GUIDES.append({
                         'The campfire is single-use: it takes a few seconds to build, burns for about 10 minutes, with a 5 minute cooldown to place.',
                         'Вогнище одноразове: будується кілька секунд, горить близько 10 хвилин, відновлення на встановлення 5 хвилин.')},
                 {'t': t('Места', 'Slots', 'Місця'),
-                 'd': t('Для базового костра на 3 объекта нужна выученная Кулинария, прокачивать навык не обязательно. По Warcraft Tavern Кулинария 140 даёт 5 мест, 220 — 10 (по Icy Veins 90 и 200, уточним на старте).',
-                        'A basic campfire with 3 objects needs the Cooking profession learned, but you don’t have to level the skill. Per Warcraft Tavern, Cooking 140 gives 5 slots and 220 gives 10 (per Icy Veins 90 and 200; we’ll confirm at launch).',
-                        'Для базового вогнища на 3 об’єкти потрібна вивчена Кулінарія, прокачувати навичку не обов’язково. За Warcraft Tavern Кулінарія 140 дає 5 слотів, 220 дає 10 (за Icy Veins 90 і 200, уточнимо на старті).')},
+                 'd': t('Для базового костра на 3 объекта нужна выученная Кулинария, прокачивать навык не обязательно. По Warcraft Tavern Кулинария 140 даёт 5 мест, 220 — 10 (по Icy Veins 90 и 200, источники расходятся).',
+                        'A basic campfire with 3 objects needs the Cooking profession learned, but you don’t have to level the skill. Per Warcraft Tavern, Cooking 140 gives 5 slots and 220 gives 10 (per Icy Veins 90 and 200; sources differ).',
+                        'Для базового вогнища на 3 об’єкти потрібна вивчена Кулінарія, прокачувати навичку не обов’язково. За Warcraft Tavern Кулінарія 140 дає 5 слотів, 220 дає 10 (за Icy Veins 90 і 200, джерела розходяться).')},
                 {'t': t('Общий лагерь', 'Shared camp', 'Спільний табір'),
                  'd': t('Каждый персонаж ставит один объект, откат на объект 1 час. Вместе делают общий лагерь.',
                         'Each character places one object, with a 1 hour cooldown per object. Together you make a shared camp.',
@@ -1086,9 +1086,9 @@ GUIDES.append({
                 [t('Умелец', 'Expert', 'Expert'), '20', '225'],
                 [t('Искусник', 'Artisan', 'Artisan'), '35', '300'],
             ]}),
-            ('text', [t('Уровни персонажа для Умельца и Искусника даны по Warcraft Tavern. Для сбора Icy Veins пишет 10 и 25: источники расходятся, уточним на старте.',
-                        'Character levels for Expert and Artisan follow Warcraft Tavern. For gathering, Icy Veins gives 10 and 25: sources differ, we will confirm at launch.',
-                        'Рівні персонажа для Expert і Artisan за Warcraft Tavern. Для збирання Icy Veins пише 10 і 25: джерела розходяться, уточнимо на старті.')]),
+            ('text', [t('Уровни персонажа для Умельца и Искусника даны по Warcraft Tavern. Для сбора Icy Veins пишет 10 и 25: источники расходятся.',
+                        'Character levels for Expert and Artisan follow Warcraft Tavern. For gathering, Icy Veins gives 10 and 25: sources differ.',
+                        'Рівні персонажа для Expert і Artisan за Warcraft Tavern. Для збирання Icy Veins пише 10 і 25: джерела розходяться.')]),
             ('steps', [
                 {'t': t('Первое задание', 'First quest', 'Перше завдання'),
                  'd': t('Стартовое задание предлагает Горное дело, Снятие шкур или Травничество, учит профессии и сразу даёт 2 очка навыка.',
@@ -1146,7 +1146,7 @@ GUIDES.append({
 })
 
 
-# ---------- Транспорт: корабли, дирижабли, порталы, полёты (только источники по Forever; чего нет — «сверим после старта») ----------
+# ---------- Транспорт: корабли, дирижабли, порталы, полёты (только источники по Forever; чего нет — честная пометка без даты) ----------
 
 TR_HEAD = [t('Откуда ↔ куда', 'From ↔ to', 'Звідки ↔ куди'), t('Транспорт и посадка', 'Transport and boarding', 'Транспорт і посадка'),
            t('Источник', 'Source', 'Джерело')]
@@ -1223,9 +1223,9 @@ GUIDES.append({
                 [t('Steamwheedle Port ↔ Powderfuse Port', 'Steamwheedle Port ↔ Powderfuse Port', 'Steamwheedle Port ↔ Powderfuse Port'),
                  t('Корабль из [[Танариса|Tanaris]] в новую зону Riverglades. Новое в Forever.', 'A boat from Tanaris to the new Riverglades zone. New in Forever.', 'Корабель із Tanaris до нової зони Riverglades. Нове у Forever.'), 'Method, BlizzCon'],
             ]}),
-            ('text', [t('Лифты есть в планировщике маршрутов Wowhead, но их список для Forever никто не публиковал: сверим после старта.',
-                        'Lifts are part of the Wowhead route planner, but nobody has published a list of them for Forever: to be confirmed after launch.',
-                        'Ліфти є в планувальнику маршрутів Wowhead, але їхній список для Forever ніхто не публікував: звіримо після старту.')]),
+            ('text', [t('Лифты есть в планировщике маршрутов Wowhead, но их список для Forever никто не публиковал.',
+                        'Lifts are part of the Wowhead route planner, but nobody has published a list of them for Forever.',
+                        'Ліфти є в планувальнику маршрутів Wowhead, але їхній список для Forever ніхто не публікував.')]),
         ]},
         {'id': 'start', 'title': t('Из стартовой зоны к друзьям', 'From your starting zone to your friends', 'Зі стартової зони до друзів'), 'blocks': [
             ('text', [t('Начать можно в любой стартовой зоне своей фракции. Дорога между ними занимает 10–25 минут, по Method.',
@@ -1264,9 +1264,9 @@ GUIDES.append({
                 {'t': 'Frequent Flier',
                  'd': t('Перк Legacy: перелёты дешевле и быстрее.', 'A Legacy perk: flights are cheaper and faster.', 'Перк Legacy: перельоти дешевші та швидші.')},
             ]),
-            ('text', [t('Точки полёта на 1–30 уровне. Blizzard и крупные гайды список для Forever не публиковали, ниже точки по Classic в зонах прокачки: сверим после старта.',
-                        'Flight points for levels 1–30. Neither Blizzard nor the big guide sites have published a Forever list, so below are the Classic points in the leveling zones: to be confirmed after launch.',
-                        'Точки польоту на 1–30 рівні. Blizzard і великі гайди список для Forever не публікували, нижче точки за Classic у зонах прокачування: звіримо після старту.')]),
+            ('text', [t('Точки полёта на 1–30 уровне. Blizzard и крупные гайды список для Forever не публиковали, ниже точки по Classic в зонах прокачки, с игрой не сверены.',
+                        'Flight points for levels 1–30. Neither Blizzard nor the big guide sites have published a Forever list, so below are the Classic points in the leveling zones, not yet checked against the game.',
+                        'Точки польоту на 1–30 рівні. Blizzard і великі гайди список для Forever не публікували, нижче точки за Classic у зонах прокачування, з грою не звірені.')]),
             ('table', {'head': [t('Уровни', 'Levels', 'Рівні'), t('Альянс', 'Alliance', 'Альянс'), t('Орда', 'Horde', 'Орда')], 'rows': [
                 [t('Столицы', 'Capitals', 'Столиці'), t('Stormwind City, Ironforge, Rut’theran Village', 'Stormwind City, Ironforge, Rut’theran Village', 'Stormwind City, Ironforge, Rut’theran Village'),
                  t('Orgrimmar, Thunder Bluff, Undercity', 'Orgrimmar, Thunder Bluff, Undercity', 'Orgrimmar, Thunder Bluff, Undercity')],
@@ -1279,7 +1279,7 @@ GUIDES.append({
         {'id': 'time', 'title': t('Сколько ехать и как быстрее', 'Travel time and moving faster', 'Скільки їхати й як швидше'), 'blocks': [
             ('table', {'head': [t('Что', 'What', 'Що'), t('Что известно', 'What is known', 'Що відомо')], 'rows': [
                 [t('Между стартовыми зонами', 'Between starting zones', 'Між стартовими зонами'), t('10–25 минут (Method)', '10–25 minutes (Method)', '10–25 хвилин (Method)')],
-                [t('Корабль или дирижабль', 'A boat or a zeppelin', 'Корабель або дирижабль'), t('Время в пути и интервал рейсов не опубликованы: сверим после старта.', 'Crossing time and sailing interval are not published: to be confirmed after launch.', 'Час у дорозі й інтервал рейсів не опубліковано: звіримо після старту.')],
+                [t('Корабль или дирижабль', 'A boat or a zeppelin', 'Корабель або дирижабль'), t('Время в пути и интервал рейсов не опубликованы.', 'Crossing time and sailing interval are not published.', 'Час у дорозі й інтервал рейсів не опубліковано.')],
                 [t('Ездовое животное', 'Mount', 'Їздова тварина'), t('С 40 уровня, +60% к скорости: обучение 100 золотых, ездовое 20 (Warcraft Tavern)', 'From level 40, +60% speed: training costs 100 gold, the mount 20 (Warcraft Tavern)', 'З 40 рівня, +60% до швидкості: навчання 100 золотих, їздова тварина 20 (Warcraft Tavern)')],
                 [t('До 40 уровня', 'Before level 40', 'До 40 рівня'), t('Таурены быстрее бегают с 1 уровня: Plainsrunning. Друид, шаман и охотник получают ускорение на 20 уровне (Method).', 'Tauren run faster from level 1 (Plainsrunning). Druids, Shamans and Hunters get a speed boost at level 20 (Method).', 'Таурени бігають швидше з 1 рівня (Plainsrunning). Друїд, шаман і мисливець отримують прискорення на 20 рівні (Method).')],
                 [t('Перелёт', 'Flight', 'Переліт'), t('Перк Legacy Frequent Flier: дешевле и быстрее (Blizzard)', 'Legacy perk Frequent Flier: cheaper and faster (Blizzard)', 'Перк Legacy Frequent Flier: дешевше й швидше (Blizzard)')],
@@ -1296,9 +1296,9 @@ GUIDES.append({
                         'To Rut’theran Village, to Stormwind City and the loop via Menethil Harbor and Southshore. Check where the one at the dock is going.',
                         'До Rut’theran Village, до Stormwind City та коловий через Menethil Harbor і Southshore. Дивіться, куди йде той, що біля причалу.')},
                 {'t': t('Круговой идёт в одну сторону', 'The loop runs one way', 'Коловий іде в один бік'),
-                 'd': t('Auberdine → Menethil Harbor → Southshore → Auberdine. Из Menethil Harbor в Auberdine — через Southshore. Направление по Method, сверим после старта.',
-                        'Auberdine → Menethil Harbor → Southshore → Auberdine. From Menethil Harbor to Auberdine you go via Southshore. Direction according to Method, to be confirmed after launch.',
-                        'Auberdine → Menethil Harbor → Southshore → Auberdine. З Menethil Harbor до Auberdine — через Southshore. Напрямок за Method, звіримо після старту.')},
+                 'd': t('Auberdine → Menethil Harbor → Southshore → Auberdine. Из Menethil Harbor в Auberdine — через Southshore. Направление по Method, с игрой не сверено.',
+                        'Auberdine → Menethil Harbor → Southshore → Auberdine. From Menethil Harbor to Auberdine you go via Southshore. Direction according to Method, not yet checked against the game.',
+                        'Auberdine → Menethil Harbor → Southshore → Auberdine. З Menethil Harbor до Auberdine — через Southshore. Напрямок за Method, з грою не звірено.')},
                 {'t': t('Ratchet — не в Theramore', 'Ratchet does not go to Theramore', 'Ratchet — не до Theramore'),
                  'd': t('Корабль из Ratchet идёт в Booty Bay. В Theramore корабль только из Menethil Harbor.',
                         'The boat from Ratchet goes to Booty Bay. The only boat to Theramore leaves from Menethil Harbor.',
@@ -1676,7 +1676,7 @@ GUIDES.append({
                 {'t': t('Скайборн-друид и скайборн-маг', 'Skyborne druid and Skyborne mage', 'Скайборн-друїд і скайборн-маг'),
                  'd': t('от «лучшей расы» до «худшей в PvP» в разных списках.', 'from “best race” to “worst in PvP” depending on the list.', 'від «найкращої раси» до «найгіршої в PvP» залежно від списку.')},
                 {'t': t('PvP целиком', 'PvP as a whole', 'PvP загалом'),
-                 'd': t('полей боя на бете не было, уровни 31–60 никто не проверял. Обновим после старта 5 ноября.', 'there were no battlegrounds in the beta and nobody has tested levels 31–60. We’ll update after the Nov 4–5 launch.', 'полів бою в бета-версії не було, рівні 31–60 ніхто не перевіряв. Оновимо після старту 5 листопада.')},
+                 'd': t('полей боя на бете не было, уровни 31–60 никто не проверял. Живых оценок PvP пока нет.', 'there were no battlegrounds in the beta and nobody has tested levels 31–60. There are no live PvP ratings yet.', 'полів бою в бета-версії не було, рівні 31–60 ніхто не перевіряв. Живих оцінок PvP поки немає.')},
             ]),
         ]},
         {'id': 'faq', 'title': t('Частые вопросы', 'Common questions', 'Часті питання'), 'blocks': [
@@ -1914,7 +1914,7 @@ GUIDES.append({
                 ]},
             ]),
         ]},
-        {'id': 'after', 'title': t('Что изменится после старта', 'What will change after launch', 'Що зміниться після старту'), 'blocks': [
+        {'id': 'after', 'title': t('Чего в оценках пока нет', 'What the ratings do not cover yet', 'Чого в оцінках поки немає'), 'blocks': [
             ('steps', [
                 {'t': t('Уровни 31–60', 'Levels 31–60', 'Рівні 31–60'),
                  'd': t('на бете их не было, многие таланты и умения открываются выше 30.', 'they weren’t in the beta, and many talents and abilities unlock above 30.', 'у бета-версії їх не було, а багато талантів і умінь відкривається вище 30.')},
@@ -1929,7 +1929,7 @@ GUIDES.append({
         {'id': 'faq', 'title': t('Частые вопросы', 'Common questions', 'Часті питання'), 'blocks': [
             ('faq', [
                 {'id': 'q1', 'q': t('Какой класс самый сильный в WoW Forever?', 'Which class is the strongest in WoW Forever?', 'Який клас найсильніший у WoW Forever?'),
-                 'a': [t('По бете — Паладин в PvE, Чернокнижник и Разбойник в PvP. Это данные 30 уровня, обновим после старта 5 ноября.', 'By beta data: Paladin in PvE, Warlock and Rogue in PvP. This is level 30 data; we’ll update it after the Nov 4–5 launch.', 'За бетою — Паладин у PvE, Чорнокнижник і Розбійник у PvP. Це дані 30 рівня, оновимо після старту 5 листопада.')]},
+                 'a': [t('По бете — Паладин в PvE, Чернокнижник и Разбойник в PvP. Это данные 30 уровня, живых логов пока нет.', 'By beta data: Paladin in PvE, Warlock and Rogue in PvP. This is level 30 data; there are no live logs yet.', 'За бетою — Паладин у PvE, Чорнокнижник і Розбійник у PvP. Це дані 30 рівня, живих логів поки немає.')]},
                 {'id': 'q2', 'q': t('Какой класс быстрее всех качается?', 'Which class levels fastest?', 'Який клас прокачується найшвидше?'),
                  'a': [t('Охотник и Маг, примерно на 8% быстрее среднего. Медленнее всех Воин.', 'Hunter and Mage, about 8% faster than average. Warrior is the slowest.', 'Мисливець і Маг, приблизно на 8% швидше за середнє. Найповільніший — Воїн.')]},
                 {'id': 'q3', 'q': t('Какой лекарь лучший?', 'Which healer is the best?', 'Який цілитель найкращий?'),
@@ -2769,9 +2769,9 @@ GUIDES.append({
                         'It was for Heroic, Epic and Collection owners: up to three characters per account across all modes. Claim other names at launch. You pick the mode when you start the client.',
                         'Резерв був для власників наборів Heroic, Epic і Collection: до трьох персонажів на акаунт у всіх режимах разом. Інші імена займайте на старті. Режим обирають під час запуску клієнта.')},
                 {'t': t('Invite-A-Friend', 'Invite-A-Friend', 'Invite-A-Friend'),
-                 'd': t('Коды из наборов действуют в неделю старта: с 04.11 по 11.11 по тихоокеанскому времени, в Европе с 05.11 по 12.11.',
-                        'Codes from the packs work during launch week: 04.11 to 11.11 Pacific time, 05.11 to 12.11 in Europe.',
-                        'Коди з наборів діють у тиждень старту: з 04.11 по 11.11 за тихоокеанським часом, у Європі з 05.11 по 12.11.')},
+                 'd': t('Коды из наборов действовали в неделю старта: с 04.11 по 11.11 по тихоокеанскому времени, в Европе с 05.11 по 12.11.',
+                        'Codes from the packs worked during launch week: 04.11 to 11.11 Pacific time, 05.11 to 12.11 in Europe.',
+                        'Коди з наборів діяли в тиждень старту: з 04.11 по 11.11 за тихоокеанським часом, у Європі з 05.11 по 12.11.')},
             ]),
         ]},
         {'id': 'mode', 'title': t('Режим и реалм', 'Mode and realm', 'Режим і реалм'), 'blocks': [
@@ -2878,9 +2878,9 @@ GUIDES.append({
                 [(t('Форум WoW: Forever, Америка', 'WoW: Forever forum, Americas', 'Форум WoW: Forever, Америка'), 'https://us.forums.blizzard.com/en/wow/c/wow-forever/346'),
                  t('То же для Америки и Океании.', 'The same for the Americas and Oceania.', 'Те саме для Америки та Океанії.')],
                 [(t('Статус реалмов WoW', 'WoW realm status', 'Статус реалмів WoW'), 'https://worldofwarcraft.blizzard.com/en-gb/worldsoul/eu/server-status'),
-                 t('Официальная страница статуса. На 26.10 Forever в ней нет: в Forever режимы вместо реалмов. Появится ли — уточним на старте.',
-                   'The official status page. As of 26.10 Forever is not on it: Forever has modes instead of realms. Whether it appears, we will confirm at launch.',
-                   'Офіційна сторінка статусу. На 26.10 Forever у ній немає: у Forever режими замість реалмів. Чи з’явиться — уточнимо на старті.')],
+                 t('Официальная страница статуса. На 26.10 Forever в ней нет: в Forever режимы вместо реалмов.',
+                   'The official status page. As of 26.10 Forever is not on it: Forever has modes instead of realms.',
+                   'Офіційна сторінка статусу. На 26.10 Forever у ній немає: у Forever режими замість реалмів.')],
             ]}),
         ]},
         {'id': 'wait', 'title': t('Пока стоите в очереди', 'While you are in the queue', 'Поки стоїте в черзі'), 'blocks': [

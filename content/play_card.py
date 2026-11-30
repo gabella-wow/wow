@@ -4,7 +4,7 @@ Nothing is written here by hand but the labels: every fact of the card is read f
            the tree, else the spec's own table (beta, up to 30);
   abilities the «Level / What to take» table of guides/leveling-<class>/ (content/class_guides.py);
   gear     data/gear30.json (content/spec_cheats.gear_rows, items with a required level 16–30); a spec whose own guide list had holes
-           (items marked "pick", filled from other specs' lists) shows «no data yet» until the client dump of 05.11;
+           (items marked "pick", filled from other specs' lists) shows «no data yet» until the client dump;
   dungeons the dungeon pages (content/dungeon_pages.py), their «Bosses in order» section has the tips by role.
 data(lang, L, slugs) -> the P.card object of the page script (build_guides.play_data); tests/test_play_card.py checks it against the
 sources and every link against the built pages."""
@@ -34,13 +34,13 @@ TX = {
                    'El primer punto de talento llega en el nivel {n}.', 'O primeiro ponto de talento vem no nível {n}.',
                    'Il primo punto talento arriva al livello {n}.', 'Pierwszy punkt talentu dostajesz na poziomie {n}.'),
     'next': n9('Дальше', 'Next', 'Далі', 'Als Nächstes', 'Ensuite', 'Después', 'Depois', 'Poi', 'Dalej'),
-    'talWait': n9('Порядок после 30 уровня добавим после старта 05.11.', 'We will add the order after level 30 after the Nov 4–5 launch.',
-                  'Порядок після 30 рівня додамо після старту 5 листопада.', 'Die Reihenfolge nach Stufe 30 ergänzen wir nach dem Start am 5. November.',
-                  'L’ordre après le niveau 30 sera ajouté après le lancement du 5 novembre.',
-                  'Añadiremos el orden después del nivel 30 tras el lanzamiento del 5 de noviembre.',
-                  'Vamos adicionar a ordem depois do nível 30 após o lançamento em 5 de novembro.',
-                  'Aggiungeremo l’ordine dopo il livello 30 dopo il lancio del 5 novembre.',
-                  'Kolejność po 30 poziomie dodamy po starcie 5 listopada.'),
+    'talWait': n9('Порядка после 30 уровня здесь пока нет.', 'There is no order after level 30 here yet.',
+                  'Порядку після 30 рівня тут поки немає.', 'Die Reihenfolge nach Stufe 30 gibt es hier noch nicht.',
+                  'Pas encore d’ordre après le niveau 30 ici.',
+                  'Aquí aún no está el orden después del nivel 30.',
+                  'Ainda não há aqui a ordem após o nível 30.',
+                  'Qui non c’è ancora l’ordine dopo il livello 30.',
+                  'Kolejności po 30 poziomie jeszcze tu nie ma.'),
     'talAll': n9('Все таланты', 'All talents', 'Усі таланти', 'Alle Talente', 'Tous les talents', 'Todos los talentos', 'Todos os talentos',
                  'Tutti i talenti', 'Wszystkie talenty'),
     'ab': n9('Способности у тренера', 'Trainer abilities', 'Здібності в тренера', 'Fähigkeiten beim Lehrer', 'Compétences chez l’instructeur',

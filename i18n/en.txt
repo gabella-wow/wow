@@ -510,7 +510,7 @@ Most dungeon experience comes from its quest chains. Repeat runs after them give
 Every item that drops unlocks its transmog appearance for everyone who can wear it, even if someone else got the item.
 Legacy usually opens at level 25.
 Collect the dungeon quests as a group first and go in once everyone has them.
-Per Warcraft Tavern, Cooking 140 gives 5 camp slots and 220 gives 10 (per Icy Veins 90 and 200; we’ll confirm at launch).
+Per Warcraft Tavern, Cooking 140 gives 5 camp slots and 220 gives 10 (per Icy Veins 90 and 200; sources differ).
 Each profession makes three camp objects, one per tier. Sources disagree on the skill needed for tiers 2 and 3 (per Icy Veins 140 and 300).
 If level 25 is still far off, take a crafting profession to 150: Legacy will open sooner.
 Each challenge gives 1 point. There are 65: classes 27, professions 18, PvP 12, dungeons 3, raids 3, adventure 2.
@@ -1156,7 +1156,7 @@ Tips are the author’s opinion.
 Build a party in the group builder and share the link. Players also team up on the Gabella Discord server.
 Europe
 Americas
-we’ll confirm the exact time at launch
+Blizzard has not announced the hour
 Launch groups, questions and news — on the Gabella Discord.
 Build a party in the group builder and share the link. Players also team up on the Gabella Discord server.
 Every race and class combination, racial abilities and roles. You can copy your pick into the game chat.

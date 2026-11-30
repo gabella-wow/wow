@@ -9,7 +9,7 @@
   "source": "Wowhead Forever level-30 class guides (SingleFile saves, offline)",
   "kind": "wowhead-forever-guide",
   "saved": "2026-10-30",
-  "temporary": "временно до дампа аддона 05.11 (tools/gear_dump)",
+  "temporary": "временно, до дампа предметов из клиента (tools/gear_dump)",
   "files": {
    "druid-balance": {
     "file": "Level 30 Balance Druid Guide Guide： Talents, Rotation and Gearing - Forever - Wowhead (30.10.2026 07：54：39).html",
