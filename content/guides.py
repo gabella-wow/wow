@@ -36,7 +36,7 @@ from build import DISCORD_AT  # noqa: E402  (у каждого места ссы
 from content import tierlist_live as TL  # noqa: E402  (тир-лист: «по бете» / «по живой игре» и дата, data/tierlist.json)
 TL_STATUS = TL.load()
 
-ORDER = ['name-reservation', 'changes', 'launch-checklist', 'launch-day', 'leveling', 'leveling-warrior', 'leveling-paladin', 'leveling-hunter', 'leveling-rogue', 'leveling-priest', 'leveling-shaman', 'leveling-mage', 'leveling-warlock', 'leveling-druid', 'builds', 'builds-warrior', 'builds-paladin', 'builds-hunter', 'builds-rogue', 'builds-priest', 'builds-shaman', 'builds-mage', 'builds-warlock', 'builds-druid', 'spec-hunter-beast-mastery', 'spec-mage-frost', 'spec-paladin-protection', 'spec-priest-discipline', 'best-race', 'tier-list', 'pvp', 'legacy', 'dungeons', 'professions', 'transport', 'addons', 'faq', 'glossary', 'requirements', 'server-status', 'news', 'ukrainian']   # порядок плиток на хабе и в «Другие гайды»
+ORDER = ['name-reservation', 'changes', 'raids', 'launch-checklist', 'launch-day', 'leveling', 'leveling-warrior', 'leveling-paladin', 'leveling-hunter', 'leveling-rogue', 'leveling-priest', 'leveling-shaman', 'leveling-mage', 'leveling-warlock', 'leveling-druid', 'builds', 'builds-warrior', 'builds-paladin', 'builds-hunter', 'builds-rogue', 'builds-priest', 'builds-shaman', 'builds-mage', 'builds-warlock', 'builds-druid', 'spec-hunter-beast-mastery', 'spec-mage-frost', 'spec-paladin-protection', 'spec-priest-discipline', 'best-race', 'tier-list', 'pvp', 'legacy', 'dungeons', 'professions', 'transport', 'addons', 'faq', 'glossary', 'requirements', 'server-status', 'news', 'ukrainian']   # порядок плиток на хабе и в «Другие гайды»
 
 
 # ---------- FAQ: даты и наборы, режимы, имена, отличия от Era (переехали с главной) + частые вопросы ----------
@@ -460,7 +460,7 @@ def _dg_filter():
 
 
 GUIDES.append({
-    'slug': 'dungeons', 'art': 'warlock', 'hero': 'hero_dungeons', 'js': 'dungeons',
+    'slug': 'dungeons', 'art': 'warlock', 'hero': 'hero_dungeons', 'tile_art': 'warlock', 'js': 'dungeons',
     'title': t('Подземелья и рейды', 'Dungeons and raids', 'Підземелля та рейди'),
     'lead': t('Все 35 подземелий по уровням с фильтром под вашего персонажа, три рейда и состав группы под любое число друзей.',
               'All 35 dungeons by level with a filter for your character, three raids and a group lineup for any number of friends.',
@@ -508,6 +508,9 @@ GUIDES.append({
             ]),
             ('text', [t('За прохождение каждого из этих рейдов в Legacy даётся по очку.', 'Completing each of these raids gives one Legacy point.',
                         'За проходження кожного з цих рейдів у Legacy дається по одному очку.')]),
+            ('raw', t('<p><a class="more-l" href="../raids/">Рейды 09.12: вход, допуск, подготовка</a></p>',
+                      '<p><a class="more-l" href="../raids/">Raids on Dec 9: entrance, attunement, preparation</a></p>',
+                      '<p><a class="more-l" href="../raids/">Рейди 09.12: вхід, допуск, підготовка</a></p>')),
         ]},
         {'id': 'pvp', 'title': 'PvP', 'blocks': [
             ('steps', [
@@ -1337,6 +1340,14 @@ GUIDES.append({
 NR_URL = 'https://news.blizzard.com/en-us/article/24303866/claim-your-world-of-warcraft-forever-character-names'   # name reservation 27.10 – 03.11
 
 NEWS += [
+    {'date': '2026-11-30', 'url': 'https://news.blizzard.com/en-us/article/24303009', 'page': 'guides/raids/',   # our raids page
+     'title': t('Рейды 09.12: вход, допуск, подготовка', 'Raids on Dec 9: entrance, attunement, preparation', 'Рейди 09.12: вхід, допуск, підготовка'),
+     'text': t('Barrow Deeps на 10 игроков, Hyjal Summit на 20 и Onyxia’s Lair на 40 откроются 09.12. Час открытия Blizzard не объявляла.',
+               'Barrow Deeps for 10 players, Hyjal Summit for 20 and Onyxia’s Lair for 40 open on Dec 9. Blizzard has not announced the opening hour.',
+               'Barrow Deeps на 10 гравців, Hyjal Summit на 20 і Onyxia’s Lair на 40 відкриються 09.12. Годину відкриття Blizzard не оголошувала.'),
+     'so': t('Заранее пройдите допуск в Onyxia’s Lair и обновите DBM или BigWigs.',
+             'Finish the Onyxia’s Lair attunement in advance and update DBM or BigWigs.',
+             'Заздалегідь пройдіть допуск до Onyxia’s Lair і оновіть DBM або BigWigs.')},
     {'date': '2026-11-30', 'url': 'https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026', 'page': 'guides/changes/',   # our summary page
      'title': t('Что изменилось после старта: хотфиксы 05–25.11', 'What changed since launch: hotfixes Nov 5–25', 'Що змінилося після старту: хотфікси 05–25.11'),
      'text': t('Главные хотфиксы Blizzard с 05.11 по 25.11 по темам: подземелья и опыт, классы, Alterac Valley, Legacy, профессии, езда.',
@@ -2722,9 +2733,12 @@ GUIDES.append({
                       t('Следующее крупное событие — три рейда для 60 уровня 09.12: Barrow Deeps, Hyjal Summit и Onyxia’s Lair.',
                         'The next big event is three level 60 raids on Dec 9: Barrow Deeps, Hyjal Summit and Onyxia’s Lair.',
                         'Наступна велика подія — три рейди для 60 рівня 09.12: Barrow Deeps, Hyjal Summit і Onyxia’s Lair.')]),
-            ('raw', t('<p><a class="more-l" href="../changes/">Главные хотфиксы 05–25.11 по темам</a></p>',
-                      '<p><a class="more-l" href="../changes/">Main hotfixes of Nov 5–25 by topic</a></p>',
-                      '<p><a class="more-l" href="../changes/">Головні хотфікси 05–25.11 за темами</a></p>')),
+            ('raw', t('<p><a class="more-l" href="../changes/">Главные хотфиксы 05–25.11 по темам</a></p>'
+                      '<p><a class="more-l" href="../raids/">Рейды 09.12: вход, допуск, подготовка</a></p>',
+                      '<p><a class="more-l" href="../changes/">Main hotfixes of Nov 5–25 by topic</a></p>'
+                      '<p><a class="more-l" href="../raids/">Raids on Dec 9: entrance, attunement, preparation</a></p>',
+                      '<p><a class="more-l" href="../changes/">Головні хотфікси 05–25.11 за темами</a></p>'
+                      '<p><a class="more-l" href="../raids/">Рейди 09.12: вхід, допуск, підготовка</a></p>')),
         ]},
         {'id': 'time', 'title': t('Время старта', 'Launch time', 'Час старту'), 'blocks': [
             ('launch', {'left': t('до старта', 'until launch', 'до старту'), 'out': t('Игра вышла', 'The game is out', 'Гра вийшла'),
@@ -2990,6 +3004,9 @@ GUIDES.append({
                       t('Дальше: 09.12 откроются три рейда для 60 уровня — Barrow Deeps (10 игроков), Hyjal Summit (20) и Onyxia’s Lair (40).',
                         'Next: on Dec 9 three level 60 raids open: Barrow Deeps (10 players), Hyjal Summit (20) and Onyxia’s Lair (40).',
                         'Далі: 09.12 відкриються три рейди для 60 рівня — Barrow Deeps (10 гравців), Hyjal Summit (20) і Onyxia’s Lair (40).')]),
+            ('raw', t('<p><a class="more-l" href="../raids/">Рейды 09.12: вход, допуск, подготовка</a></p>',
+                      '<p><a class="more-l" href="../raids/">Raids on Dec 9: entrance, attunement, preparation</a></p>',
+                      '<p><a class="more-l" href="../raids/">Рейди 09.12: вхід, допуск, підготовка</a></p>')),
             ('tip', t('Лимит 5 входов в час считается для каждого подземелья отдельно. Упёрлись в него — идите в другое.',
                       'The 5-per-hour limit counts for each dungeon separately. Hit it in one, go to another.',
                       'Ліміт 5 входів на годину рахується для кожного підземелля окремо. Уперлися — йдіть в інше.')),
@@ -3053,6 +3070,154 @@ GUIDES.append({
         {'id': 'ui', 'title': t('Интерфейс и сервисы', 'Interface and services', 'Інтерфейс і сервіси'), 'blocks': [
             _ch([('11.11', t('Восстановление предметов (Item Restoration) отключено, пока Blizzard исправляет критическую ошибку', 'Item Restoration is disabled while Blizzard fixes a critical bug', 'Відновлення предметів (Item Restoration) вимкнено, поки Blizzard виправляє критичну помилку')),
                  ('20.11', t('Поиск группы показывает верное число групп', 'The group finder shows the correct number of groups', 'Пошук групи показує правильну кількість груп'))]),
+        ]},
+    ],
+})
+
+# ---------- raids: the three raids of Dec 9 (Blizzard overview 24303009, Method, Warcraft Tavern); tactics after the opening ----------
+
+RAIDS_URL = 'https://news.blizzard.com/en-us/article/24303009'
+_M_RAIDS = 'https://www.method.gg/wow-forever/wow-forever-raids-a-look-at-barrow-deeps-hyjal-summit-and-onyxias-lair'
+_M_ONY = 'https://www.method.gg/wow-forever/onyxias-lair-attunement-in-wow-forever-how-to-get-the-drakefire-amulet'
+_NO = t('Нет', 'None', 'Немає')
+
+GUIDES.append({
+    'slug': 'raids', 'art': 'hero_dungeons', 'hero': 'hero_dungeons', 'tile_art': 'hero_dungeons',
+    'title': t('Рейды 09.12', 'Raids on Dec 9', 'Рейди 09.12'),
+    'crumb': t('Рейды', 'Raids', 'Рейди'),
+    'lead': t('Три рейда для 60 уровня откроются 09.12.2026: Barrow Deeps на 10 игроков, Hyjal Summit на 20 и Onyxia’s Lair на 40. Час открытия Blizzard не объявляла. Здесь вход и допуск каждого рейда, боссы по источникам и что сделать заранее.',
+              'Three level 60 raids open on Dec 9, 2026: Barrow Deeps for 10 players, Hyjal Summit for 20 and Onyxia’s Lair for 40. Blizzard has not announced the opening hour. Here are the entrance and attunement of each raid, the bosses by source and what to do in advance.',
+              'Три рейди для 60 рівня відкриються 09.12.2026: Barrow Deeps на 10 гравців, Hyjal Summit на 20 і Onyxia’s Lair на 40. Годину відкриття Blizzard не оголошувала. Тут вхід і допуск кожного рейду, боси за джерелами та що зробити заздалегідь.'),
+    'tile': t('10, 20 и 40 игроков: вход, допуск, боссы и подготовка', '10, 20 and 40 players: entrance, attunement, bosses and preparation', '10, 20 і 40 гравців: вхід, допуск, боси й підготовка'),
+    'pills': [t('Открытие 09.12.2026', 'Opening Dec 9, 2026', 'Відкриття 09.12.2026'),
+              t('Для 60 уровня', 'For level 60', 'Для 60 рівня')],
+    'sources': [
+        (t('Blizzard: рейды 09.12', 'Blizzard: raids on Dec 9', 'Blizzard: рейди 09.12'), RAIDS_URL),
+        (t('Blizzard: Legacy', 'Blizzard: Legacy', 'Blizzard: Legacy'), 'https://news.blizzard.com/en-gb/article/24307383'),
+        (t('Method: рейды Forever (28.10.2026)', 'Method: Forever raids (Oct 28, 2026)', 'Method: рейди Forever (28.10.2026)'), _M_RAIDS),
+        (t('Method: допуск в Onyxia’s Lair (23.11.2026)', 'Method: Onyxia’s Lair attunement (Nov 23, 2026)', 'Method: допуск до Onyxia’s Lair (23.11.2026)'), _M_ONY),
+        (t('Warcraft Tavern: рейды Forever', 'Warcraft Tavern: Forever raids', 'Warcraft Tavern: рейди Forever'), 'https://www.warcrafttavern.com/forever/guides/raids/'),
+        (t('DBM: релизы на GitHub', 'DBM: releases on GitHub', 'DBM: релізи на GitHub'), 'https://github.com/DeadlyBossMods/DeadlyBossMods/releases'),
+        (t('BigWigs: релизы на GitHub', 'BigWigs: releases on GitHub', 'BigWigs: релізи на GitHub'), 'https://github.com/BigWigsMods/BigWigs/releases'),
+    ],
+    'sections': [
+        {'id': 'short', 'title': t('Коротко', 'At a glance', 'Коротко'), 'blocks': [
+            ('table', {'head': [t('Рейд', 'Raid', 'Рейд'), t('Игроков', 'Players', 'Гравців'), t('Боссов', 'Bosses', 'Босів'),
+                                t('Вход', 'Entrance', 'Вхід'), t('Допуск', 'Attunement', 'Допуск')],
+                       'rows': [['Barrow Deeps', '10', '8',
+                                 t('В [[горе Хиджал|Mount Hyjal]]: входы с Mount Hyjal, из Winterspring и через Blackmaw Hold',
+                                   'Inside Mount Hyjal: entrances from Mount Hyjal, from Winterspring and through Blackmaw Hold',
+                                   'У Mount Hyjal: входи з Mount Hyjal, з Winterspring і через Blackmaw Hold'), _NO],
+                                ['Hyjal Summit', '20', '13',
+                                 t('Вершина [[горы Хиджал|Mount Hyjal]] у Nordrassil', 'The summit of Mount Hyjal near Nordrassil', 'Вершина Mount Hyjal біля Nordrassil'), _NO],
+                                ['Onyxia’s Lair', '40', '1', 'Dustwallow Marsh',
+                                 t('Drakefire Amulet в сумках', 'Drakefire Amulet in your bags', 'Drakefire Amulet у сумках')]]}),
+            ('text', [t('Все три рейда для персонажей 60 уровня. По плану Blizzard у рейдов еженедельный сброс. Час открытия 09.12 Blizzard не объявляла.',
+                        'All three raids are for level 60 characters. Blizzard plans a weekly reset for raids. Blizzard has not announced the opening hour on Dec 9.',
+                        'Усі три рейди для персонажів 60 рівня. За планом Blizzard у рейдів щотижневе скидання. Годину відкриття 09.12 Blizzard не оголошувала.')]),
+        ]},
+        {'id': 'barrow-deeps', 'title': 'Barrow Deeps', 'blocks': [
+            ('text', [t('Рейд на 10 игроков, 8 боссов. Бывшая тюрьма [[Иллидана|Illidan]] в [[горе Хиджал|Mount Hyjal]]. Входы: с Mount Hyjal, из Winterspring и через подземелье Blackmaw Hold. Допуска нет.',
+                        'A raid for 10 players with 8 bosses. The former prison of Illidan inside Mount Hyjal. Entrances: from Mount Hyjal, from Winterspring and through the Blackmaw Hold dungeon. No attunement.',
+                        'Рейд на 10 гравців, 8 босів. Колишня в’язниця Illidan у Mount Hyjal. Входи: з Mount Hyjal, з Winterspring і через підземелля Blackmaw Hold. Допуску немає.'),
+                      t('Боссы по обзору Method, последний — Sonya Darkhallow:', 'Bosses per the Method overview, the last one is Sonya Darkhallow:', 'Боси за оглядом Method, останній — Sonya Darkhallow:')]),
+            ('list', ['Deepscar Matriarch', 'Khalith the Dreadspinner', 'Amethrax',
+                      t('Ravus и Darlissa — один бой', 'Ravus and Darlissa, one encounter', 'Ravus і Darlissa — один бій'),
+                      'Elder Tangleclaw', 'Well of Sorrow', 'Del’lynar Songwood', 'Sonya Darkhallow']),
+        ]},
+        {'id': 'hyjal-summit', 'title': 'Hyjal Summit', 'blocks': [
+            ('text', [t('Рейд на 20 игроков, 13 боссов, на вершине [[горы Хиджал|Mount Hyjal]] у Nordrassil. Начинается с боя с древним стражем, дальше путь делится на несколько. Допуска нет.',
+                        'A raid for 20 players with 13 bosses at the summit of Mount Hyjal near Nordrassil. It opens with a fight against an ancient guardian, then the way splits into several paths. No attunement.',
+                        'Рейд на 20 гравців, 13 босів, на вершині Mount Hyjal біля Nordrassil. Починається з бою з древнім вартовим, далі шлях ділиться на кілька. Допуску немає.'),
+                      t('Боссы по обзору Method, последний — The Wild King:', 'Bosses per the Method overview, the last one is The Wild King:', 'Боси за оглядом Method, останній — The Wild King:')]),
+            ('list', ['Bandalar', 'Ancient of Decay', 'Time-Lost Battalion', 'Sylvestris Dusksong', 'Old Gloomlurker', 'Gharalis the Abyssal',
+                      'Kathris the Haunted', 'Anara Chillwind', 'Elder Minderel', 'Tracker Stillwind', 'Council of Thorns', 'Nythus the Dreambound',
+                      'The Wild King']),
+            ('text', [t('У Warcraft Tavern два имени написаны иначе: Elder Minderei и Nythus the Dreadbound. Точное написание будет видно в игре после открытия.',
+                        'Warcraft Tavern spells two names differently: Elder Minderei and Nythus the Dreadbound. The exact spelling will show in the game after the opening.',
+                        'У Warcraft Tavern два імені написано інакше: Elder Minderei і Nythus the Dreadbound. Точне написання буде видно в грі після відкриття.')]),
+        ]},
+        {'id': 'onyxia', 'title': 'Onyxia’s Lair', 'blocks': [
+            ('text', [t('Рейд на 40 игроков в [[Пылевых топях|Dustwallow Marsh]]. Бой с [[Ониксией|Onyxia]] идёт в три фазы. Для входа нужен Drakefire Amulet: он должен лежать в сумках, надевать его не нужно. Blizzard советует запастись сопротивлением огню.',
+                        'A raid for 40 players in Dustwallow Marsh. The fight with Onyxia has three phases. To enter you need the Drakefire Amulet in your bags; you do not have to equip it. Blizzard advises stocking up on fire resistance.',
+                        'Рейд на 40 гравців у Dustwallow Marsh. Бій з Onyxia йде у три фази. Для входу потрібен Drakefire Amulet: він має лежати в сумках, вдягати його не треба. Blizzard радить запастися опором вогню.'),
+                      t('Цепочка на амулет у фракций разная. Шаги и время — по гайду Method от 23.11.', 'The amulet chain differs by faction. Steps and time follow the Method guide of Nov 23.',
+                        'Ланцюжок на амулет у фракцій різний. Кроки й час — за гайдом Method від 23.11.')]),
+            ('tabs', [
+                {'id': 'alliance', 't': t('Альянс', 'Alliance', 'Альянс'), 'blocks': [('steps', [
+                    {'t': t('Начало', 'Start', 'Початок'),
+                     'd': t('Helendis Riverhorn в [[Пылающих степях|Burning Steppes]], задание Dragonkin Menace. Начать можно с 48 уровня.',
+                            'Helendis Riverhorn in Burning Steppes, the quest Dragonkin Menace. You can start it from level 48.',
+                            'Helendis Riverhorn у Burning Steppes, завдання Dragonkin Menace. Почати можна з 48 рівня.')},
+                    {'t': t('Путь', 'Route', 'Шлях'),
+                     'd': t('Через [[Глубины Черной горы|Blackrock Depths]] и Upper Blackrock Spire: The True Masters, Marshal Windsor, Jail Break!, The Great Masquerade, The Dragon’s Eye.',
+                            'Through Blackrock Depths and Upper Blackrock Spire: The True Masters, Marshal Windsor, Jail Break!, The Great Masquerade, The Dragon’s Eye.',
+                            'Через Blackrock Depths і Upper Blackrock Spire: The True Masters, Marshal Windsor, Jail Break!, The Great Masquerade, The Dragon’s Eye.')},
+                    {'t': t('Финал', 'Finish', 'Фінал'),
+                     'd': t('Убить General Drakkisath в Upper Blackrock Spire и получить Drakefire Amulet у Haleh в [[Зимних Ключах|Winterspring]].',
+                            'Kill General Drakkisath in Upper Blackrock Spire and get the Drakefire Amulet from Haleh in Winterspring.',
+                            'Вбити General Drakkisath в Upper Blackrock Spire й отримати Drakefire Amulet у Haleh у Winterspring.')},
+                    {'t': t('Время', 'Time', 'Час'), 'd': t('6–10 часов.', '6–10 hours.', '6–10 годин.')},
+                ])]},
+                {'id': 'horde', 't': t('Орда', 'Horde', 'Орда'), 'blocks': [('steps', [
+                    {'t': t('Начало', 'Start', 'Початок'),
+                     'd': t('Warlord Goretooth в [[Бесплодных землях|Badlands]]: задание Blood and Thunder ведёт к нему, но не обязательно. Сама цепочка — Warlord’s Command, с 55 уровня.',
+                            'Warlord Goretooth in the Badlands: the quest Blood and Thunder leads to him but is optional. The chain itself is Warlord’s Command, from level 55.',
+                            'Warlord Goretooth у Badlands: завдання Blood and Thunder веде до нього, але не обов’язкове. Сам ланцюжок — Warlord’s Command, з 55 рівня.')},
+                    {'t': t('Путь', 'Route', 'Шлях'),
+                     'd': t('Lower Blackrock Spire, Upper Blackrock Spire и четыре элитных дракона для The Test of Skulls.',
+                            'Lower Blackrock Spire, Upper Blackrock Spire and four elite dragons for The Test of Skulls.',
+                            'Lower Blackrock Spire, Upper Blackrock Spire і чотири елітні дракони для The Test of Skulls.')},
+                    {'t': t('Финал', 'Finish', 'Фінал'),
+                     'd': t('Задание Blood of the Black Dragon Champion сдаётся Rexxar в [[Пустошах|Desolace]].',
+                            'The quest Blood of the Black Dragon Champion is turned in to Rexxar in Desolace.',
+                            'Завдання Blood of the Black Dragon Champion здається Rexxar у Desolace.')},
+                    {'t': t('Время', 'Time', 'Час'), 'd': t('8–12 часов.', '8–12 hours.', '8–12 годин.')},
+                ])]},
+            ]),
+            ('tip', t('Для входа в Upper Blackrock Spire у кого-то в группе должна быть Seal of Ascension. Method советует идти туда на 60 уровне.',
+                      'To enter Upper Blackrock Spire someone in the group needs the Seal of Ascension. Method advises going there at level 60.',
+                      'Для входу в Upper Blackrock Spire хтось у групі має мати Seal of Ascension. Method радить іти туди на 60 рівні.')),
+        ]},
+        {'id': 'prepare', 'title': t('Подготовка к 09.12', 'Preparing for Dec 9', 'Підготовка до 09.12'), 'blocks': [
+            ('steps', [
+                {'t': t('60 уровень', 'Level 60', '60 рівень'), 'd': t('Все три рейда — для персонажей 60 уровня.', 'All three raids are for level 60 characters.', 'Усі три рейди — для персонажів 60 рівня.')},
+                {'t': t('Допуск в Onyxia’s Lair', 'Onyxia’s Lair attunement', 'Допуск до Onyxia’s Lair'),
+                 'd': t('Пройдите цепочку на Drakefire Amulet заранее: по Method это 6–12 часов и несколько походов в Blackrock Spire.',
+                        'Finish the Drakefire Amulet chain in advance: per Method it takes 6–12 hours and several Blackrock Spire runs.',
+                        'Пройдіть ланцюжок на Drakefire Amulet заздалегідь: за Method це 6–12 годин і кілька походів у Blackrock Spire.')},
+                {'t': t('Сопротивление огню', 'Fire resistance', 'Опір вогню'),
+                 'd': t('Blizzard советует собрать его для боя с [[Ониксией|Onyxia]].', 'Blizzard advises gathering it for the fight with Onyxia.', 'Blizzard радить зібрати його для бою з Onyxia.')},
+                {'t': t('Очки Legacy', 'Legacy points', 'Очки Legacy'),
+                 'd': t('Три испытания Legacy за рейды, по очку за каждое: победить [[Ониксию|Onyxia]], всех 13 боссов Hyjal Summit и всех 8 боссов Barrow Deeps.',
+                        'Three Legacy challenges for raids, one point each: defeat Onyxia, all 13 bosses of Hyjal Summit and all 8 bosses of Barrow Deeps.',
+                        'Три випробування Legacy за рейди, по очку за кожне: перемогти Onyxia, усіх 13 босів Hyjal Summit і всіх 8 босів Barrow Deeps.')},
+                {'t': t('Аддоны рейда', 'Raid addons', 'Аддони рейду'),
+                 'd': t('Обновите DBM или BigWigs до последней версии перед 09.12.', 'Update DBM or BigWigs to the latest version before Dec 9.', 'Оновіть DBM або BigWigs до останньої версії перед 09.12.')},
+            ]),
+            ('raw', t('<p class="gbtns"><a class="btn ghost" href="https://github.com/DeadlyBossMods/DeadlyBossMods/releases" target="_blank" rel="noopener">DBM на GitHub ↗</a>'
+                      '<a class="btn ghost" href="https://github.com/BigWigsMods/BigWigs/releases" target="_blank" rel="noopener">BigWigs на GitHub ↗</a></p>',
+                      '<p class="gbtns"><a class="btn ghost" href="https://github.com/DeadlyBossMods/DeadlyBossMods/releases" target="_blank" rel="noopener">DBM on GitHub ↗</a>'
+                      '<a class="btn ghost" href="https://github.com/BigWigsMods/BigWigs/releases" target="_blank" rel="noopener">BigWigs on GitHub ↗</a></p>',
+                      '<p class="gbtns"><a class="btn ghost" href="https://github.com/DeadlyBossMods/DeadlyBossMods/releases" target="_blank" rel="noopener">DBM на GitHub ↗</a>'
+                      '<a class="btn ghost" href="https://github.com/BigWigsMods/BigWigs/releases" target="_blank" rel="noopener">BigWigs на GitHub ↗</a></p>')),
+            ('tip', t('Час открытия Blizzard не объявляла. Закончите допуск и обновите аддоны накануне, чтобы вечер 09.12 ушёл на рейд.',
+                      'Blizzard has not announced the opening hour. Finish the attunement and update your addons the day before, so the evening of Dec 9 goes to the raid.',
+                      'Годину відкриття Blizzard не оголошувала. Завершіть допуск і оновіть аддони напередодні, щоб вечір 09.12 пішов на рейд.')),
+        ]},
+        {'id': 'tactics', 'title': t('Тактики боссов', 'Boss tactics', 'Тактики босів'), 'blocks': [
+            ('text', [t('Тактики — после открытия 09.12. В обзоре Blizzard способностей боссов нет, Method и Warcraft Tavern пока дают только список боссов.',
+                        'Tactics come after the opening on Dec 9. The Blizzard overview gives no boss abilities, and Method and Warcraft Tavern list only the bosses so far.',
+                        'Тактики — після відкриття 09.12. В огляді Blizzard здібностей босів немає, Method і Warcraft Tavern поки дають лише список босів.')]),
+            ('raw', t('<p><a class="more-l" href="../dungeons/">Подземелья WoW Forever: уровни и входы</a></p>'
+                      '<p><a class="more-l" href="../legacy/">Legacy: испытания и очки</a></p>'
+                      '<p><a class="more-l" href="../changes/">Главные хотфиксы 05–25.11 по темам</a></p>',
+                      '<p><a class="more-l" href="../dungeons/">WoW Forever dungeons: levels and entrances</a></p>'
+                      '<p><a class="more-l" href="../legacy/">Legacy: challenges and points</a></p>'
+                      '<p><a class="more-l" href="../changes/">Main hotfixes of Nov 5–25 by topic</a></p>',
+                      '<p><a class="more-l" href="../dungeons/">Підземелля WoW Forever: рівні та входи</a></p>'
+                      '<p><a class="more-l" href="../legacy/">Legacy: випробування й очки</a></p>'
+                      '<p><a class="more-l" href="../changes/">Головні хотфікси 05–25.11 за темами</a></p>')),
         ]},
     ],
 })

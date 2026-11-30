@@ -1336,7 +1336,7 @@ function renderCountdown() {
     target = rel; what = (today ? 'Сегодня старт' : 'до старта') + ' · ' + when;
   }
   else if (now < raid) {   /* the raid hour is not announced: date only, no countdown */
-    html = `<div class="what"><b>Рейды открываются 09.12.2026</b><span>час Blizzard не объявляла</span></div>`;
+    html = `<div class="what"><b><a href="guides/raids/">Рейды открываются 09.12.2026</a></b><span>час Blizzard не объявляла</span></div>`;
   }
   if (target) {
     const ms = target - now, d = Math.floor(ms / 864e5), h = Math.floor(ms % 864e5 / 36e5), m = Math.floor(ms % 36e5 / 6e4);
@@ -1344,7 +1344,7 @@ function renderCountdown() {
     html = `<div class="units"><div class="u"><b>${d}</b><span>дн</span></div><div class="u"><b>${p(h)}</b><span>ч</span></div><div class="u"><b>${p(m)}</b><span>мин</span></div></div>
       <div class="what"><b><a href="guides/launch-day/">${what}</a></b></div>`;
   } else if (!html) {
-    html = `<div class="what"><b>Рейды открыты</b><span>Barrow Deeps, Hyjal Summit, Onyxia’s Lair</span></div>`;
+    html = `<div class="what"><b><a href="guides/raids/">Рейды открыты</a></b><span>Barrow Deeps, Hyjal Summit, Onyxia’s Lair</span></div>`;
   }
   $('#cd').innerHTML = html;
 }

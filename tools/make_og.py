@@ -69,6 +69,9 @@ TOOLS = {'t': {'ru': 'Состав группы', 'uk': 'Склад групи',
                'pl': 'Ramki grupy, siatka raidu, porównanie klas i ras, wyszukiwarka'}}
 langs.fill([HUB, GUIDES, HUBS])
 FOCUS = {'hero_dawn': '70%', 'hero_campfire': '88%'}   # horizontal crop of a landscape scene; the default is the right edge
+FOOT = {'raids': {'ru': 'Открытие 09.12.2026', 'en': 'Opening Dec 9, 2026', 'uk': 'Відкриття 09.12.2026', 'de': 'Start am 9. Dezember 2026',
+                  'fr': 'Ouverture le 9 décembre 2026', 'es': 'Apertura el 9 de diciembre de 2026', 'pt': 'Abertura em 9 de dezembro de 2026',
+                  'it': 'Apertura il 9 dicembre 2026', 'pl': 'Otwarcie 9 grudnia 2026'}}   # a guide with its own date line instead of the launch date
 NODATE = {'tier-list'}   # the beta snapshot is refreshed after launch: no launch date under the title
 SKIP = set()            # a card that waits for its new scene; named on the command line it is rendered anyway
 
@@ -102,7 +105,7 @@ def cards():
             yield ('og/' + g['slug'], f'{s[1]}-{SIDE_RACE[s[1]]}', {l: TL.spec_name(s[1], s[2], l) for l in LANGS},
                    {l: f'{spec_roles(s[1], s[2], l)}. {SC.LEAD_TAIL[l]}' for l in LANGS}, None)
             continue
-        yield 'og/' + g['slug'], art, g['title'], lead, None
+        yield 'og/' + g['slug'], art, g['title'], lead, FOOT.get(g['slug'])
     yield 'og/tools', 'hero_tools', TOOLS['t'], TOOLS['d'], None
     yield 'og/404', 'hero_dawn', {'xx': 'WoW Forever'}, {'xx': ''}, {'xx': 'gabella.site/wow'}   # one card for every language: the root 404.html is one page for all
     for c in CLASSES:

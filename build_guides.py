@@ -594,7 +594,7 @@ def guide_tiles(guides):
     return [{'t': x['title'], 'd': x['tile'], 'href': f'guides/{x["slug"]}/', 'art': x.get('tile_art') or x.get('hero') or x['art']} for x in guides]
 
 
-PINNED = ('changes', 'launch-day', 'launch-checklist')   # «Other guides»: what changed and the launch pages first, then the guides after this one
+PINNED = ('raids', 'changes', 'launch-day', 'launch-checklist')   # «Other guides»: raids, what changed and the launch pages first, then the guides after this one
 
 
 def more_order(others, slug):
@@ -625,7 +625,7 @@ def hub_body(lang, root):
     at = next((i for i, x in enumerate(tiles) if x['href'] == 'guides/leveling/'), -1) + 1
     tiles[at:at] = [CLASS_HUB_TILE, BUILDS_HUB_TILE]   # «Builds by class» leads to /guides/builds/
     tiles += section_tiles() + SITE_TILES[1:]
-    for href in ('guides/launch-day/', 'guides/changes/'):   # «What changed» and «Launch day» head the page as two banners
+    for href in ('guides/changes/', 'guides/raids/'):   # «Raids on Dec 9» and «What changed» head the page as two banners
         top = next((i for i, x in enumerate(tiles) if x['href'] == href), None)
         if top is not None:
             tiles.insert(0, dict(tiles.pop(top), wide=True))
