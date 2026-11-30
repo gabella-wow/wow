@@ -187,7 +187,7 @@ META = {
     'guides/changes/': (t('Что изменилось в WoW Forever: хотфиксы ноября', 'WoW Forever Hotfixes: What Changed Since Launch', 'Що змінилося у WoW Forever: хотфікси листопада'),
                  t('Главные хотфиксы WoW Forever с 5 по 25 ноября по темам: подземелья и опыт, классы, Alterac Valley, Legacy, профессии, езда. С датой и ссылкой на Blizzard.',
                    'The main WoW Forever hotfixes from Nov 5 to 25 by topic: dungeons, XP, classes, Alterac Valley, Legacy, professions, riding. Dated, with Blizzard links.',
-                   'Головні хотфікси WoW Forever з 5 по 25 листопада за темами: підземелля й досвід, класи, Alterac Valley, Legacy, професії, їзда. З датою й джерелом.')),
+                   'Головні хотфікси WoW Forever з 5 по 25 листопада за темами: підземелля й досвід, класи, Alterac Valley, Legacy, професії, їзда. Дата й посилання на Blizzard.')),
     'guides/raids/': (t('Рейды WoW Forever 09.12: Ониксия, Хиджал, Barrow Deeps', 'WoW Forever Raids on Dec 9: Onyxia, Hyjal, Barrow Deeps', 'Рейди WoW Forever 09.12: Оніксія, Хіджал, Barrow Deeps'),
                  t('Рейды WoW Forever 09.12: Barrow Deeps на 10, Hyjal Summit на 20, Onyxia’s Lair на 40. Вход, допуск на Ониксию, боссы и подготовка. Час Blizzard не объявляла.',
                    'WoW Forever raids on Dec 9: Barrow Deeps for 10, Hyjal Summit for 20, Onyxia’s Lair for 40. Entrance, Onyxia attunement, bosses and prep. Hour not announced.',

@@ -1338,6 +1338,9 @@ function renderCountdown() {
   else if (now < raid) {   /* the raid hour is not announced: date only, no countdown */
     html = `<div class="what"><b><a href="guides/raids/">Рейды открываются 09.12.2026</a></b><span>час Blizzard не объявляла</span></div>`;
   }
+  else if (now.toDateString() === raid.toDateString()) {   /* Dec 9 itself: the hour is not announced, so not "open" yet */
+    html = `<div class="what"><b><a href="guides/raids/">Рейды открываются сегодня</a></b><span>час Blizzard не объявляла</span></div>`;
+  }
   if (target) {
     const ms = target - now, d = Math.floor(ms / 864e5), h = Math.floor(ms % 864e5 / 36e5), m = Math.floor(ms % 36e5 / 6e4);
     const p = x => String(x).padStart(2, '0');
