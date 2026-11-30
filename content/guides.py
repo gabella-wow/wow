@@ -273,9 +273,9 @@ GUIDES.append({
                       '<label class="gsearch"><span class="sr">Пошук по питаннях</span><input type="search" id="faqQ" autocomplete="off" placeholder="Пошук по питаннях"></label><p class="note" id="faqNone" hidden>Нічого не знайшлося. Спробуйте інше слово або пошук по сайту (Ctrl+K).</p>')),
             ('faq', [
                 {'id': 'release', 'q': t('Когда вышла WoW Forever?', 'When did WoW Forever launch?', 'Коли вийшла WoW Forever?'),
-                 'a': [t('Вышла 04.11.2026 в 23:00 UTC (05.11 в 01:00 по Киеву).',
-                         'It launched on 04.11.2026 at 23:00 UTC (05.11 at 01:00 Kyiv time).',
-                         'Вийшла 04.11.2026 о 23:00 UTC (05.11 о 01:00 за Києвом).')]},
+                 'a': [t('В Европе 05.11.2026, в Америке 04.11.2026. Старт в 15:00 по тихоокеанскому, это 23:00 UTC.',
+                         '04.11.2026 in the Americas, 05.11.2026 in Europe. Launch is at 15:00 Pacific, which is 23:00 UTC.',
+                         'У Європі 05.11.2026, в Америці 04.11.2026. Старт о 15:00 за тихоокеанським, це 23:00 UTC.')]},
                 {'id': 'subscription', 'q': t('Нужна ли подписка?', 'Do I need a subscription?', 'Чи потрібна підписка?'),
                  'a': [t('Да, подписка или игровое время, та же, что для WoW и Classic: от $14.99 или €12.99 в месяц, дешевле при оплате на 3–12 месяцев. Forever — постоянная игра рядом с Retail и Classic, а не сезон.',
                          'Yes, a subscription or game time, the same one as for WoW and Classic: from $14.99 or €12.99 a month, cheaper when paid for 3–12 months. Forever is a permanent game next to Retail and Classic, not a season.',

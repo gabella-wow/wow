@@ -1570,7 +1570,7 @@ DUNGEON_PAGES = [
          (t('Blizzard: хотфиксы WoW Forever, 5–25 ноября', 'Blizzard: WoW Forever hotfixes, Nov 5-25', 'Blizzard: хотфікси WoW Forever, 5–25 листопада'),
           'https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026'),
          ('Warcraft Tavern: Alcaz Island Prison', 'https://www.warcrafttavern.com/forever/guides/alcaz-island-prison/'),
-         (t('Warcraft Wiki: Alcaz Prison (уровни 48–55)', 'Warcraft Wiki: Alcaz Prison (levels 48–55)', 'Warcraft Wiki: Alcaz Prison (рівні 48–55)'), 'https://warcraft.wiki.gg/wiki/Alcaz_Prison'),
+         (t('Warcraft Wiki: Alcaz Prison (уровни 48–55)', 'Warcraft Wiki: Alcaz Prison (levels 48-55)', 'Warcraft Wiki: Alcaz Prison (рівні 48–55)'), 'https://warcraft.wiki.gg/wiki/Alcaz_Prison'),
      ],
      'blizz_notes': False},
 ]
