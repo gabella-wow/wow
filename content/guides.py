@@ -3125,6 +3125,9 @@ GUIDES.append({
             ('list', ['Deepscar Matriarch', 'Khalith the Dreadspinner', 'Amethrax',
                       t('Ravus и Darlissa — один бой', 'Ravus and Darlissa, one encounter', 'Ravus і Darlissa — один бій'),
                       'Elder Tangleclaw', 'Well of Sorrow', 'Del’lynar Songwood', 'Sonya Darkhallow']),
+            ('raw', t('<p><a class="more-l" href="../dungeons/blackmaw-hold/">Подземелье Blackmaw Hold: вход, боссы, задания</a></p>',
+                      '<p><a class="more-l" href="../dungeons/blackmaw-hold/">The Blackmaw Hold dungeon: entrance, bosses, quests</a></p>',
+                      '<p><a class="more-l" href="../dungeons/blackmaw-hold/">Підземелля Blackmaw Hold: вхід, боси, завдання</a></p>')),
         ]},
         {'id': 'hyjal-summit', 'title': 'Hyjal Summit', 'blocks': [
             ('text', [t('Рейд на 20 игроков, 13 боссов, на вершине [[горы Хиджал|Mount Hyjal]] у Nordrassil. Начинается с боя с древним стражем, дальше путь делится на несколько. Допуска нет.',
