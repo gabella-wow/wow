@@ -52,7 +52,7 @@ GUIDES.append({
               t('Имена: 27.10 – 03.11', 'Names: 27.10 – 03.11', 'Імена: 27.10 – 03.11'),
               t('Рейды 09.12', 'Raids 09.12', 'Рейди 09.12')],
     'sources': [
-        (t('Blizzard: хотфиксы WoW Forever, 5–25 ноября', 'Blizzard: WoW Forever hotfixes, Nov 5–25', 'Blizzard: хотфікси WoW Forever, 5–25 листопада'),
+        (t('Blizzard: хотфиксы WoW Forever, 5–25 ноября', 'Blizzard: WoW Forever hotfixes, Nov 5-25', 'Blizzard: хотфікси WoW Forever, 5–25 листопада'),
          'https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026'),
         (t('ClassicWoW.gg: даты беты, имён, рейдов, отличия от Classic Era', 'ClassicWoW.gg: beta, names, raids, Classic Era differences',
            'ClassicWoW.gg: дати бети, імен, рейдів, відмінності від Classic Era'), 'https://classicwow.gg/forever'),
@@ -469,7 +469,7 @@ GUIDES.append({
     'pills': [t('35 подземелий', '35 dungeons', '35 підземель'), t('9 новых', '9 new', '9 нових'),
               t('Рейды с 09.12', 'Raids from 09.12', 'Рейди з 09.12')],
     'sources': [
-        (t('Blizzard: хотфиксы WoW Forever, 5–25 ноября', 'Blizzard: WoW Forever hotfixes, Nov 5–25', 'Blizzard: хотфікси WoW Forever, 5–25 листопада'),
+        (t('Blizzard: хотфиксы WoW Forever, 5–25 ноября', 'Blizzard: WoW Forever hotfixes, Nov 5-25', 'Blizzard: хотфікси WoW Forever, 5–25 листопада'),
          'https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026'),
         ('Method: Alcaz Prison', 'https://www.method.gg/wow-forever/dungeons/alcaz-prison'),
         ('Warcraft Wiki: Alcaz Prison', 'https://warcraft.wiki.gg/wiki/Alcaz_Prison'),
@@ -718,7 +718,7 @@ GUIDES.append({
     'pills': [t('Альянс и Орда', 'Alliance and Horde', 'Альянс і Орда'), t('Ездовое с 40', 'Mount at 40', 'Їздова тварина з 40'),
               t('4 084 700 опыта до 60', '4,084,700 XP to 60', '4 084 700 досвіду до 60')],
     'sources': [
-        (t('Blizzard: хотфиксы WoW Forever, 5–25 ноября', 'Blizzard: WoW Forever hotfixes, Nov 5–25', 'Blizzard: хотфікси WoW Forever, 5–25 листопада'),
+        (t('Blizzard: хотфиксы WoW Forever, 5–25 ноября', 'Blizzard: WoW Forever hotfixes, Nov 5-25', 'Blizzard: хотфікси WoW Forever, 5–25 листопада'),
          'https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026'),
         (t('Mobalytics: зоны по уровням и маршруты', 'Mobalytics: zones by level and routes', 'Mobalytics: зони за рівнями та маршрути'),
          'https://mobalytics.gg/wow-forever/guides/zone-map-level-ranges'),
@@ -995,7 +995,7 @@ GUIDES.append({
     'tile': t('Пары под класс, золото, объекты лагеря', 'Class pairs, gold, camp objects', 'Пари під клас, золото, об’єкти табору'),
     'pills': [t('9 классов', '9 classes', '9 класів'), t('Прокачка и 60 уровень', 'Leveling and level 60', 'Прокачування й 60 рівень'), t('36 объектов лагеря', '36 camp objects', '36 об’єктів табору')],
     'sources': [
-        (t('Blizzard: хотфиксы WoW Forever, 5–25 ноября', 'Blizzard: WoW Forever hotfixes, Nov 5–25', 'Blizzard: хотфікси WoW Forever, 5–25 листопада'),
+        (t('Blizzard: хотфиксы WoW Forever, 5–25 ноября', 'Blizzard: WoW Forever hotfixes, Nov 5-25', 'Blizzard: хотфікси WoW Forever, 5–25 листопада'),
          'https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026'),
         (t('Warcraft Tavern: профессии', 'Warcraft Tavern: professions', 'Warcraft Tavern: професії'), 'https://www.warcrafttavern.com/forever/guides/professions/'),
         (t('Warcraft Tavern: Алхимия', 'Warcraft Tavern: Alchemy', 'Warcraft Tavern: Алхімія'), 'https://www.warcrafttavern.com/forever/guides/alchemy/'),
@@ -1983,7 +1983,7 @@ GUIDES.append({
     'pills': [t('Звания 1–14', 'Ranks 1–14', 'Звання 1–14'), t('По данным Blizzard', 'Per Blizzard', 'За даними Blizzard'),
               t('Билды — после первой недели', 'Builds after the first week', 'Білди — після першого тижня')],
     'sources': [
-        (t('Blizzard: хотфиксы WoW Forever, 5–25 ноября', 'Blizzard: WoW Forever hotfixes, Nov 5–25', 'Blizzard: хотфікси WoW Forever, 5–25 листопада'),
+        (t('Blizzard: хотфиксы WoW Forever, 5–25 ноября', 'Blizzard: WoW Forever hotfixes, Nov 5-25', 'Blizzard: хотфікси WoW Forever, 5–25 листопада'),
          'https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026'),
         (t('Blizzard: как работает PvP в Forever (07.10)', 'Blizzard: How PvP Progression in Forever Works (Oct 7)', 'Blizzard: як працює PvP у Forever (07.10)'), PVP_NEWS),
         (t('Blizzard: поле боя Darkspear Islands', 'Blizzard: Battle for the Darkspear Islands', 'Blizzard: поле бою Darkspear Islands'), PVP_DSI),
@@ -2235,7 +2235,7 @@ GUIDES.append({
     'tile': t('Очки, испытания, перки и награды', 'Points, challenges, perks and rewards', 'Очки, випробування, перки та нагороди'),
     'pills': [t('65 испытаний', '65 challenges', '65 випробувань'), t('До 16 очков на персонажа на старте', 'Up to 16 points per character at launch', 'До 16 очок на персонажа на старті'), t('Открывается с первым очком (обычно 25 уровень)', 'Unlocks with your first point (usually level 25)', 'Відкривається з першим очком (зазвичай 25 рівень)')],
     'sources': [
-        (t('Blizzard: хотфиксы WoW Forever, 5–25 ноября', 'Blizzard: WoW Forever hotfixes, Nov 5–25', 'Blizzard: хотфікси WoW Forever, 5–25 листопада'),
+        (t('Blizzard: хотфиксы WoW Forever, 5–25 ноября', 'Blizzard: WoW Forever hotfixes, Nov 5-25', 'Blizzard: хотфікси WoW Forever, 5–25 листопада'),
          'https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026'),
         (t('Blizzard: система Legacy', 'Blizzard: Legacy system', 'Blizzard: система Legacy'), 'https://news.blizzard.com/en-gb/article/24307383'),
         ('Warcraft Tavern: Legacy', 'https://www.warcrafttavern.com/forever/guides/legacy/'),
@@ -2696,7 +2696,7 @@ GUIDES.append({
               t('Статус — только каналы Blizzard', 'Status: Blizzard channels only', 'Статус — лише канали Blizzard')],
     'sources': [
         (t('Blizzard: WoW Forever вышла', 'Blizzard: WoW Forever is live', 'Blizzard: WoW Forever вийшла'), 'https://worldofwarcraft.blizzard.com/news/24315820'),
-        (t('Blizzard: хотфиксы WoW Forever, 5–25 ноября', 'Blizzard: WoW Forever hotfixes, Nov 5–25', 'Blizzard: хотфікси WoW Forever, 5–25 листопада'),
+        (t('Blizzard: хотфиксы WoW Forever, 5–25 ноября', 'Blizzard: WoW Forever hotfixes, Nov 5-25', 'Blizzard: хотфікси WoW Forever, 5–25 листопада'),
          'https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026'),
         (t('Blizzard: дата и время старта', 'Blizzard: launch date and time', 'Blizzard: дата й час старту'), 'https://news.blizzard.com/en-us/article/24301508'),
         (t('Blizzard: время старта по Парижу (фр.)', 'Blizzard: launch time in Paris (French)', 'Blizzard: час старту за Парижем (фр.)'), 'https://news.blizzard.com/fr-fr/article/24301508'),

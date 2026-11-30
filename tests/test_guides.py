@@ -347,7 +347,7 @@ def test_gear_section():
     fn = {'alliance': 'Альянс', 'horde': 'Орда'}
     html = sc.gear_html('mage-frost', 'ru', tr, fn, fx)
     assert html.count('<tr data-s=') == 11 and 'class="gtest"' in html and 'гайды Wowhead Forever, данные беты на' in html
-    assert '<b>Временно:</b> данные беты, обновим после старта игры.' in html and 'Неполно' not in html
+    assert '<b>Данные беты 30 уровня:</b> снаряжения на 60 здесь пока нет.' in html and 'Неполно' not in html
     assert 'data-f="horde"' in html and 'data-p="tailoring"' in html and 'Квест: Тестовый квест: прах к праху' in html
     assert sc.gear_html('mage-frost', 'ru', tr, fn, {'items': {}, 'specs': {}}) == ''
     assert sc.gear_html('rogue-combat', 'ru', tr, fn, fx) == ''
