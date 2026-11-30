@@ -1989,6 +1989,8 @@ def build_page(g, lang, tpl, base_css, sprite, src):
     html, missing = translate(html, lang)                       # 1) обвязка
     root = rel(here, page_dir(lang))
     toc, body = render_guide(g, lang, root) if g['slug'] else hub_body(lang, root)
+    if g.get('noindex'):                                          # a page of an ended event: kept for old links, out of search (seo.NOINDEX)
+        html = html.replace('<head>', '<head>\n<meta name="robots" content="noindex">', 1)
     if g.get('compact') == 'hero':                                # character/: a title line, the hero card is the picture
         html = re.sub(r'<section class="stband ghero" id="top">.*?</section>', lambda _: hero_head(lang), html, count=1, flags=re.S)
         html = html.replace('<body>', '<body class="compact">', 1).replace('<div class="wrap gbody', '<div class="wrap gbody play', 1)

@@ -291,8 +291,7 @@ GUIDES.append({
                 {'id': 'reserve', 'q': t('Когда занимать имя?', 'When can I reserve a name?', 'Коли бронювати ім’я?'),
                  'a': [t('Ранний резерв для владельцев Heroic, Epic и Collection шёл с 27.10 по 03.11 и закончился. Теперь имя занимают на старте, при создании персонажа.',
                          'Early reservation for Heroic, Epic and Collection owners ran from 27.10 to 03.11 and has ended. Now you claim a name at launch, when you create a character.',
-                         'Ранній резерв для власників Heroic, Epic і Collection тривав з 27.10 по 03.11 і закінчився. Тепер ім’я займають на старті, під час створення персонажа.')],
-                 'link': (t('Как занимали имя', 'How names were claimed', 'Як займали ім’я'), '../name-reservation/')},
+                         'Ранній резерв для власників Heroic, Epic і Collection тривав з 27.10 по 03.11 і закінчився. Тепер ім’я займають на старті, під час створення персонажа.')]},
                 {'id': 'surname', 'q': t('Зачем фамилия и можно ли взять то же имя, что у друга?', 'Why a surname, and can two people share a name?', 'Навіщо прізвище і чи можна взяти те саме ім’я, що в друга?'),
                  'a': [t('Реалмов нет, поэтому уникальным должно быть полное имя во всём регионе. Одно имя у двоих возможно, если фамилии разные. Фамилию можно скрыть: Esc → Options → Nameplates → My Secondary Name.',
                          'There are no realms, so the full name must be unique across the whole region. Two players can share a first name if their surnames differ. You can hide the surname: Esc → Options → Nameplates → My Secondary Name.',
@@ -2592,7 +2591,7 @@ GUIDES.append({
                     t('Полное имя уникально во всём регионе. Ранний резерв имён для владельцев Heroic, Epic и Collection закончился 03.11. Держите два-три запасных варианта.',
                       'The full name is unique across the whole region. Early name reservation for Heroic, Epic and Collection owners ended on 03.11. Keep two or three backups.',
                       'Повне ім’я унікальне в усьому регіоні. Ранній резерв імен для власників Heroic, Epic і Collection закінчився 03.11. Тримайте два-три запасні варіанти.'),
-                    'guides/name-reservation/', t('Резерв имён', 'Name reservation', 'Резерв імен')),
+                    'guides/faq/#surname', t('Имена и фамилии', 'Names and surnames', 'Імена та прізвища')),
                 _ck('iaf', t('Код для друга', 'A code for a friend', 'Код для друга'),
                     t('С набором приходят коды Invite-A-Friend: по коду друг играет с 04.11 по 11.11 без подписки. Heroic даёт 1 код, Epic и Collection — 3. Коды приходят на почту.',
                       'Packs come with Invite-A-Friend codes: with one, a friend plays from 04.11 to 11.11 without a subscription. Heroic gives 1 code, Epic and Collection give 3. The codes arrive by email.',
@@ -2689,13 +2688,16 @@ GUIDES.append({
     'slug': 'launch-day', 'art': 'hero_night', 'hero': 'hero_night', 'tile_art': 'hero_night', 'js': 'launchday',
     'title': t('День старта: время, очереди, статус', 'Launch Day: Time, Queues, Status', 'День старту: час, черги, статус'),
     'crumb': t('День старта', 'Launch day', 'День старту'),
-    'lead': t('Когда открывается WoW Forever по вашему времени, чего ждать в первые часы и где Blizzard сообщает о сбоях.',
-              'When WoW Forever opens in your time zone, what to expect in the first hours and where Blizzard reports outages.',
-              'WoW Forever стартує 5 листопада о 01:00 за Києвом (04.11, 23:00 UTC). Чого чекати в перші години та де Blizzard повідомляє про збої.'),
+    'lead': t('WoW Forever вышла 04.11 в 23:00 UTC. Ниже — что важно сейчас, время старта по городам и где Blizzard сообщает о сбоях.',
+              'WoW Forever launched on Nov 4 at 23:00 UTC. Below: what matters now, the launch time by city and where Blizzard reports outages.',
+              'WoW Forever вийшла 04.11 о 23:00 UTC. Нижче — що важливо зараз, час старту за містами та де Blizzard повідомляє про збої.'),
     'tile': t('Время старта, очереди и где смотреть статус серверов', 'Launch time, queues and where to check server status', 'Час старту, черги та де дивитися статус серверів'),
     'pills': [t('Старт 04.11.2026, 23:00 UTC', 'Launch 04.11.2026, 23:00 UTC', 'Старт 04.11.2026, 23:00 UTC'),
               t('Статус — только каналы Blizzard', 'Status: Blizzard channels only', 'Статус — лише канали Blizzard')],
     'sources': [
+        (t('Blizzard: WoW Forever вышла', 'Blizzard: WoW Forever is live', 'Blizzard: WoW Forever вийшла'), 'https://worldofwarcraft.blizzard.com/news/24315820'),
+        (t('Blizzard: хотфиксы WoW Forever, 5–25 ноября', 'Blizzard: WoW Forever hotfixes, Nov 5–25', 'Blizzard: хотфікси WoW Forever, 5–25 листопада'),
+         'https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026'),
         (t('Blizzard: дата и время старта', 'Blizzard: launch date and time', 'Blizzard: дата й час старту'), 'https://news.blizzard.com/en-us/article/24301508'),
         (t('Blizzard: время старта по Парижу (фр.)', 'Blizzard: launch time in Paris (French)', 'Blizzard: час старту за Парижем (фр.)'), 'https://news.blizzard.com/fr-fr/article/24301508'),
         (t('Blizzard: резерв имён и установка клиента', 'Blizzard: name reservation and client install', 'Blizzard: резерв імен і встановлення клієнта'), 'https://news.blizzard.com/en-us/article/24303866'),
@@ -2710,6 +2712,17 @@ GUIDES.append({
          'https://mein-mmo.de/wow-forever-beta-endet-community-noch-sorgen/'),
     ],
     'sections': [
+        {'id': 'now', 'title': t('Игра вышла', 'The game is out', 'Гра вийшла'), 'blocks': [
+            ('text', [t('Игра вышла 04.11 в 23:00 UTC (05.11, 01:00 по Киеву). Крупного обновления после старта не было, только хотфиксы.',
+                        'The game launched on Nov 4 at 23:00 UTC (Nov 5, 01:00 in Kyiv). There has been no major update since launch, only hotfixes.',
+                        'Гра вийшла 04.11 о 23:00 UTC (05.11, 01:00 за Києвом). Великого оновлення після старту не було, лише хотфікси.'),
+                      t('Подземелья: с 09.11 враги в них дают на 50% больше опыта, с 13.11 за тривиального (серого) врага группа опыта не получает, с 20.11 — не больше 5 входов в час.',
+                        'Dungeons: since Nov 9 enemies inside give 50% more experience, since Nov 13 a group gets no experience for a trivial (grey) enemy, and since Nov 20 the limit is 5 entries per hour.',
+                        'Підземелля: з 09.11 вороги в них дають на 50% більше досвіду, з 13.11 за тривіального (сірого) ворога група досвіду не отримує, з 20.11 — не більше 5 входів на годину.'),
+                      t('Следующее крупное событие — три рейда для 60 уровня 09.12: Barrow Deeps, Hyjal Summit и Onyxia’s Lair.',
+                        'The next big event is three level 60 raids on Dec 9: Barrow Deeps, Hyjal Summit and Onyxia’s Lair.',
+                        'Наступна велика подія — три рейди для 60 рівня 09.12: Barrow Deeps, Hyjal Summit і Onyxia’s Lair.')]),
+        ]},
         {'id': 'time', 'title': t('Время старта', 'Launch time', 'Час старту'), 'blocks': [
             ('launch', {'left': t('до старта', 'until launch', 'до старту'), 'out': t('Игра вышла', 'The game is out', 'Гра вийшла'),
                         'your': t('по вашему времени', 'your time', 'за вашим часом'),
@@ -3003,7 +3016,7 @@ _ld_status['blocks'] = _ld_status['blocks'] + [('table', {'head': _tbl(_ld_wait)
 
 NR_HOW = t('Как занимали имя', 'How names were claimed', 'Як займали ім’я')
 GUIDES.append({
-    'slug': 'name-reservation', 'art': 'hero_dusk', 'hero': 'hero_dusk', 'og': 'guides',
+    'slug': 'name-reservation', 'art': 'hero_dusk', 'hero': 'hero_dusk', 'og': 'guides', 'hub': False, 'others': False, 'noindex': True,   # the reservation ended 03.11: kept for old links
     'title': t('Ранний резерв имён в WoW Forever закончился', 'WoW Forever Early Name Reservation Has Ended', 'Ранній резерв імен у WoW Forever закінчився'),
     'crumb': t('Резерв имён', 'Name reservation', 'Резерв імен'),
     'lead': t('Ранний резерв имён шёл с 27.10 по 03.11 и закончился. Остальные имена занимайте на старте. Ниже — кому был доступен резерв, как он работал и правила имён.',

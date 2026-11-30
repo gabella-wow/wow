@@ -4760,7 +4760,6 @@
  "Your region, ping and queue tips, a ready LFG line.": "Tu región, consejos de ping y cola, línea LFG lista.",
  "Launch Day: Time, Queues, Status": "Día del lanzamiento: hora, colas, estado",
  "Launch day": "Día del lanzamiento",
- "When WoW Forever opens in your time zone, what to expect in the first hours and where Blizzard reports outages.": "Cuándo abre WoW Forever en tu zona horaria, qué esperar en las primeras horas y dónde informa Blizzard de las caídas.",
  "Launch time, queues and where to check server status": "Hora de lanzamiento, colas y dónde ver el estado de los servidores",
  "Launch 04.11.2026, 23:00 UTC": "Lanzamiento 04.11.2026, 23:00 UTC",
  "Status: Blizzard channels only": "Estado: solo canales de Blizzard",
@@ -6224,5 +6223,10 @@
  "Icy Veins order for Frost (updated Oct 16). Levels 31–60 follow the beta layout; so far only the Hunter tree comes from the game client.": "Orden de Icy Veins para Escarcha (actualizado el 16 de octubre). Los niveles 31–60 siguen el reparto de la beta; por ahora solo el Cazador tiene un árbol sacado del cliente del juego.",
  "The Mobalytics \"tank through Drain Life\" order (updated Oct 23). Warcraft Tavern goes the same way: first Improved Corruption and Suppression, and from level 30 talents for Drain Life. Levels 31–60 follow the beta layout; so far only the Hunter tree comes from the game client.": "Orden de Mobalytics «tanque con Drenar vida» (actualizado el 23 de octubre). Warcraft Tavern sigue el mismo camino: primero Corrupción mejorado y Supresión, y desde el nivel 30 talentos de Drenar vida. Los niveles 31–60 siguen el reparto de la beta; por ahora solo el Cazador tiene un árbol sacado del cliente del juego.",
  "Icy Veins order for Feral (updated Oct 18). Levels 31–60 follow the beta layout; so far only the Hunter tree comes from the game client.": "Orden de Icy Veins para Combate feral (actualizado el 18 de octubre). Los niveles 31–60 siguen el reparto de la beta; por ahora solo el Cazador tiene un árbol sacado del cliente del juego.",
- "Much of it unlocks after level 30: Hurricane comes at 40, and the cat has no area damage yet. There are no level 60 builds here yet.": "Mucho se desbloquea después del nivel 30: Hurricane llega en el 40 y el felino aún no tiene daño en área. Los builds de nivel 60 aún no están aquí."
+ "Much of it unlocks after level 30: Hurricane comes at 40, and the cat has no area damage yet. There are no level 60 builds here yet.": "Mucho se desbloquea después del nivel 30: Hurricane llega en el 40 y el felino aún no tiene daño en área. Los builds de nivel 60 aún no están aquí.",
+ "WoW Forever launched on Nov 4 at 23:00 UTC. Below: what matters now, the launch time by city and where Blizzard reports outages.": "WoW Forever salió el 4 de noviembre a las 23:00 UTC. Abajo: lo que importa ahora, la hora de lanzamiento por ciudad y dónde informa Blizzard de las caídas.",
+ "Blizzard: WoW Forever is live": "Blizzard: WoW Forever ya está disponible",
+ "The game launched on Nov 4 at 23:00 UTC (Nov 5, 01:00 in Kyiv). There has been no major update since launch, only hotfixes.": "El juego salió el 4 de noviembre a las 23:00 UTC (5 de noviembre, 01:00 en Kiev). Desde el lanzamiento no ha habido ninguna gran actualización, solo hotfixes.",
+ "Dungeons: since Nov 9 enemies inside give 50% more experience, since Nov 13 a group gets no experience for a trivial (grey) enemy, and since Nov 20 the limit is 5 entries per hour.": "Mazmorras: desde el 9 de noviembre los enemigos dentro dan un 50 % más de experiencia, desde el 13 de noviembre un grupo no recibe experiencia por un enemigo trivial (gris) y desde el 20 de noviembre el límite es de 5 entradas por hora.",
+ "The next big event is three level 60 raids on Dec 9: Barrow Deeps, Hyjal Summit and Onyxia’s Lair.": "El próximo gran evento son tres bandas de nivel 60 el 9 de diciembre: Barrow Deeps, La Cima Hyjal y la Guarida de Onyxia."
 }

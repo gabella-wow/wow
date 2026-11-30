@@ -44,7 +44,7 @@ CHAR_NAME = {'ru': 'Мой персонаж', 'en': 'My character', 'uk': 'Мі�
 PLAYER_NAME = {'ru': 'Игрок WoW Forever', 'en': 'WoW Forever player', 'uk': 'Гравець WoW Forever'}
 # Inner pages whose radio, search, profile and analytics files wait for the hero picture like on the home (build.late)
 LATE_INNER = ('play/', 'guides/', 'classes/', 'races/', 'talents/')   # talents/: no picture, the files wake after the load
-NOINDEX = {'profile/', 'u/', 'character/'} | (set() if build.SOCIAL else {'roster/'})   # personal pages: noindex in the page (build_me.py), left out of sitemap.xml
+NOINDEX = {'profile/', 'u/', 'character/', 'guides/name-reservation/'} | (set() if build.SOCIAL else {'roster/'})   # personal pages: noindex in the page (build_me.py), left out of sitemap.xml; name-reservation: the reservation ended (noindex: True in content/guides.py)
 
 
 def t(ru, en, uk):
