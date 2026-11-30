@@ -1,5 +1,5 @@
 {
- "version": "a8a25805c1b3",
+ "version": "14ef50157e69",
  "dungeons": [
   {
    "key": "ragefire_chasm",
@@ -320,7 +320,7 @@
    "uiMapID": null,
    "side": "both",
    "entrance": null,
-   "url": "https://gabella.site/wow/guides/dungeons/",
+   "url": "https://gabella.site/wow/guides/dungeons/alcaz-prison/",
    "verified": false
   },
   {
