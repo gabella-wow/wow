@@ -3013,7 +3013,8 @@ GUIDES.append({
         ]},
         {'id': 'dungeons', 'title': t('Подземелья, задания и опыт', 'Dungeons, quests and experience', 'Підземелля, завдання й досвід'), 'blocks': [
             _ch([('09.11', t('Враги в подземельях дают на 50% больше опыта', 'Enemies in dungeons give 50% more experience', 'Вороги в підземеллях дають на 50% більше досвіду')),
-                 ('09.11', t('Zarla Ober в Alcaz Prison теперь даёт добычу', 'Zarla Ober in Alcaz Prison now drops loot', 'Zarla Ober в Alcaz Prison тепер дає здобич')),
+                 ('09.11', (t('Zarla Ober в Alcaz Prison теперь даёт добычу', 'Zarla Ober in Alcaz Prison now drops loot', 'Zarla Ober в Alcaz Prison тепер дає здобич'),
+                            'guides/dungeons/alcaz-prison/')),
                  ('10.11', t('Большинство заданий с 48 уровня дополнительно дают золото', 'Most quests of level 48 and higher also reward gold', 'Більшість завдань від 48 рівня додатково дають золото')),
                  ('10.11', t('Shatterspear Trolls больше не дают опыта', 'Shatterspear Trolls no longer give experience', 'Shatterspear Trolls більше не дають досвіду')),
                  ('13.11', t('Если враг в подземелье тривиален (серый) хотя бы для одного в группе, опыта за него не получает никто', 'If a dungeon enemy is trivial (grey) to at least one party member, nobody in the group gets experience for it', 'Якщо ворог у підземеллі тривіальний (сірий) хоча б для одного в групі, досвіду за нього не отримує ніхто')),
