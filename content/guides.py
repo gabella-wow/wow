@@ -1339,9 +1339,9 @@ NR_URL = 'https://news.blizzard.com/en-us/article/24303866/claim-your-world-of-w
 NEWS += [
     {'date': '2026-11-30', 'url': 'https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026', 'page': 'guides/changes/',   # our summary page
      'title': t('Что изменилось после старта: хотфиксы 05–25.11', 'What changed since launch: hotfixes Nov 5–25', 'Що змінилося після старту: хотфікси 05–25.11'),
-     'text': t('Все хотфиксы Blizzard с 05.11 по 25.11 по темам: подземелья и опыт, классы, Alterac Valley, Legacy, профессии, езда.',
-               'All Blizzard hotfixes from Nov 5 to Nov 25 by topic: dungeons and experience, classes, Alterac Valley, Legacy, professions, riding.',
-               'Усі хотфікси Blizzard з 05.11 по 25.11 за темами: підземелля й досвід, класи, Alterac Valley, Legacy, професії, їзда.'),
+     'text': t('Главные хотфиксы Blizzard с 05.11 по 25.11 по темам: подземелья и опыт, классы, Alterac Valley, Legacy, профессии, езда.',
+               'The main Blizzard hotfixes from Nov 5 to Nov 25 by topic: dungeons and experience, classes, Alterac Valley, Legacy, professions, riding.',
+               'Головні хотфікси Blizzard з 05.11 по 25.11 за темами: підземелля й досвід, класи, Alterac Valley, Legacy, професії, їзда.'),
      'so': t('5 входов в час на каждое подземелье, Journeyman Riding паладину и чернокнижнику, изменения Alterac Valley.',
              '5 entries per hour into each dungeon, Journeyman Riding for Paladins and Warlocks, Alterac Valley changes.',
              '5 входів на годину в кожне підземелля, Journeyman Riding паладину й чорнокнижнику, зміни Alterac Valley.')},
@@ -2537,7 +2537,7 @@ GUIDES.append({
     'lead': t('Что сделать до старта WoW Forever, в первые часы и в первый вечер. Отметки сохраняются в этом браузере.',
               'What to do before the WoW Forever launch, in the first hours and on the first evening. Your ticks are saved in this browser.',
               'Що зробити до старту WoW Forever, у перші години та першого вечора. Позначки зберігаються в цьому браузері.'),
-    'tile': t('Что сделать до старта и в первый вечер', 'What to do before launch and on the first evening', 'Що зробити до старту й першого вечора'),
+    'tile': t('Подписка, клиент, класс и имя, первые часы и первый вечер', 'Subscription, client, class and name, the first hours and the first evening', 'Підписка, клієнт, клас та ім’я, перші години й перший вечір'),
     'pills': [t('Старт 04.11.2026, 23:00 UTC (по Киеву 05.11, 01:00)', 'Launch 04.11.2026, 23:00 UTC (Kyiv: 05.11, 01:00)', 'Старт 04.11.2026, 23:00 UTC (за Києвом 05.11, 01:00)')],
     'sources': [
         (t('Blizzard: старт и коды Invite-A-Friend', 'Blizzard: launch and Invite-A-Friend codes', 'Blizzard: старт і коди Invite-A-Friend'),
@@ -2722,9 +2722,9 @@ GUIDES.append({
                       t('Следующее крупное событие — три рейда для 60 уровня 09.12: Barrow Deeps, Hyjal Summit и Onyxia’s Lair.',
                         'The next big event is three level 60 raids on Dec 9: Barrow Deeps, Hyjal Summit and Onyxia’s Lair.',
                         'Наступна велика подія — три рейди для 60 рівня 09.12: Barrow Deeps, Hyjal Summit і Onyxia’s Lair.')]),
-            ('raw', t('<p><a class="more-l" href="../changes/">Все хотфиксы 05–25.11 по темам</a></p>',
-                      '<p><a class="more-l" href="../changes/">All hotfixes of Nov 5–25 by topic</a></p>',
-                      '<p><a class="more-l" href="../changes/">Усі хотфікси 05–25.11 за темами</a></p>')),
+            ('raw', t('<p><a class="more-l" href="../changes/">Главные хотфиксы 05–25.11 по темам</a></p>',
+                      '<p><a class="more-l" href="../changes/">Main hotfixes of Nov 5–25 by topic</a></p>',
+                      '<p><a class="more-l" href="../changes/">Головні хотфікси 05–25.11 за темами</a></p>')),
         ]},
         {'id': 'time', 'title': t('Время старта', 'Launch time', 'Час старту'), 'blocks': [
             ('launch', {'left': t('до старта', 'until launch', 'до старту'), 'out': t('Игра вышла', 'The game is out', 'Гра вийшла'),
@@ -2953,19 +2953,18 @@ GUIDES.append({
 
 # ---------- Что изменилось после старта: хотфиксы Blizzard 05–25.11 по темам, у каждой строки дата и ссылка ----------
 
-HF_URL = 'https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026'   # hotfixes Nov 5-25
-_HF = ('Blizzard', HF_URL)   # the source cell of every row: the hotfix notes
-_CH_HEAD = [t('Дата', 'Date', 'Дата'), t('Что изменилось', 'What changed', 'Що змінилося'), t('Источник', 'Source', 'Джерело')]
-_CH_CLS_HEAD = [_CH_HEAD[0], t('Класс', 'Class', 'Клас'), _CH_HEAD[1], _CH_HEAD[2]]
-_ch = lambda rows: ('table', {'head': _CH_HEAD, 'rows': [[d, x, _HF] for d, x in rows]})   # noqa: E731
+HF_URL = 'https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026'   # hotfixes Nov 5-25: the one source of every row (in «Sources»)
+_CH_HEAD = [t('Дата', 'Date', 'Дата'), t('Что изменилось', 'What changed', 'Що змінилося')]
+_CH_CLS_HEAD = [_CH_HEAD[0], t('Класс', 'Class', 'Клас'), _CH_HEAD[1]]
+_ch = lambda rows: ('table', {'head': _CH_HEAD, 'rows': [[d, x] for d, x in rows]})   # noqa: E731
 
 GUIDES.append({
     'slug': 'changes', 'art': 'hero_day', 'hero': 'hero_day', 'tile_art': 'hero_day',
     'title': t('Что изменилось после старта', 'What Changed Since Launch', 'Що змінилося після старту'),
     'crumb': t('Что изменилось', 'What changed', 'Що змінилося'),
-    'lead': t('WoW Forever вышла 4.11 в 23:00 UTC (05.11 по Киеву). Крупного обновления с тех пор не было, только хотфиксы. Здесь все хотфиксы Blizzard с 05.11 по 25.11 по темам.',
-              'WoW Forever launched on Nov 4 at 23:00 UTC (Nov 5 in Kyiv). There has been no major update since, only hotfixes. Here are all Blizzard hotfixes from Nov 5 to Nov 25 by topic.',
-              'WoW Forever вийшла 4.11 о 23:00 UTC (05.11 за Києвом). Великого оновлення відтоді не було, лише хотфікси. Тут усі хотфікси Blizzard з 05.11 по 25.11 за темами.'),
+    'lead': t('WoW Forever вышла 4.11 в 23:00 UTC (05.11 по Киеву). Крупного обновления с тех пор не было, только хотфиксы. Здесь главные хотфиксы Blizzard с 05.11 по 25.11 по темам.',
+              'WoW Forever launched on Nov 4 at 23:00 UTC (Nov 5 in Kyiv). There has been no major update since, only hotfixes. Here are the main Blizzard hotfixes from Nov 5 to Nov 25 by topic.',
+              'WoW Forever вийшла 4.11 о 23:00 UTC (05.11 за Києвом). Великого оновлення відтоді не було, лише хотфікси. Тут головні хотфікси Blizzard з 05.11 по 25.11 за темами.'),
     'tile': t('Хотфиксы Blizzard 05–25.11 по темам: подземелья, классы, PvP, езда', 'Blizzard hotfixes Nov 5–25 by topic: dungeons, classes, PvP, riding', 'Хотфікси Blizzard 05–25.11 за темами: підземелля, класи, PvP, їзда'),
     'pills': [t('Хотфиксы 05.11–25.11', 'Hotfixes Nov 5–25', 'Хотфікси 05.11–25.11'),
               t('Источник — Blizzard', 'Source: Blizzard', 'Джерело — Blizzard')],
@@ -2976,15 +2975,15 @@ GUIDES.append({
     ],
     'sections': [
         {'id': 'now', 'title': t('Что важно сейчас', 'What matters now', 'Що важливо зараз'), 'blocks': [
-            ('list', [t('Подземелья: в каждое — не больше 5 входов в час (было 10). Враги в них дают на 50% больше опыта, за серых врагов опыта нет.',
-                        'Dungeons: at most 5 entries per hour into each one (was 10). Enemies inside give 50% more experience, grey enemies give none.',
-                        'Підземелля: у кожне — не більше 5 входів на годину (було 10). Вороги в них дають на 50% більше досвіду, за сірих ворогів досвіду немає.'),
+            ('list', [t('Подземелья: в каждое — не больше 5 входов в час (было 10). Враги в них дают на 50% больше опыта. Если враг серый хотя бы для одного в группе, опыта за него не получает никто.',
+                        'Dungeons: at most 5 entries per hour into each one (was 10). Enemies inside give 50% more experience. If an enemy is grey to at least one party member, nobody gets experience for it.',
+                        'Підземелля: у кожне — не більше 5 входів на годину (було 10). Вороги в них дають на 50% більше досвіду. Якщо ворог сірий хоча б для одного в групі, досвіду за нього не отримує ніхто.'),
                       t('Паладин и чернокнижник: задание на скакуна теперь даёт Journeyman Riding. Кто прошёл его раньше, получает навык у NPC своего класса.',
                         'Paladins and Warlocks: the class mount quest now grants Journeyman Riding. If you finished it earlier, get the skill from your class NPC.',
                         'Паладин і чорнокнижник: завдання на скакуна тепер дає Journeyman Riding. Хто пройшов його раніше, отримує навичку в NPC свого класу.'),
-                      t('Alterac Valley с 25.11: больше репутации за цели и лейтенантов, враги сильнее, бонус за долгий матч — с 20 минут.',
-                        'Alterac Valley since Nov 25: more reputation for objectives and lieutenants, stronger enemies, the long-match bonus from 20 minutes.',
-                        'Alterac Valley з 25.11: більше репутації за цілі й лейтенантів, вороги сильніші, бонус за довгий матч — з 20 хвилин.'),
+                      t('Alterac Valley с 25.11: за генерала репутации и Чести сильно меньше, за цели и лейтенантов репутации больше. По замыслу Blizzard Честь за матч примерно та же, репутации больше. Враги сильнее, бонус за долгий матч — с 20 минут.',
+                        'Alterac Valley since Nov 25: much less reputation and Honor for the General, more reputation for objectives and lieutenants. Blizzard intends Honor per match to stay about the same and reputation to go up. Stronger enemies, the long-match bonus from 20 minutes.',
+                        'Alterac Valley з 25.11: за генерала репутації й Честі значно менше, за цілі й лейтенантів репутації більше. За задумом Blizzard Честь за матч приблизно та сама, репутації більше. Вороги сильніші, бонус за довгий матч — з 20 хвилин.'),
                       t('Друид Баланса: таланты переделаны 25.11. У кого было 3 и больше очков в Improved Starfire, таланты сброшены — распределите их заново.',
                         'Balance Druids: talents were reworked on Nov 25. If you had 3 or more points in Improved Starfire, your talents were reset: spend them again.',
                         'Друїд Балансу: таланти перероблено 25.11. У кого було 3 й більше очок в Improved Starfire, таланти скинуто — розподіліть їх знову.'),
@@ -2995,28 +2994,35 @@ GUIDES.append({
                       'The 5-per-hour limit counts for each dungeon separately. Hit it in one, go to another.',
                       'Ліміт 5 входів на годину рахується для кожного підземелля окремо. Уперлися — йдіть в інше.')),
         ]},
-        {'id': 'dungeons', 'title': t('Подземелья и опыт', 'Dungeons and experience', 'Підземелля й досвід'), 'blocks': [
+        {'id': 'dungeons', 'title': t('Подземелья, задания и опыт', 'Dungeons, quests and experience', 'Підземелля, завдання й досвід'), 'blocks': [
             _ch([('09.11', t('Враги в подземельях дают на 50% больше опыта', 'Enemies in dungeons give 50% more experience', 'Вороги в підземеллях дають на 50% більше досвіду')),
-                 ('13.11', t('За тривиального (серого) врага группа не получает опыта', 'A group gets no experience for a trivial (grey) enemy', 'За тривіального (сірого) ворога група не отримує досвіду')),
+                 ('09.11', t('Zarla Ober в Alcaz Prison теперь даёт добычу', 'Zarla Ober in Alcaz Prison now drops loot', 'Zarla Ober в Alcaz Prison тепер дає здобич')),
+                 ('10.11', t('Большинство заданий с 48 уровня дополнительно дают золото', 'Most quests of level 48 and higher also reward gold', 'Більшість завдань від 48 рівня додатково дають золото')),
+                 ('10.11', t('Shatterspear Trolls больше не дают опыта', 'Shatterspear Trolls no longer give experience', 'Shatterspear Trolls більше не дають досвіду')),
+                 ('13.11', t('Если враг в подземелье тривиален (серый) хотя бы для одного в группе, опыта за него не получает никто', 'If a dungeon enemy is trivial (grey) to at least one party member, nobody in the group gets experience for it', 'Якщо ворог у підземеллі тривіальний (сірий) хоча б для одного в групі, досвіду за нього не отримує ніхто')),
+                 ('13.11', t('The Drowned City: обычные враги (не боссы) появляются снова через 2 часа (было 1)', 'The Drowned City: non-boss enemies respawn after 2 hours (was 1)', 'The Drowned City: звичайні вороги (не боси) з’являються знову через 2 години (було 1)')),
                  ('20.11', t('В каждое подземелье — не больше 5 входов в час (было 10)', 'Each dungeon can be entered at most 5 times per hour (was 10)', 'У кожне підземелля — не більше 5 входів на годину (було 10)')),
                  ('23.11', t('Obsidian Sentinel в Ульдамане снова даёт добычу', 'Obsidian Sentinel in Uldaman drops loot again', 'Obsidian Sentinel в Uldaman знову дає здобич'))]),
         ]},
         {'id': 'classes', 'title': t('Классы', 'Classes', 'Класи'), 'blocks': [
             ('table', {'head': _CH_CLS_HEAD, 'rows': [
-                ['10.11', (t('Шаман', 'Shaman', 'Шаман'), 'classes/shaman/'), t('Удар бури наносит 100% урона оружием (было 150%), откат 8 сек (было 6)', 'Stormstrike deals 100% weapon damage (was 150%), cooldown 8 sec (was 6)', 'Stormstrike завдає 100% шкоди зброєю (було 150%), відкат 8 с (було 6)'), _HF],
-                ['10.11', (t('Охотник', 'Hunter', 'Мисливець'), 'classes/hunter/'), t('Здоровье питомца 115% (было 150%)', 'Pet health is 115% (was 150%)', 'Здоров’я улюбленця 115% (було 150%)'), _HF],
-                ['10.11', (t('Друид', 'Druid', 'Друїд'), 'classes/druid/'), t('Природная стремительность делает Буйный рост мгновенным', 'Nature’s Swiftness makes Wild Growth instant', 'Nature’s Swiftness робить Wild Growth миттєвим'), _HF],
-                ['13.11', (t('Друид', 'Druid', 'Друїд'), 'classes/druid/'), t('Коэффициент от силы исцеления у Буйного роста 6,6% (было 3,3%), в движении он не читается', 'Wild Growth’s spell healing coefficient is 6.6% (was 3.3%), and it cannot be cast while moving', 'Коефіцієнт сили зцілення у Wild Growth 6,6% (було 3,3%), у русі воно не читається'), _HF],
-                ['16.11', (t('Жрец', 'Priest', 'Жрець'), 'classes/priest/'), t('Объятия вампира лечат на 10% от урона (было 20%)', 'Vampiric Embrace heals for 10% of damage (was 20%)', 'Vampiric Embrace лікує на 10% від шкоди (було 20%)'), _HF],
-                ['25.11', (t('Паладин', 'Paladin', 'Паладин'), 'classes/paladin/'), t('Экзорцизм может наносить критический урон, Oath of Light длится 60 минут', 'Exorcism can now crit, and Oath of Light lasts 60 minutes', 'Exorcism тепер може завдавати критичної шкоди, Oath of Light триває 60 хвилин'), _HF],
-                ['25.11', (t('Друид · Баланс', 'Druid · Balance', 'Друїд · Баланс'), 'classes/druid/'), t('Улучшенный гнев стал Starlight Wrath, Улучшенный лунный огонь — Moon and Stars, Moonfury — Dreamstate', 'Improved Wrath became Starlight Wrath, Improved Moonfire became Moon and Stars, Moonfury became Dreamstate', 'Improved Wrath став Starlight Wrath, Improved Moonfire — Moon and Stars, Moonfury — Dreamstate'), _HF],
-                ['25.11', (t('Друид · Баланс', 'Druid · Balance', 'Друїд · Баланс'), 'classes/druid/'), t('В Improved Starfire теперь 2 очка (было 5), 8 и 15%. У кого было 3 и больше очков, таланты сброшены', 'Improved Starfire now has 2 points (was 5), 8 and 15%. Druids with 3 or more points in it had their talents reset', 'В Improved Starfire тепер 2 очки (було 5), 8 і 15%. У кого було 3 й більше очок, таланти скинуто'), _HF],
-                ['25.11', (t('Друид · Баланс', 'Druid · Balance', 'Друїд · Баланс'), 'classes/druid/'), t('Затмение добавляет шанс крита Гнева, Облик лунного совуха усиливает урон тайной магией и силами природы', 'Eclipse adds Wrath crit chance, and Moonkin Form increases Arcane and Nature damage', 'Eclipse додає шанс криту Wrath, Moonkin Form посилює шкоду тайною магією й силами природи'), _HF],
+                ['10.11', (t('Шаман · Совершенствование', 'Shaman · Enhancement', 'Шаман · Вдосконалення'), 'classes/shaman/'), t('Удар бури наносит 100% урона оружием (было 150%), откат 8 сек (было 6)', 'Stormstrike deals 100% weapon damage (was 150%), cooldown 8 sec (was 6)', 'Stormstrike завдає 100% шкоди зброєю (було 150%), відкат 8 с (було 6)')],
+                ['10.11', (t('Шаман · Совершенствование', 'Shaman · Enhancement', 'Шаман · Вдосконалення'), 'classes/shaman/'), t('Гибкость разума переводит в силу атаки меньше интеллекта (33/66/100%). Оружие Водоворота: −20% ко времени и цене заклинания за заряд, 6–10 срабатываний в минуту. Билд снова под Windfury, а не под силу заклинаний', 'Mental Dexterity converts less Intellect to Attack Power (33/66/100%). Maelstrom Weapon: 20% less cast time and mana cost per stack, 6–10 procs per minute. The build goes back to Windfury, away from Spell Power', 'Mental Dexterity перетворює на силу атаки менше інтелекту (33/66/100%). Maelstrom Weapon: −20% до часу й ціни закляття за заряд, 6–10 спрацювань на хвилину. Білд знову під Windfury, а не під силу заклять')],
+                ['10.11', (t('Чернокнижник · Колдовство', 'Warlock · Affliction', 'Чорнокнижник · Прокляття'), 'classes/warlock/'), t('Смятие переделано: длится 6 сек, урон −30%, и пока его поддерживают, Порча, Вытягивание жизни и Bane of Agony на цели тикают вдвое чаще. Вытягивание души усиливает Похищение жизни, Похищение души и Смятие до 36%', 'Wrack reworked: it lasts 6 sec with 30% less damage, and while you channel it, Corruption, Siphon Life and Bane of Agony on the target tick twice as fast. Soul Siphon boosts Drain Life, Drain Soul and Wrack by up to 36%', 'Wrack перероблено: триває 6 с, шкода −30%, і поки його підтримують, Corruption, Siphon Life і Bane of Agony на цілі тікають удвічі частіше. Soul Siphon посилює Drain Life, Drain Soul і Wrack до 36%')],
+                ['10.11', (t('Охотник', 'Hunter', 'Мисливець'), 'classes/hunter/'), t('Здоровье питомца 115% (было 150%)', 'Pet health is 115% (was 150%)', 'Здоров’я улюбленця 115% (було 150%)')],
+                ['10.11', (t('Друид', 'Druid', 'Друїд'), 'classes/druid/'), t('Природная стремительность делает Буйный рост мгновенным', 'Nature’s Swiftness makes Wild Growth instant', 'Nature’s Swiftness робить Wild Growth миттєвим')],
+                ['13.11', (t('Друид', 'Druid', 'Друїд'), 'classes/druid/'), t('Коэффициент от силы исцеления у Буйного роста 6,6% (было 3,3%), в движении он не читается', 'Wild Growth’s spell healing coefficient is 6.6% (was 3.3%), and it cannot be cast while moving', 'Коефіцієнт сили зцілення у Wild Growth 6,6% (було 3,3%), у русі воно не читається')],
+                ['16.11', (t('Жрец', 'Priest', 'Жрець'), 'classes/priest/'), t('Объятия вампира лечат на 10% от урона (было 20%)', 'Vampiric Embrace heals for 10% of damage (was 20%)', 'Vampiric Embrace лікує на 10% від шкоди (було 20%)')],
+                ['25.11', (t('Разбойник', 'Rogue', 'Розбійник'), 'classes/rogue/'), t('Все яды и Ослепляющий порошок временно становятся персональными при получении, пока Blizzard исправляет ошибку', 'All Rogue poisons and Blinding Powder are temporarily bind on pickup while Blizzard fixes a bug', 'Усі отрути й Blinding Powder тимчасово стають прив’язаними при отриманні, поки Blizzard виправляє помилку')],
+                ['25.11', (t('Паладин', 'Paladin', 'Паладин'), 'classes/paladin/'), t('Экзорцизм может наносить критический урон, Oath of Light длится 60 минут', 'Exorcism can now crit, and Oath of Light lasts 60 minutes', 'Exorcism тепер може завдавати критичної шкоди, Oath of Light триває 60 хвилин')],
+                ['25.11', (t('Друид · Баланс', 'Druid · Balance', 'Друїд · Баланс'), 'classes/druid/'), t('Улучшенный гнев стал Starlight Wrath, Улучшенный лунный огонь — Moon and Stars, Moonfury — Dreamstate', 'Improved Wrath became Starlight Wrath, Improved Moonfire became Moon and Stars, Moonfury became Dreamstate', 'Improved Wrath став Starlight Wrath, Improved Moonfire — Moon and Stars, Moonfury — Dreamstate')],
+                ['25.11', (t('Друид · Баланс', 'Druid · Balance', 'Друїд · Баланс'), 'classes/druid/'), t('В Improved Starfire теперь 2 очка (было 5), 8 и 15%. У кого было 3 и больше очков, таланты сброшены', 'Improved Starfire now has 2 points (was 5), 8 and 15%. Druids with 3 or more points in it had their talents reset', 'В Improved Starfire тепер 2 очки (було 5), 8 і 15%. У кого було 3 й більше очок, таланти скинуто')],
+                ['25.11', (t('Друид · Баланс', 'Druid · Balance', 'Друїд · Баланс'), 'classes/druid/'), t('Затмение добавляет шанс крита Гнева, Облик лунного совуха усиливает урон тайной магией и силами природы', 'Eclipse adds Wrath crit chance, and Moonkin Form increases Arcane and Nature damage', 'Eclipse додає шанс криту Wrath, Moonkin Form посилює шкоду тайною магією й силами природи')],
             ]}),
         ]},
         {'id': 'pvp', 'title': t('PvP и Alterac Valley', 'PvP and Alterac Valley', 'PvP і Alterac Valley'), 'blocks': [
             _ch([('17.11', t('Задания Battle for Alterac Valley — с 58 уровня', 'The Battle for Alterac Valley quests require level 58', 'Завдання Battle for Alterac Valley — з 58 рівня')),
-                 ('25.11', t('Больше репутации за цели (башни, кладбища, шахты), за NPC врага и особенно за лейтенантов. Общая репутация и Честь за матч ниже', 'More reputation for objectives (towers, graveyards, mines), for enemy NPCs and especially for lieutenants. Overall reputation and Honor per match are lower', 'Більше репутації за цілі (вежі, кладовища, шахти), за NPC ворога й особливо за лейтенантів. Загальна репутація й Честь за матч нижчі')),
+                 ('25.11', t('За генерала врага репутации и Чести сильно меньше. За цели (башни, кладбища, шахты) больше репутации и немного больше Чести, за NPC врага и особенно за лейтенантов — больше репутации. По замыслу Blizzard Честь за матч примерно та же, репутации больше', 'Much less reputation and Honor for killing the enemy General. Objectives (towers, graveyards, mines) give more reputation and slightly more Honor, enemy NPCs and especially lieutenants give more reputation. Blizzard intends Honor per match to stay about the same and reputation to go up', 'За генерала ворога репутації й Честі значно менше. За цілі (вежі, кладовища, шахти) більше репутації й трохи більше Честі, за NPC ворога й особливо за лейтенантів — більше репутації. За задумом Blizzard Честь за матч приблизно та сама, репутації більше')),
                  ('25.11', t('Бонус репутации за долгий матч — с 20 минут (в Classic Era с 60)', 'The long-match reputation bonus starts at 20 minutes (60 in Classic Era)', 'Бонус репутації за довгий матч — з 20 хвилин (у Classic Era з 60)')),
                  ('25.11', t('У всех существ врага больше урона и здоровья, генералы бьют сильнее. Пока цели стоят, генералы и Warmaster/Marshal ещё сильнее', 'All enemy creatures have more damage and health, and Generals hit harder. While objectives stand, Generals and Warmasters/Marshals are stronger still', 'Усі істоти ворога мають більше шкоди й здоров’я, генерали б’ють сильніше. Поки цілі стоять, генерали й Warmaster/Marshal ще сильніші')),
                  ('25.11', t('Warmaster и Marshal возвращаются на место, если выйти с ними из их комнат, и замечают игроков издалека', 'Warmasters and Marshals reset if pulled out of their rooms and notice players from farther away', 'Warmaster і Marshal повертаються на місце, якщо вивести їх зі своїх кімнат, і помічають гравців здалеку')),
@@ -3038,14 +3044,15 @@ GUIDES.append({
                  ('25.11', t('Задания на скакуна дают Journeyman Riding: Justice and Retribution (паладин-нежить), Judgment and Redemption (паладин — человек или дворф), Dreadsteed of Xoroth (все чернокнижники)', 'The mount quests grant Journeyman Riding: Justice and Retribution (Undead Paladins), Judgment and Redemption (Human and Dwarf Paladins), Dreadsteed of Xoroth (all Warlocks)', 'Завдання на скакуна дають Journeyman Riding: Justice and Retribution (паладин-нежить), Judgment and Redemption (паладин — людина або дворф), Dreadsteed of Xoroth (усі чорнокнижники)'))]),
             ('text', [t('Прошли задание раньше — навык выдаёт NPC класса:', 'Finished the quest earlier? Your class NPC grants the skill:', 'Пройшли завдання раніше — навичку видає NPC класу:')]),
             ('table', {'head': [t('Кто', 'Who', 'Хто'), 'NPC', t('Где', 'Where', 'Де')], 'rows': [
-                [t('Паладин Альянса', 'Alliance Paladin', 'Паладин Альянсу'), 'Lord Grayson Shadowbreaker', t('Собор Света, Штормград', 'Cathedral of Light, Stormwind', 'Cathedral of Light, Stormwind')],
+                [t('Паладин Альянса', 'Alliance Paladin', 'Паладин Альянсу'), 'Lord Grayson Shadowbreaker', t('Cathedral of Light, Stormwind City', 'Cathedral of Light, Stormwind', 'Cathedral of Light, Stormwind')],
                 [t('Паладин-нежить', 'Undead Paladin', 'Паладин-нежить'), 'Danitha Morr', 'Bandarion Keep'],
-                [t('Чернокнижник Альянса', 'Alliance Warlock', 'Чорнокнижник Альянсу'), 'Ursula Deline', t('The Slaughtered Lamb, Штормград', 'The Slaughtered Lamb, Stormwind', 'The Slaughtered Lamb, Stormwind')],
-                [t('Чернокнижник Орды', 'Horde Warlock', 'Чорнокнижник Орди'), 'Zevrost', t('Cleft of Shadow, Оргриммар', 'Cleft of Shadow, Orgrimmar', 'Cleft of Shadow, Orgrimmar')],
+                [t('Чернокнижник Альянса', 'Alliance Warlock', 'Чорнокнижник Альянсу'), 'Ursula Deline', t('The Slaughtered Lamb, Stormwind City', 'The Slaughtered Lamb, Stormwind', 'The Slaughtered Lamb, Stormwind')],
+                [t('Чернокнижник Орды', 'Horde Warlock', 'Чорнокнижник Орди'), 'Zevrost', t('Cleft of Shadow, Orgrimmar', 'Cleft of Shadow, Orgrimmar', 'Cleft of Shadow, Orgrimmar')],
             ]}),
         ]},
-        {'id': 'ui', 'title': t('Интерфейс', 'Interface', 'Інтерфейс'), 'blocks': [
-            _ch([('20.11', t('Поиск группы показывает верное число групп', 'The group finder shows the correct number of groups', 'Пошук групи показує правильну кількість груп'))]),
+        {'id': 'ui', 'title': t('Интерфейс и сервисы', 'Interface and services', 'Інтерфейс і сервіси'), 'blocks': [
+            _ch([('11.11', t('Восстановление предметов (Item Restoration) отключено, пока Blizzard исправляет критическую ошибку', 'Item Restoration is disabled while Blizzard fixes a critical bug', 'Відновлення предметів (Item Restoration) вимкнено, поки Blizzard виправляє критичну помилку')),
+                 ('20.11', t('Поиск группы показывает верное число групп', 'The group finder shows the correct number of groups', 'Пошук групи показує правильну кількість груп'))]),
         ]},
     ],
 })
