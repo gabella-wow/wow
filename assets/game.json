@@ -191,6 +191,7 @@
  "sets": {
   "guide": [
    "name-reservation",
+   "changes",
    "launch-checklist",
    "launch-day",
    "leveling",
