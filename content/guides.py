@@ -3095,7 +3095,7 @@ GUIDES.append({
         (t('Blizzard: рейды 09.12', 'Blizzard: raids on Dec 9', 'Blizzard: рейди 09.12'), RAIDS_URL),
         (t('Blizzard: Legacy', 'Blizzard: Legacy', 'Blizzard: Legacy'), 'https://news.blizzard.com/en-gb/article/24307383'),
         (t('Method: рейды Forever (28.10.2026)', 'Method: Forever raids (Oct 28, 2026)', 'Method: рейди Forever (28.10.2026)'), _M_RAIDS),
-        (t('Method: допуск в Onyxia’s Lair (23.11.2026)', 'Method: Onyxia’s Lair attunement (Nov 23, 2026)', 'Method: допуск до Onyxia’s Lair (23.11.2026)'), _M_ONY),
+        (t('Method: допуск в Onyxia’s Lair (23.11.2026)', "Method: Onyxia's Lair attunement (Nov 23, 2026)", 'Method: допуск до Onyxia’s Lair (23.11.2026)'), _M_ONY),
         (t('Warcraft Tavern: рейды Forever', 'Warcraft Tavern: Forever raids', 'Warcraft Tavern: рейди Forever'), 'https://www.warcrafttavern.com/forever/guides/raids/'),
         (t('DBM: релизы на GitHub', 'DBM: releases on GitHub', 'DBM: релізи на GitHub'), 'https://github.com/DeadlyBossMods/DeadlyBossMods/releases'),
         (t('BigWigs: релизы на GitHub', 'BigWigs: releases on GitHub', 'BigWigs: релізи на GitHub'), 'https://github.com/BigWigsMods/BigWigs/releases'),
