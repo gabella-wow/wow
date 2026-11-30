@@ -47,9 +47,9 @@ SKIP = t('можно пропустить', 'optional', 'можна пропус
 SRC_LINE = t('Источник: официальные материалы Blizzard и данные беты. Где сайты расходятся, это подписано.',
              'Source: official Blizzard materials and beta data. Where sites disagree, it is noted.',
              'Джерело: офіційні матеріали Blizzard і дані бети. Де сайти розходяться, це підписано.')
-XP_LINE = t('Опыт по данным беты: дополнительный опыт за задания подземелий Blizzard урезала вдвое (01.10), опыт за врагов в подземельях подняла примерно на 20% (08.10).',
-            'Experience per beta data: Blizzard halved the extra experience from dungeon quests (Oct 1) and raised experience from dungeon enemies by about 20% (Oct 8).',
-            'Досвід за даними бети: додатковий досвід за завдання підземель Blizzard урізала вдвічі (01.10), досвід за ворогів у підземеллях підняла приблизно на 20% (08.10).')
+XP_LINE = t('Опыт и входы по хотфиксам Blizzard: с 09.11 враги в подземельях дают на 50% больше опыта, с 13.11 за тривиального (серого) врага группа опыта не получает, с 20.11 — не больше 5 входов в подземелья в час (было 10).',
+            'Experience and entries per Blizzard hotfixes: since Nov 9 dungeon enemies give 50% more experience, since Nov 13 a group gets no experience for a trivial (grey) enemy, and since Nov 20 the limit is 5 dungeon entries per hour (was 10).',
+            'Досвід і входи за хотфіксами Blizzard: з 09.11 вороги в підземеллях дають на 50% більше досвіду, з 13.11 за тривіального (сірого) ворога група досвіду не отримує, з 20.11 — не більше 5 входів у підземелля на годину (було 10).')
 LOOT_WAIT = t('Ждёт данных: наш список предметов беты по спекам ещё не собран. Раздел появится вместе с ним.',
               'Waiting for data: our list of beta items by spec is not compiled yet. The section appears with it.',
               'Чекає на дані: наш список предметів бети за спеками ще не зібраний. Розділ з’явиться разом із ним.')
