@@ -1242,3 +1242,9 @@ Spec cheat sheet: build, talents, leveling and group.
 Your build and a link to share it
 Gear planner
 Boats and flights
+Nov 25 hotfix: Exorcism can now crit, and Oath of Light lasts 60 minutes.
+Nov 10 hotfix: pet health is 115% (was 150%).
+Nov 16 hotfix: Vampiric Embrace heals for 10% of damage (was 20%).
+Nov 10 hotfix: Stormstrike deals 100% weapon damage (was 150%), cooldown 8 sec (was 6).
+Nov 10 and 13 hotfixes: Wild Growth heals for 6.6% (was 3.3%) and cannot be cast while moving, and Nature’s Swiftness makes it instant.
+Nov 25 Balance hotfix: Improved Wrath became Starlight Wrath and Moonfury became Dreamstate; Eclipse adds Wrath crit, and Moonkin Form gives +10% Arcane and Nature damage.

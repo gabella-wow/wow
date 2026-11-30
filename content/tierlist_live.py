@@ -87,17 +87,17 @@ CHANGES_H = {'ru': 'Что изменилось', 'en': 'What changed', 'uk': '�
              'es': 'Qué ha cambiado', 'pt': 'O que mudou', 'it': 'Cosa è cambiato', 'pl': 'Co się zmieniło'}
 
 # ---------- beta texts without a date: the old strings, translated by i18n/<lang>.json ----------
-LEAD_TAIL_BETA = t('Это срез беты 30 уровня, обновим после старта 5 ноября.',
-                   'This is a level 30 beta snapshot; we’ll update it after the Nov 4–5 launch.',
-                   'Це зріз бети на 30 рівні, оновимо його після старту 5 листопада.')
-DESC_BETA = t('Тир-лист WoW Forever: лучшие классы и спеки для PvE, PvP и прокачки по бете 30 уровня. Обновим после старта.',
-              'WoW Forever tier list: best classes and specs for PvE, PvP and leveling from the level 30 beta. Updated after launch.',
-              'Тір-лист WoW Forever: найкращі класи й спеціалізації для PvE, PvP і прокачування за бетою 30 рівня. Оновимо після старту.')
-TIP_BETA = t('По бете. Бета шла с 17.09 по 23.10 на уровне 30: рейдов, полей боя и уровней 31–60 там не было. Обновим после старта 5 ноября.',
-             'Beta data. The beta ran from Sep 17 to Oct 23 at level 30: no raids, battlegrounds or levels 31–60. We’ll update after the Nov 4–5 launch.',
-             'За бетою. Бета тривала з 17 вересня по 23 жовтня на 30 рівні: рейдів, полів бою та рівнів 31–60 там не було. Оновимо після старту 5 листопада.')
+LEAD_TAIL_BETA = t('Это срез беты 23.10; хотфиксы ноября — ниже.',
+                   'This is the Oct 23 beta snapshot; the November hotfixes are below.',
+                   'Це зріз бети 23 жовтня; хотфікси листопада — нижче.')
+DESC_BETA = t('Тир-лист WoW Forever: лучшие классы и спеки для PvE, PvP и прокачки по бете 30 уровня. Хотфиксы ноября — отдельным блоком.',
+              'WoW Forever tier list: best classes and specs for PvE, PvP and leveling from the level 30 beta. The November hotfixes are listed separately.',
+              'Тір-лист WoW Forever: найкращі класи й спеціалізації для PvE, PvP і прокачування за бетою 30 рівня. Хотфікси листопада — окремим блоком.')
+TIP_BETA = t('По бете. Бета шла с 17.09 по 23.10 на уровне 30: рейдов, полей боя и уровней 31–60 там не было. Хотфиксы ноября — в блоке «Что изменилось», оценки по ним не меняли.',
+             'Beta data. The beta ran from Sep 17 to Oct 23 at level 30: no raids, battlegrounds or levels 31–60. The November hotfixes are in “What changed”; the ratings were not changed for them.',
+             'За бетою. Бета тривала з 17 вересня по 23 жовтня на 30 рівні: рейдів, полів бою та рівнів 31–60 там не було. Хотфікси листопада — у блоці «Що змінилося», оцінки через них не змінювали.')
 TILE_BETA = t('Сильные классы и спеки по данным беты', 'Strong classes and specs by beta data', 'Сильні класи й спеціалізації за даними бети')
-AFTER_BETA = t('Обновим после 05.11', 'Updated after Nov 4–5', 'Оновимо після 5 листопада')
+AFTER_BETA = t('Хотфиксы ноября — ниже', 'November hotfixes below', 'Хотфікси листопада — нижче')
 
 
 def fmt(d9, iso):

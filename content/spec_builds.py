@@ -5,7 +5,7 @@
 Правило текста: бета закрыта на 30 уровне, поэтому в таблицах только таланты и очки, в которых сходятся
 Icy Veins и Wowhead (их билды 30 уровня, сверены по калькуляторам 25.10). Где они расходятся — это сказано словами,
 без очков; если оба берут талант с разным числом очков, в таблице меньшее, а большее названо в тексте.
-Раскладку на 51 очко к 60 дадим после старта 05.11.
+Раскладки на 51 очко к 60 пока нет.
 Источник текстов: docs/wow/specs/texts-2026-10-25-spec-builds (не в репо). attach() подключает страницы к GUIDES,
 раздел «Билды и таланты» в тир-листе, ссылки из тир-листа на разделы спеков и плитку хаба."""
 from content.class_guides import t, tx, bt
@@ -14,7 +14,6 @@ SPEC_BUILDS = []
 
 BETA = tx('По бете', 'Beta data', 'За бетою', de='Betadaten', fr='Données de la bêta', pt='Dados da beta')
 SPECS3 = t('3 спека', '3 specs', '3 спеціалізації')
-LATER = t('Обновим после 05.11', 'Updated after Nov 4–5', 'Оновимо після 5 листопада')
 H_TAL = [t('Талант', 'Talent', 'Талант'), t('Очки', 'Points', 'Очки'),
          tx('Зачем', 'Why', 'Навіщо', de='Wozu', es='Para qué', it='A cosa serve', pl='Po co', pt='Para quê')]
 H_ROLES = [tx('Спек', 'Spec', 'Спек', de='Skillung', es='Espec.', fr='Spé', it='Spec.', pl='Spec', pt='Espec.'),
@@ -22,15 +21,15 @@ H_ROLES = [tx('Спек', 'Spec', 'Спек', de='Skillung', es='Espec.', fr='Sp
 TANK, HEALER, DPS = t('Танк', 'Tank', 'Танк'), t('Лекарь', 'Healer', 'Цілитель'), t('Урон', 'Damage', 'Шкода')
 FAQ_T = t('Вопросы', 'Questions', 'Питання')
 WHEN_Q = t('Когда будет полный билд на 60?', 'When will the full level 60 build be out?', 'Коли буде повний білд на 60?')
-WHEN_A = tx('Калькулятор уже полный: все 51 очко до 60 уровня, ряды и требования как в игре. Наши сборки — с беты, где был открыт только 30 уровень. Раскладку на 60 добавим после старта 5 ноября; рейды откроются 09.12.',
-            'The calculator is already complete: all 51 points up to level 60, with rows and requirements as in the game. Our builds come from the beta, which only opened level 30. We will add the level 60 layout after the Nov 4–5 launch; raids open on Dec 9.',
-            'Калькулятор уже повний: усі 51 очко до 60 рівня, ряди й вимоги як у грі. Наші збірки — з бети, де був відкритий лише 30 рівень. Розкладку на 60 додамо після старту 5 листопада; рейди відкриються 9 грудня.',
-            de='Der Rechner ist schon vollständig: alle 51 Punkte bis Stufe 60, Reihen und Voraussetzungen wie im Spiel. Unsere Builds stammen aus der Beta, in der nur Stufe 30 offen war. Die Verteilung für Stufe 60 ergänzen wir nach dem Start am 5. November; Schlachtzüge öffnen am 09.12.',
-            fr='Le calculateur est déjà complet : les 51 points jusqu’au niveau 60, rangées et prérequis comme en jeu. Nos builds viennent de la bêta, qui n’ouvrait que le niveau 30. Nous ajouterons la répartition pour le niveau 60 après le lancement du 5 novembre ; les raids ouvrent le 09/12.',
-            es='La calculadora ya está completa: los 51 puntos hasta el nivel 60, con filas y requisitos como en el juego. Nuestras builds vienen de la beta, que solo abrió el nivel 30. Añadiremos el reparto para el nivel 60 tras el lanzamiento del 5 de noviembre; las bandas abren el 09/12.',
-            pt='A calculadora já está completa: os 51 pontos até o nível 60, com linhas e requisitos como no jogo. Nossas builds vêm da beta, que só abriu o nível 30. Vamos adicionar a distribuição para o nível 60 após o lançamento de 5 de novembro; as raides abrem em 09/12.',
-            it='Il calcolatore è già completo: tutti i 51 punti fino al livello 60, con file e requisiti come nel gioco. Le nostre build vengono dalla beta, che apriva solo il livello 30. Aggiungeremo la distribuzione per il livello 60 dopo il lancio del 5 novembre; le incursioni aprono il 09/12.',
-            pl='Kalkulator jest już pełny: wszystkie 51 punktów do 60 poziomu, rzędy i wymagania jak w grze. Nasze buildy pochodzą z bety, w której był otwarty tylko 30 poziom. Rozkład na 60 dodamy po starcie 5 listopada; raidy otworzą się 09.12.')
+WHEN_A = tx('Калькулятор уже полный: все 51 очко до 60 уровня, ряды и требования как в игре. Наши сборки — с беты, где был открыт только 30 уровень. Раскладки на 60 здесь пока нет; рейды откроются 09.12.',
+            'The calculator is already complete: all 51 points up to level 60, with rows and requirements as in the game. Our builds come from the beta, which only opened level 30. There is no level 60 layout here yet; raids open on Dec 9.',
+            'Калькулятор уже повний: усі 51 очко до 60 рівня, ряди й вимоги як у грі. Наші збірки — з бети, де був відкритий лише 30 рівень. Розкладки на 60 тут поки немає; рейди відкриються 9 грудня.',
+            de='Der Rechner ist schon vollständig: alle 51 Punkte bis Stufe 60, Reihen und Voraussetzungen wie im Spiel. Unsere Builds stammen aus der Beta, in der nur Stufe 30 offen war. Eine Verteilung für Stufe 60 gibt es hier noch nicht; Schlachtzüge öffnen am 09.12.',
+            fr='Le calculateur est déjà complet : les 51 points jusqu’au niveau 60, rangées et prérequis comme en jeu. Nos builds viennent de la bêta, qui n’ouvrait que le niveau 30. La répartition pour le niveau 60 n’est pas encore là ; les raids ouvrent le 09/12.',
+            es='La calculadora ya está completa: los 51 puntos hasta el nivel 60, con filas y requisitos como en el juego. Nuestras builds vienen de la beta, que solo abrió el nivel 30. El reparto para el nivel 60 aún no está aquí; las bandas abren el 09/12.',
+            pt='A calculadora já está completa: os 51 pontos até o nível 60, com linhas e requisitos como no jogo. Nossas builds vêm da beta, que só abriu o nível 30. A distribuição para o nível 60 ainda não está aqui; as raides abrem em 09/12.',
+            it='Il calcolatore è già completo: tutti i 51 punti fino al livello 60, con file e requisiti come nel gioco. Le nostre build vengono dalla beta, che apriva solo il livello 30. La distribuzione per il livello 60 qui non c’è ancora; le incursioni aprono il 09/12.',
+            pl='Kalkulator jest już pełny: wszystkie 51 punktów do 60 poziomu, rzędy i wymagania jak w grze. Nasze buildy pochodzą z bety, w której był otwarty tylko 30 poziom. Rozkładu na 60 jeszcze tu nie ma; raidy otworzą się 09.12.')
 ROLES_NOTE = t('Тиры — из тир-листа беты. В таблицах талантов только то, в чём сходятся Icy Veins и Wowhead; у каждого спека сказано, где они расходятся.',
                'Tiers come from the beta tier list. The talent tables show only what Icy Veins and Wowhead agree on; each spec says where they differ.',
                'Тіри — з тір-листа бети. У таблицях талантів лише те, у чому сходяться Icy Veins і Wowhead; для кожної спеціалізації сказано, де вони розходяться.')
@@ -61,6 +60,14 @@ def _related(cid, labels):
             {'t': t('Лучшая раса', 'Best race', 'Найкраща раса'), 'd': None, 'href': f'guides/best-race/#{cid}', 'art': 'hero_bestrace'},
             {'t': t('Тир-лист', 'Tier list', 'Тір-лист'), 'd': None, 'href': 'guides/tier-list/', 'art': 'hero_tierlist'}]
 
+# November hotfixes (Blizzard), also in classes.py news
+HF_PAL = t('Хотфикс 25.11: Экзорцизм может наносить критический урон, Oath of Light длится 60 минут.', 'Nov 25 hotfix: Exorcism can now crit, and Oath of Light lasts 60 minutes.', 'Хотфікс 25 листопада: Exorcism тепер може завдавати критичної шкоди, Oath of Light триває 60 хвилин.')
+HF_HUN = t('Хотфикс 10.11: здоровье питомца 115% (было 150%).', 'Nov 10 hotfix: pet health is 115% (was 150%).', 'Хотфікс 10 листопада: здоров’я улюбленця 115% (було 150%).')
+HF_PRI = t('Хотфикс 16.11: Объятия вампира лечат на 10% от урона (было 20%).', 'Nov 16 hotfix: Vampiric Embrace heals for 10% of damage (was 20%).', 'Хотфікс 16 листопада: Vampiric Embrace лікує на 10% від шкоди (було 20%).')
+HF_SHA = t('Хотфикс 10.11: Удар бури наносит 100% урона оружием (было 150%), откат 8 сек (было 6).', 'Nov 10 hotfix: Stormstrike deals 100% weapon damage (was 150%), cooldown 8 sec (was 6).', 'Хотфікс 10 листопада: Stormstrike завдає 100% шкоди зброєю (було 150%), відкат 8 с (було 6).')
+HF_DRU = t('Хотфиксы 10 и 13.11: Буйный рост лечит на 6,6% (было 3,3%), не читается в движении, а Природная стремительность делает его мгновенным.', 'Nov 10 and 13 hotfixes: Wild Growth heals for 6.6% (was 3.3%) and cannot be cast while moving, and Nature’s Swiftness makes it instant.', 'Хотфікси 10 і 13 листопада: Wild Growth лікує на 6,6% (було 3,3%), не читається в русі, а Nature’s Swiftness робить його миттєвим.')
+HF_BAL = t('Хотфикс 25.11 для Баланса: Улучшенный гнев стал Starlight Wrath, Moonfury — Dreamstate; Затмение добавляет крит Гнева, Облик лунного совуха даёт +10% к урону тайной магией и силами природы.', 'Nov 25 Balance hotfix: Improved Wrath became Starlight Wrath and Moonfury became Dreamstate; Eclipse adds Wrath crit, and Moonkin Form gives +10% Arcane and Nature damage.', 'Хотфікс 25 листопада для Балансу: Improved Wrath став Starlight Wrath, Moonfury — Dreamstate; Eclipse додає крит Wrath, а Moonkin Form дає +10% до шкоди тайною магією й силами природи.')
+
 
 # ---------- paladin ----------
 
@@ -71,7 +78,7 @@ SPEC_BUILDS.append({
               'Talents, priorities and stats for Protection, Holy and Retribution. This page shows only what Icy Veins and Wowhead agree on.',
               'Таланти, пріоритет і характеристики Захисту, Світла й Відплати. Тут лише те, у чому сходяться Icy Veins і Wowhead.'),
     'tile': t('Защита, Свет, Воздаяние: таланты и приоритет', 'Protection, Holy, Retribution: talents and priorities', 'Захист, Світло, Відплата: таланти й пріоритет'),
-    'pills': [BETA, SPECS3, LATER],
+    'pills': [BETA, SPECS3],
     'sources': [
         ('Icy Veins: Protection Paladin Guide', 'https://www.icy-veins.com/wow-forever/protection-paladin-tank-pve-guide'),
         ('Icy Veins: Holy Paladin Guide', 'https://www.icy-veins.com/wow-forever/holy-paladin-healer-pve-guide'),
@@ -93,7 +100,7 @@ SPEC_BUILDS.append({
                 [t('Воздаяние', 'Retribution', 'Відплата'), DPS, 'A',
                  t('Двуручное оружие, печати, сила заклинаний', 'Two-handed weapon, seals, spell power', 'Дворучна зброя, печатки, сила заклинань')],
             ]}),
-            ('text', [ROLES_NOTE]),
+            ('text', [ROLES_NOTE, HF_PAL]),
         ]},
         {'id': 'protection', 'title': t('Защита: танк', 'Protection: tank', 'Захист: танк'), 'blocks': [
             ('text', [
@@ -224,7 +231,7 @@ SPEC_BUILDS.append({
               'Talents, priorities and stats for Protection, Fury and Arms. This page shows only what Icy Veins and Wowhead agree on.',
               'Таланти, пріоритет і характеристики Захисту, Люті та Зброї. Тут лише те, у чому сходяться Icy Veins і Wowhead.'),
     'tile': t('Защита, Неистовство, Оружие: таланты и приоритет', 'Protection, Fury, Arms: talents and priorities', 'Захист, Лють, Зброя: таланти й пріоритет'),
-    'pills': [BETA, SPECS3, LATER],
+    'pills': [BETA, SPECS3],
     'sources': [
         ('Icy Veins: Protection Warrior Guide', 'https://www.icy-veins.com/wow-forever/protection-warrior-tank-pve-guide'),
         ('Icy Veins: Fury Warrior Guide', 'https://www.icy-veins.com/wow-forever/fury-warrior-melee-dps-pve-guide'),
@@ -386,7 +393,7 @@ SPEC_BUILDS.append({
               'Talents, priorities and stats for Arcane, Fire and Frost. This page shows only what Icy Veins and Wowhead agree on.',
               'Таланти, пріоритет і характеристики Тайної магії, Вогню та Льоду. Тут лише те, у чому сходяться Icy Veins і Wowhead.'),
     'tile': t('Тайная магия, Огонь, Лёд: таланты и приоритет', 'Arcane, Fire, Frost: talents and priorities', 'Тайна магія, Вогонь, Лід: таланти й пріоритет'),
-    'pills': [BETA, SPECS3, LATER],
+    'pills': [BETA, SPECS3],
     'sources': [
         ('Icy Veins: Arcane Mage Guide', 'https://www.icy-veins.com/wow-forever/arcane-mage-ranged-dps-pve-guide'),
         ('Icy Veins: Fire Mage Guide', 'https://www.icy-veins.com/wow-forever/fire-mage-ranged-dps-pve-guide'),
@@ -528,7 +535,7 @@ SPEC_BUILDS.append({
               'Talents, priorities and stats for Beast Mastery, Marksmanship and Survival. This page shows only what Icy Veins and Wowhead agree on.',
               'Таланти, пріоритет і характеристики Володіння звірами, Стрільби та Виживання. Тут лише те, у чому сходяться Icy Veins і Wowhead.'),
     'tile': t('Повелитель зверей, Стрельба, Выживание: таланты и приоритет', 'Beast Mastery, Marksmanship, Survival: talents and priorities', 'Володіння звірами, Стрільба, Виживання: таланти й пріоритет'),
-    'pills': [BETA, SPECS3, LATER],
+    'pills': [BETA, SPECS3],
     'sources': [
         ('Icy Veins: Beast Mastery Hunter Guide', 'https://www.icy-veins.com/wow-forever/beast-mastery-hunter-ranged-dps-pve-guide'),
         ('Icy Veins: Marksmanship Hunter Guide', 'https://www.icy-veins.com/wow-forever/marksmanship-hunter-ranged-dps-pve-guide'),
@@ -549,7 +556,7 @@ SPEC_BUILDS.append({
                 [t('Выживание', 'Survival', 'Виживання'), DPS, 'A',
                  t('Ближний бой с 30 уровня', 'Melee from level 30', 'Ближній бій з 30 рівня')],
             ]}),
-            ('text', [ROLES_NOTE, t('A* у Повелителя зверей и Стрельбы: Noobtoboss ставит их в S, RankedBoost — в A.', 'A* for Beast Mastery and Marksmanship: Noobtoboss puts them in S, RankedBoost in A.', 'A* у Володіння звірами й Стрільби: Noobtoboss ставить їх у S, RankedBoost — в A.')]),
+            ('text', [ROLES_NOTE, t('A* у Повелителя зверей и Стрельбы: Noobtoboss ставит их в S, RankedBoost — в A.', 'A* for Beast Mastery and Marksmanship: Noobtoboss puts them in S, RankedBoost in A.', 'A* у Володіння звірами й Стрільби: Noobtoboss ставить їх у S, RankedBoost — в A.'), HF_HUN]),
         ]},
         {'id': 'beast-mastery', 'title': t('Повелитель зверей: урон', 'Beast Mastery: damage', 'Володіння звірами: шкода'), 'blocks': [
             ('text', [
@@ -682,7 +689,7 @@ SPEC_BUILDS.append({
               'Talents, priorities and stats for Assassination, Combat and Subtlety. This page shows only what Icy Veins and Wowhead agree on.',
               'Таланти, пріоритет і характеристики Ліквідації, Бою та Непомітності. Тут лише те, у чому сходяться Icy Veins і Wowhead.'),
     'tile': t('Ликвидация, Бой, Скрытность: таланты и приоритет', 'Assassination, Combat, Subtlety: talents and priorities', 'Ліквідація, Бій, Непомітність: таланти й пріоритет'),
-    'pills': [BETA, SPECS3, LATER],
+    'pills': [BETA, SPECS3],
     'sources': [
         ('Icy Veins: Assassination Rogue Guide', 'https://www.icy-veins.com/wow-forever/assassination-rogue-melee-dps-pve-guide'),
         ('Icy Veins: Combat Rogue Guide', 'https://www.icy-veins.com/wow-forever/combat-rogue-melee-dps-pve-guide'),
@@ -846,7 +853,7 @@ SPEC_BUILDS.append({
               'Talents, priorities and stats for Discipline, Holy and Shadow. This page shows only what Icy Veins and Wowhead agree on.',
               'Таланти, пріоритет і характеристики Послуху, Світла й Темряви. Тут лише те, у чому сходяться Icy Veins і Wowhead.'),
     'tile': t('Послушание, Свет, Темная магия: таланты и приоритет', 'Discipline, Holy, Shadow: talents and priorities', 'Послух, Світло, Темрява: таланти й пріоритет'),
-    'pills': [BETA, SPECS3, LATER],
+    'pills': [BETA, SPECS3],
     'sources': [
         ('Icy Veins: Discipline Priest Guide', 'https://www.icy-veins.com/wow-forever/discipline-priest-healer-pve-guide'),
         ('Icy Veins: Holy Priest Guide', 'https://www.icy-veins.com/wow-forever/holy-priest-healer-pve-guide'),
@@ -867,7 +874,7 @@ SPEC_BUILDS.append({
                 [t('Темная магия', 'Shadow', 'Темрява'), DPS, 'B*',
                  t('Периодический урон, Объятия вампира лечат группу', 'Damage over time; Vampiric Embrace heals the group', 'Періодична шкода, Vampiric Embrace лікує групу')],
             ]}),
-            ('text', [ROLES_NOTE, t('B* у Света: Noobtoboss и gamer-guides называют его сильным рейдовым лекарем. B* у Темной магии: RankedBoost ставит её в A.', 'B* for Holy: Noobtoboss and gamer-guides call it a strong raid healer. B* for Shadow: RankedBoost puts it in A.', 'B* у Світла: Noobtoboss і gamer-guides називають його сильним рейдовим цілителем. B* у Темряви: RankedBoost ставить її в A.')]),
+            ('text', [ROLES_NOTE, t('B* у Света: Noobtoboss и gamer-guides называют его сильным рейдовым лекарем. B* у Темной магии: RankedBoost ставит её в A.', 'B* for Holy: Noobtoboss and gamer-guides call it a strong raid healer. B* for Shadow: RankedBoost puts it in A.', 'B* у Світла: Noobtoboss і gamer-guides називають його сильним рейдовим цілителем. B* у Темряви: RankedBoost ставить її в A.'), HF_PRI]),
         ]},
         {'id': 'discipline', 'title': t('Послушание: лекарь', 'Discipline: healer', 'Послух: цілитель'), 'blocks': [
             ('text', [
@@ -1001,7 +1008,7 @@ SPEC_BUILDS.append({
               'Talents, priorities and stats for Elemental, Enhancement and Restoration. This page shows only what Icy Veins and Wowhead agree on.',
               'Таланти, пріоритет і характеристики Стихій, Вдосконалення та Зцілення. Тут лише те, у чому сходяться Icy Veins і Wowhead.'),
     'tile': t('Стихии, Совершенствование, Исцеление: таланты и приоритет', 'Elemental, Enhancement, Restoration: talents and priorities', 'Стихії, Вдосконалення, Зцілення: таланти й пріоритет'),
-    'pills': [BETA, SPECS3, LATER],
+    'pills': [BETA, SPECS3],
     'sources': [
         ('Icy Veins: Elemental Shaman Guide', 'https://www.icy-veins.com/wow-forever/elemental-shaman-ranged-dps-pve-guide'),
         ('Icy Veins: Enhancement Shaman Guide', 'https://www.icy-veins.com/wow-forever/enhancement-shaman-melee-dps-pve-guide'),
@@ -1022,7 +1029,7 @@ SPEC_BUILDS.append({
                 [t('Исцеление', 'Restoration', 'Зцілення'), HEALER, 'S',
                  t('Волна исцеления, Тотем прилива маны', 'Healing Wave, Mana Tide Totem', 'Healing Wave, Mana Tide Totem')],
             ]}),
-            ('text', [ROLES_NOTE, t('A* у Совершенствования: RankedBoost ставит его в B. B* у Стихий: RankedBoost ставит их в A.', 'A* for Enhancement: RankedBoost puts it in B. B* for Elemental: RankedBoost puts it in A.', 'A* у Вдосконалення: RankedBoost ставить його в B. B* у Стихій: RankedBoost ставить їх в A.')]),
+            ('text', [ROLES_NOTE, t('A* у Совершенствования: RankedBoost ставит его в B. B* у Стихий: RankedBoost ставит их в A.', 'A* for Enhancement: RankedBoost puts it in B. B* for Elemental: RankedBoost puts it in A.', 'A* у Вдосконалення: RankedBoost ставить його в B. B* у Стихій: RankedBoost ставить їх в A.'), HF_SHA]),
         ]},
         {'id': 'elemental', 'title': t('Стихии: урон', 'Elemental: damage', 'Стихії: шкода'), 'blocks': [
             ('text', [
@@ -1165,7 +1172,7 @@ SPEC_BUILDS.append({
               'Talents, priorities and stats for Affliction, Demonology and Destruction. This page shows only what Icy Veins and Wowhead agree on.',
               'Таланти, пріоритет і характеристики Прокляття, Демонології та Руйнування. Тут лише те, у чому сходяться Icy Veins і Wowhead.'),
     'tile': t('Колдовство, Демонология, Разрушение: таланты и приоритет', 'Affliction, Demonology, Destruction: talents and priorities', 'Прокляття, Демонологія, Руйнування: таланти й пріоритет'),
-    'pills': [BETA, SPECS3, LATER],
+    'pills': [BETA, SPECS3],
     'sources': [
         ('Icy Veins: Affliction Warlock Guide', 'https://www.icy-veins.com/wow-forever/affliction-warlock-ranged-dps-pve-guide'),
         ('Icy Veins: Demonology Warlock Guide', 'https://www.icy-veins.com/wow-forever/demonology-warlock-ranged-dps-pve-guide'),
@@ -1318,7 +1325,7 @@ SPEC_BUILDS.append({
               'Talents, priorities and stats for Balance, Feral and Restoration. This page shows only what Icy Veins and Wowhead agree on.',
               'Таланти, пріоритет і характеристики Балансу, Сили звіра та Зцілення. Тут лише те, у чому сходяться Icy Veins і Wowhead.'),
     'tile': t('Баланс, Сила зверя, Исцеление: таланты и приоритет', 'Balance, Feral, Restoration: talents and priorities', 'Баланс, Сила звіра, Зцілення: таланти й пріоритет'),
-    'pills': [BETA, SPECS3, LATER],
+    'pills': [BETA, SPECS3],
     'sources': [
         ('Icy Veins: Balance Druid Guide', 'https://www.icy-veins.com/wow-forever/balance-druid-ranged-dps-pve-guide'),
         ('Icy Veins: Feral Druid Guide', 'https://www.icy-veins.com/wow-forever/feral-druid-melee-dps-and-tank-pve-guide'),
@@ -1341,7 +1348,7 @@ SPEC_BUILDS.append({
                 [t('Исцеление', 'Restoration', 'Зцілення'), HEALER, 'A',
                  t('Омоложение и Быстрое восстановление', 'Rejuvenation and Swiftmend', 'Rejuvenation і Swiftmend')],
             ]}),
-            ('text', [ROLES_NOTE, t('Многое у друида открывается после 30 уровня, поэтому данных о нём меньше, чем о других классах. У Исцеления gamer-guides ставит S.', 'Much of the Druid unlocks after level 30, so there is less data on it than on other classes. gamer-guides puts Restoration in S.', 'Багато в друїда відкривається після 30 рівня, тож даних про нього менше, ніж про інші класи. Зцілення gamer-guides ставить у S.')]),
+            ('text', [ROLES_NOTE, t('Многое у друида открывается после 30 уровня, поэтому данных о нём меньше, чем о других классах. У Исцеления gamer-guides ставит S.', 'Much of the Druid unlocks after level 30, so there is less data on it than on other classes. gamer-guides puts Restoration in S.', 'Багато в друїда відкривається після 30 рівня, тож даних про нього менше, ніж про інші класи. Зцілення gamer-guides ставить у S.'), HF_DRU, HF_BAL]),
         ]},
         {'id': 'balance', 'title': t('Баланс: урон', 'Balance: damage', 'Баланс: шкода'), 'blocks': [
             ('text', [
@@ -1454,7 +1461,7 @@ SPEC_BUILDS.append({
                 {'id': 'q2', 'q': t('Может ли друид танковать в WoW Forever?', 'Can a Druid tank in WoW Forever?', 'Чи може друїд танкувати у WoW Forever?'),
                  'a': [t('Да, в облике медведя: Primal Bite, Размах и Исступление. В тир-листе беты медведь уступает Паладину и Воину.', 'Yes, in Bear Form: Primal Bite, Swipe and Enrage. On the beta tier list the bear trails Paladin and Warrior.', 'Так, у Bear Form: Primal Bite, Swipe і Enrage. У тір-листі бети ведмідь поступається Паладину й Воїну.')]},
                 {'id': 'q3', 'q': t('Почему о друиде так мало данных?', 'Why is there so little Druid data?', 'Чому про друїда так мало даних?'),
-                 'a': [t('Многое открывается после 30 уровня: Ураган — на 40, урона по площади у кошки пока нет. Билды к 60 появятся после старта.', 'Much of it unlocks after level 30: Hurricane comes at 40, and the cat has no area damage yet. Level 60 builds will follow after launch.', 'Багато відкривається після 30 рівня: Hurricane — на 40, шкоди по площі в кота поки немає. Білди до 60 з’являться після старту.')]},
+                 'a': [t('Многое открывается после 30 уровня: Ураган — на 40, урона по площади у кошки пока нет. Билдов к 60 здесь пока нет.', 'Much of it unlocks after level 30: Hurricane comes at 40, and the cat has no area damage yet. There are no level 60 builds here yet.', 'Багато відкривається після 30 рівня: Hurricane — на 40, шкоди по площі в кота поки немає. Білдів до 60 тут поки немає.')]},
                 {'id': 'q4', 'q': WHEN_Q, 'a': [WHEN_A]},
             ]),
         ]},
