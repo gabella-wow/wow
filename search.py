@@ -15,11 +15,13 @@ import build
 from build import LANGS, page_dir
 import seo
 from content.dungeon_pages import BY_NAME
+from content.guides import GUIDES
 
 HERE = build.HERE
 OUT = os.path.join(HERE, 'assets', 'search')
 SKIP = {'top', 'more', 'others'}          # шапка страницы и плитки «Другие …» — не разделы
 TEXT_MAX = 1500                            # хватает на совпадения и выдержку, индекс языка ~150 КБ
+NOINDEX = {f"guides/{g['slug']}/" for g in GUIDES if g.get('noindex')}   # pages kept only for old links ('noindex': True): not in search
 CLASS_ORDER = ['warrior', 'paladin', 'hunter', 'rogue', 'priest', 'shaman', 'mage', 'warlock', 'druid']
 
 
@@ -96,7 +98,7 @@ def spec_gear(html, path, lang):
 
 def index(lang, meta):
     items, gear = [], []
-    for path in (p for p in meta if lang in meta[p]):
+    for path in (p for p in meta if lang in meta[p] and p not in NOINDEX):
         html = open(os.path.join(HERE, page_dir(lang, path), 'index.html'), encoding='utf-8').read()
         if path.startswith('guides/spec-'):   # spec cheat sheets repeat the builds and leveling pages: search shows those, and their gear
             gear += [(path.split('-')[1], e) for e in spec_gear(html, path, lang)]
