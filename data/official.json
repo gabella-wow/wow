@@ -2428,157 +2428,157 @@
  },
  {
   "id": "us-2403040-1",
-  "sha": "5356a393",
+  "sha": "d022eb0d",
   "date": "2026-11-06",
   "at": "2026-11-06T02:34:10Z",
-  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-25-2026/2403040/1",
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-1-2026/2403040/1",
   "kind": "hotfixes",
   "beta": false,
-  "title_en": "WoW: Forever Hotfixes - November 25, 2026",
-  "n": 248,
-  "upd": "2026-11-25T23:32:03Z",
+  "title_en": "WoW: Forever Hotfixes - December 1, 2026",
+  "n": 280,
+  "upd": "2026-12-01T22:02:03Z",
   "t": {
    "ru": {
     "h": "Хотфиксы от 06.11",
     "src": "Blizzard, на английском",
-    "upd": "обновлено 25.11",
+    "upd": "обновлено 01.12",
     "sum": [
+     "Stamina: 10 → 15",
+     "Stamina: 10 → 15",
      "Друид · Improved Starfire: 5 pt → 2 pt",
      "Жрец · Объятия вампира (Vampiric Embrace): 20% → 10%",
      "Друид · Буйный рост (Wild Growth): 3,3% → 6,6%",
-     "Taran Icebreaker: 1 → 2",
-     "Riverglades: 1000 → 50",
-     "Red Mageweave Bag: 4 → 5"
+     "Taran Icebreaker: 1 → 2"
     ],
-    "more": "Ещё изменений: 242",
+    "more": "Ещё изменений: 274",
     "site": "https://gabella.site/wow/guides/news/",
     "site_t": "Подробнее на сайте"
    },
    "en": {
     "h": "Hotfixes of Nov 6",
     "src": "Blizzard",
-    "upd": "updated Nov 25",
+    "upd": "updated Dec 1",
     "sum": [
+     "Stamina: 10 → 15",
+     "Stamina: 10 → 15",
      "Druid · Improved Starfire: 5 pt → 2 pt",
      "Priest · Vampiric Embrace: 20% → 10%",
      "Druid · Wild Growth: 3.3% → 6.6%",
-     "Taran Icebreaker: 1 → 2",
-     "Riverglades: 1000 → 50",
-     "Red Mageweave Bag: 4 → 5"
+     "Taran Icebreaker: 1 → 2"
     ],
-    "more": "242 more changes",
+    "more": "274 more changes",
     "site": "https://gabella.site/wow/en/guides/news/",
     "site_t": "More on the site"
    },
    "uk": {
     "h": "Хотфікси від 06.11",
     "src": "Blizzard, англійською",
-    "upd": "оновлено 25.11",
+    "upd": "оновлено 01.12",
     "sum": [
+     "Stamina: 10 → 15",
+     "Stamina: 10 → 15",
      "Друїд · Improved Starfire: 5 pt → 2 pt",
      "Жрець · Vampiric Embrace: 20% → 10%",
      "Друїд · Wild Growth: 3,3% → 6,6%",
-     "Taran Icebreaker: 1 → 2",
-     "Riverglades: 1000 → 50",
-     "Red Mageweave Bag: 4 → 5"
+     "Taran Icebreaker: 1 → 2"
     ],
-    "more": "Ще змін: 242",
+    "more": "Ще змін: 274",
     "site": "https://gabella.site/wow/uk/guides/news/",
     "site_t": "Детальніше на сайті"
    },
    "de": {
     "h": "Hotfixes vom 06.11",
     "src": "Blizzard, auf Englisch",
-    "upd": "aktualisiert am 25.11",
+    "upd": "aktualisiert am 01.12",
     "sum": [
+     "Stamina: 10 → 15",
+     "Stamina: 10 → 15",
      "Druide · Improved Starfire: 5 pt → 2 pt",
      "Priester · Vampirumarmung: 20% → 10%",
      "Druide · Wildwuchs: 3,3% → 6,6%",
-     "Taran Icebreaker: 1 → 2",
-     "Riverglades: 1000 → 50",
-     "Red Mageweave Bag: 4 → 5"
+     "Taran Icebreaker: 1 → 2"
     ],
-    "more": "Weitere Änderungen: 242",
+    "more": "Weitere Änderungen: 274",
     "site": "https://gabella.site/wow/de/guides/news/",
     "site_t": "Mehr auf der Seite"
    },
    "fr": {
     "h": "Correctifs du 06.11",
     "src": "Blizzard, en anglais",
-    "upd": "mis à jour le 25.11",
+    "upd": "mis à jour le 01.12",
     "sum": [
+     "Stamina: 10 → 15",
+     "Stamina: 10 → 15",
      "Druide · Improved Starfire: 5 pt → 2 pt",
      "Prêtre · Etreinte vampirique: 20% → 10%",
      "Druide · Croissance sauvage: 3,3% → 6,6%",
-     "Taran Icebreaker: 1 → 2",
-     "Riverglades: 1000 → 50",
-     "Red Mageweave Bag: 4 → 5"
+     "Taran Icebreaker: 1 → 2"
     ],
-    "more": "Autres changements : 242",
+    "more": "Autres changements : 274",
     "site": "https://gabella.site/wow/fr/guides/news/",
     "site_t": "Plus sur le site"
    },
    "es": {
     "h": "Correcciones del 06.11",
     "src": "Blizzard, en inglés",
-    "upd": "actualizado el 25.11",
+    "upd": "actualizado el 01.12",
     "sum": [
+     "Stamina: 10 → 15",
+     "Stamina: 10 → 15",
      "Druida · Improved Starfire: 5 pt → 2 pt",
      "Sacerdote · Unirse a vampírica: 20% → 10%",
      "Druida · Crecimiento salvaje: 3,3% → 6,6%",
-     "Taran Icebreaker: 1 → 2",
-     "Riverglades: 1000 → 50",
-     "Red Mageweave Bag: 4 → 5"
+     "Taran Icebreaker: 1 → 2"
     ],
-    "more": "Más cambios: 242",
+    "more": "Más cambios: 274",
     "site": "https://gabella.site/wow/es/guides/news/",
     "site_t": "Más en la web"
    },
    "pt": {
     "h": "Hotfixes de 06.11",
     "src": "Blizzard, em inglês",
-    "upd": "atualizado em 25.11",
+    "upd": "atualizado em 01.12",
     "sum": [
+     "Stamina: 10 → 15",
+     "Stamina: 10 → 15",
      "Druida · Improved Starfire: 5 pt → 2 pt",
      "Sacerdote · Abraço Vampírico: 20% → 10%",
      "Druida · Crescimento Silvestre: 3,3% → 6,6%",
-     "Taran Icebreaker: 1 → 2",
-     "Riverglades: 1000 → 50",
-     "Red Mageweave Bag: 4 → 5"
+     "Taran Icebreaker: 1 → 2"
     ],
-    "more": "Mais mudanças: 242",
+    "more": "Mais mudanças: 274",
     "site": "https://gabella.site/wow/pt/guides/news/",
     "site_t": "Mais no site"
    },
    "it": {
     "h": "Hotfix del 06.11",
     "src": "Blizzard, in inglese",
-    "upd": "aggiornato il 25.11",
+    "upd": "aggiornato il 01.12",
     "sum": [
+     "Stamina: 10 → 15",
+     "Stamina: 10 → 15",
      "Druido · Improved Starfire: 5 pt → 2 pt",
      "Sacerdote · Abbraccio Vampirico: 20% → 10%",
      "Druido · Crescita Rigogliosa: 3,3% → 6,6%",
-     "Taran Icebreaker: 1 → 2",
-     "Riverglades: 1000 → 50",
-     "Red Mageweave Bag: 4 → 5"
+     "Taran Icebreaker: 1 → 2"
     ],
-    "more": "Altre modifiche: 242",
+    "more": "Altre modifiche: 274",
     "site": "https://gabella.site/wow/it/guides/news/",
     "site_t": "Di più sul sito"
    },
    "pl": {
     "h": "Hotfixy z 06.11",
     "src": "Blizzard, po angielsku",
-    "upd": "zaktualizowano 25.11",
+    "upd": "zaktualizowano 01.12",
     "sum": [
+     "Stamina: 10 → 15",
+     "Stamina: 10 → 15",
      "Druid · Improved Starfire: 5 pt → 2 pt",
      "Priest · Vampiric Embrace: 20% → 10%",
      "Druid · Wild Growth: 3,3% → 6,6%",
-     "Taran Icebreaker: 1 → 2",
-     "Riverglades: 1000 → 50",
-     "Red Mageweave Bag: 4 → 5"
+     "Taran Icebreaker: 1 → 2"
     ],
-    "more": "Więcej zmian: 242",
+    "more": "Więcej zmian: 274",
     "site": "https://gabella.site/wow/pl/guides/news/",
     "site_t": "Więcej na stronie"
    }
