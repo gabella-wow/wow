@@ -1,0 +1,1506 @@
+{
+ "event": "new",
+ "key": "eu-639885-16",
+ "source": "forum",
+ "region": "eu",
+ "topic": 639885,
+ "post": 16,
+ "url": "https://eu.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-1-2026/639885/16",
+ "title": "WoW: Forever Hotfixes - December 1, 2026",
+ "author": "Kaivax",
+ "role": "Community Manager",
+ "created_at": "2026-12-01T22:00:18.541Z",
+ "updated_at": "2026-12-01T22:00:18.541Z",
+ "version": 1,
+ "category": 360,
+ "beta": false,
+ "sha": "1efb5a8ecab896b6ce83ce57dc02afdde17258a0b231a0286c99079bb2d98351",
+ "twin_of": "us-2403040-17",
+ "also": [],
+ "short_news": {
+  "date": "2026-12-01",
+  "at": "2026-12-01T22:00:18Z",
+  "url": "https://eu.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-1-2026/639885/16",
+  "title_en": "WoW: Forever Hotfixes - December 1, 2026",
+  "kind": "hotfixes",
+  "beta": false
+ },
+ "changes": [
+  {
+   "path": [
+    "Classes"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Stamina"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 15,
+     "old": 10,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    10,
+    15,
+    20
+   ],
+   "text": "Stamina now provides 15 health per point (was 10 health per point) of Stamina above 20 points of Stamina.",
+   "h": "2c1528710948"
+  },
+  {
+   "path": [
+    "Classes"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Health granted by bandages, food, and healing potions (including rejuvenation and discolored potions) increased by 25%.",
+   "h": "6d5cfc72d4ed"
+  },
+  {
+   "path": [
+    "Classes"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Mana gained from drinks increased by 25%.",
+   "h": "1e7d6e208244"
+  },
+  {
+   "path": [
+    "Classes",
+    "Druid"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "druid"
+   },
+   "abilities": [
+    "Demoralizing Roar"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Demoralizing Roar now correctly taps targets to the Druid when cast.",
+   "h": "f522f4f938af"
+  },
+  {
+   "path": [
+    "Classes",
+    "Druid",
+    "Feral"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "druid",
+    "spec": "feral"
+   },
+   "abilities": [
+    "Feral Charge",
+    "Prowl"
+   ],
+   "kind": "fix",
+   "pairs": [],
+   "nums": [],
+   "text": "Fixed an issue where Feral Charge (Cat) was causing Prowl to break when the result was No Path Available or No Line of Sight.",
+   "h": "6ba9596c06cb"
+  },
+  {
+   "path": [
+    "Classes",
+    "Mage",
+    "Arcane"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "mage",
+    "spec": "arcane"
+   },
+   "abilities": [
+    "Frostfire Bolt",
+    "Arcane Blast"
+   ],
+   "kind": "fix",
+   "pairs": [],
+   "nums": [],
+   "text": "Fixed an issue where Frostfire Bolt was gaining two times the normal benefit from Arcane Blast stacks.",
+   "h": "4da5d92780b9"
+  },
+  {
+   "path": [
+    "Classes",
+    "Mage",
+    "Arcane"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "mage",
+    "spec": "arcane"
+   },
+   "abilities": [],
+   "kind": "fix",
+   "pairs": [],
+   "nums": [],
+   "text": "Fixed an issue where Blizzard was still rolling for Clearcasting activations at lower ranks and rolling twice on max rank.",
+   "h": "4ca65f9979b9"
+  },
+  {
+   "path": [
+    "Classes",
+    "Mage",
+    "Fire"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "mage",
+    "spec": "fire"
+   },
+   "abilities": [
+    "Heating Up",
+    "Pyroblast"
+   ],
+   "kind": "fix",
+   "pairs": [],
+   "nums": [
+    1
+   ],
+   "text": "Fixed an issue where casting Pyroblast back-to-back caused the second Pyroblast to still benefit from your active Heating Up stacks minus 1.",
+   "h": "0a5453797707"
+  },
+  {
+   "path": [
+    "Classes",
+    "Mage",
+    "Frost"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "mage",
+    "spec": "frost"
+   },
+   "abilities": [
+    "Fingers of Frost"
+   ],
+   "kind": "no_longer",
+   "pairs": [],
+   "nums": [
+    1
+   ],
+   "text": "Fingers of Frost no longer rolls 1 time for every target struck by an Area of Effect. It now rolls 1 time per wave of Blizzard.",
+   "h": "bc8df4ca6b86"
+  },
+  {
+   "path": [
+    "Classes",
+    "Mage",
+    "Frost"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "mage",
+    "spec": "frost"
+   },
+   "abilities": [
+    "Fingers of Frost"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [],
+   "text": "Developers’ notes: There is still a high likelihood that during the entire channeled duration of Blizzard that Fingers of Frost activates, but this will prevent the spamming of the proc while channeling Blizzard.",
+   "h": "1f0711c6cbac"
+  },
+  {
+   "path": [
+    "Classes",
+    "Priest"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "priest"
+   },
+   "abilities": [
+    "Spirit of Redemption",
+    "Soulstone"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [],
+   "text": "Corrected an interaction where Soulstone would not trigger for a Priest with Spirit of Redemption. Soulstone resurrection should not be available after Spirit of Redemption ends.",
+   "h": "1f2b1e30ef5b"
+  },
+  {
+   "path": [
+    "Classes",
+    "Priest"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "priest"
+   },
+   "abilities": [
+    "Shadow Focus"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Shadow Focus now increases the chance that your Mana Burn spell lands.",
+   "h": "391c17125d46"
+  },
+  {
+   "path": [
+    "Classes",
+    "Rogue"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "rogue"
+   },
+   "abilities": [
+    "Hack and Slash"
+   ],
+   "kind": "fix",
+   "pairs": [],
+   "nums": [],
+   "text": "Fixed an issue where the Hack and Slash talent was failing to reapply correctly after resurrecting in a battleground.",
+   "h": "818aea0463e9"
+  },
+  {
+   "path": [
+    "Classes",
+    "Rogue"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "rogue"
+   },
+   "abilities": [
+    "Sap"
+   ],
+   "kind": "no_longer",
+   "pairs": [],
+   "nums": [],
+   "text": "Sap no longer has a chance to increase your weapon skill.",
+   "h": "dd7b290d9829"
+  },
+  {
+   "path": [
+    "Classes",
+    "Rogue",
+    "Sap no longer has a chance to increase your weapon skill."
+   ],
+   "subject": {
+    "type": "class",
+    "id": "rogue"
+   },
+   "abilities": [
+    "Sap no longer has a chance to increase your weapon skill."
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [],
+   "text": "Developers’ notes: This is changed because Sap doesn’t break stealth like it does in Classic Era.",
+   "h": "acb073762132"
+  },
+  {
+   "path": [
+    "Classes",
+    "Shaman"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "shaman"
+   },
+   "abilities": [
+    "Windfury Totem"
+   ],
+   "kind": "fix",
+   "pairs": [],
+   "nums": [],
+   "text": "Fixed an issue where Windfury Totem was not granting its increase to attack power on the attack.",
+   "h": "962020ffc8ba"
+  },
+  {
+   "path": [
+    "Classes",
+    "Warlock"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "warlock"
+   },
+   "abilities": [],
+   "kind": "fix",
+   "pairs": [],
+   "nums": [],
+   "text": "Fixed an issue where succubus and incubus were not getting the correct spell critical strike chance.",
+   "h": "7fe804f54800"
+  },
+  {
+   "path": [
+    "Classes",
+    "Warlock",
+    "Affliction"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "warlock",
+    "spec": "affliction"
+   },
+   "abilities": [
+    "Wrack"
+   ],
+   "kind": "fix",
+   "pairs": [],
+   "nums": [],
+   "text": "Fixed a bug where Wrack was being pushed to player’s action bars whenever they learned it or changed specializations.",
+   "h": "ab5c7df208e5"
+  },
+  {
+   "path": [
+    "Classes",
+    "Warlock",
+    "Demonology"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "warlock",
+    "spec": "demonology"
+   },
+   "abilities": [
+    "Demonic Sacrifice",
+    "Demonic Pact"
+   ],
+   "kind": "fix",
+   "pairs": [],
+   "nums": [],
+   "text": "Fixed an issue where players would lose their Demonic Sacrifice buff whenever they logged in and had a pet active from the Demonic Pact talent.",
+   "h": "2d9be92d6e52"
+  },
+  {
+   "path": [
+    "Classes",
+    "Warlock",
+    "Destruction"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "warlock",
+    "spec": "destruction"
+   },
+   "abilities": [
+    "Bane of Havoc"
+   ],
+   "kind": "fix",
+   "pairs": [],
+   "nums": [],
+   "text": "Fixed an issue where Bane of Havoc would fail to continue functioning under certain conditions such as changing your Bane of Havoc target while the original target was not dead, or the original target despawned with Bane of Havoc active.",
+   "h": "21b985a7069a"
+  },
+  {
+   "path": [
+    "Dungeons"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10,
+    50
+   ],
+   "text": "Damage done by enemies in high-level (50+) dungeons increased by 10%.",
+   "h": "cf6d1934b436"
+  },
+  {
+   "path": [
+    "Dungeons",
+    "Blackmaw Hold"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Blackmaw Hold"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Blackmaw and Legashi creatures in the exterior portion of Blackmaw Hold should now properly leash at a reasonable distance.",
+   "h": "950eb2f2bf00"
+  },
+  {
+   "path": [
+    "Dungeons",
+    "City of Dalaran"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "no_longer",
+   "pairs": [],
+   "nums": [],
+   "text": "The lever to open the Sewer Grate entering the city should no longer become inactive and unable to use for long periods of time.",
+   "h": "80d13626f2ff"
+  },
+  {
+   "path": [
+    "Dungeons",
+    "Dire Maul"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "no_longer",
+   "pairs": [],
+   "nums": [],
+   "text": "Immol’thar should no longer fail to respawn when reset.",
+   "h": "12e88ad4bd53"
+  },
+  {
+   "path": [
+    "Dungeons",
+    "Dire Maul"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "no_longer",
+   "pairs": [],
+   "nums": [],
+   "text": "Tsu’zee should no longer fail to respawn when reset.",
+   "h": "999b20192023"
+  },
+  {
+   "path": [
+    "Dungeons",
+    "Excavation Site: Wetlands"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Muculet Rot effect reduced.",
+   "h": "e1f424a4c290"
+  },
+  {
+   "path": [
+    "Dungeons",
+    "Scholomance"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "no_longer",
+   "pairs": [],
+   "nums": [],
+   "text": "Rattlegore should no longer fail to respawn when reset.",
+   "h": "5d576995a97b"
+  },
+  {
+   "path": [
+    "Dungeons",
+    "Stratholme"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "no_longer",
+   "pairs": [],
+   "nums": [],
+   "text": "Timmy the Cruel should no longer fail to respawn when reset.",
+   "h": "14efdaa31844"
+  },
+  {
+   "path": [
+    "Dungeons",
+    "Stratholme"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "no_longer",
+   "pairs": [],
+   "nums": [],
+   "text": "Ramstein the Gorger should no longer fail to respawn when reset.",
+   "h": "9958a3df6182"
+  },
+  {
+   "path": [
+    "Dungeons",
+    "Stratholme"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Stratholme"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "The gates and doors inside Stratholme should now properly Close and Open when Baron Rivendare enters and leave combat.",
+   "h": "e8620f9d2ff1"
+  },
+  {
+   "path": [
+    "Dungeons",
+    "Stratholme"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Loot from Jarien and Sothos is now granted to the party (was lootable by the player who opened the chest).",
+   "h": "da85ac16e2ed"
+  },
+  {
+   "path": [
+    "Enemies and NPCs"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Damage done by all outdoor world enemies increased by 20%.",
+   "h": "15dbe5e87762"
+  },
+  {
+   "path": [
+    "Enemies and NPCs"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "no_longer",
+   "pairs": [],
+   "nums": [],
+   "text": "The Blackthorne’s Ward buff that Blackthorne Cultists on the Summit of Eternity cast can no longer be purged by ordinary dispel effects and now correctly reduces damage taken.",
+   "h": "57c0d3565502"
+  },
+  {
+   "path": [
+    "Enemies and NPCs"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "no_longer",
+   "pairs": [],
+   "nums": [],
+   "text": "Executor Asharell should no longer despawn immediately after being slain.",
+   "h": "63adf74d0f2d"
+  },
+  {
+   "path": [
+    "Enemies and NPCs"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Furze"
+   ],
+   "kind": "no_longer",
+   "pairs": [],
+   "nums": [],
+   "text": "Furze can no longer be engaged in combat.",
+   "h": "c666f5eac5ca"
+  },
+  {
+   "path": [
+    "Items"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "The Magician’s Cord purchased with Undermine Reals is now available to priests and warlocks.",
+   "h": "6a931adb05be"
+  },
+  {
+   "path": [
+    "Items"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Don Rodrigo’s Band"
+   ],
+   "kind": "no_longer",
+   "pairs": [],
+   "nums": [],
+   "text": "Don Rodrigo’s Band is no longer class restricted.",
+   "h": "60fd4dd1b21d"
+  },
+  {
+   "path": [
+    "Items"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "The Plated Armorfish",
+    "Dire Bear Form",
+    "Bear Form"
+   ],
+   "kind": "no_longer",
+   "pairs": [],
+   "nums": [],
+   "text": "The Plated Armorfish no longer has its Armor multiplied by Bear Form and Dire Bear Form.",
+   "h": "ac2183716d45"
+  },
+  {
+   "path": [
+    "Items"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "fix",
+   "pairs": [],
+   "nums": [],
+   "text": "Fixed an issue where some Bleed effects on items like the Barman Shanker were incorrectly flagged to interact partially with the target’s armor.",
+   "h": "f2885fa410b1"
+  },
+  {
+   "path": [
+    "Player versus Player"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Stamina"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 15,
+     "old": 10,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    10,
+    15,
+    20
+   ],
+   "text": "Stamina now provides 15 health per point (was 10 health per point) of Stamina above 20 points of Stamina.",
+   "h": "2c1528710948"
+  },
+  {
+   "path": [
+    "Player versus Player"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Health granted by bandages, food, and healing potions (including rejuvenation and discolored potions) increased by 25%.",
+   "h": "6d5cfc72d4ed"
+  },
+  {
+   "path": [
+    "Player versus Player"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Mana gained from drinks increased by 25%.",
+   "h": "1e7d6e208244"
+  },
+  {
+   "path": [
+    "Player versus Player",
+    "Mage"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "mage"
+   },
+   "abilities": [
+    "Frigid Power"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Frigid Power is now categorized as Magic and can be dispelled.",
+   "h": "5fa4bb3d897f"
+  },
+  {
+   "path": [
+    "Professions",
+    "Cooking"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Skywall"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Pincer Bites and Skywall Souffle now require Mild Spices to craft rather than Simple Flour.",
+   "h": "cee4638e05f8"
+  },
+  {
+   "path": [
+    "Professions",
+    "Cooking"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Skywall Souffle"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Skywall Souffle now only requires one Small Egg to craft.",
+   "h": "33b904ad3bb7"
+  },
+  {
+   "path": [
+    "Races",
+    "Undead"
+   ],
+   "subject": {
+    "type": "race",
+    "id": "undead"
+   },
+   "abilities": [
+    "Touch of the Grave",
+    "Frost Nova"
+   ],
+   "kind": "no_longer",
+   "pairs": [],
+   "nums": [],
+   "text": "Touch of the Grave can no longer activate on targets affected by breakable crowd control or roots, such as Frost Nova.",
+   "h": "1ce2d05762ed"
+  },
+  {
+   "path": [
+    "Quests"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Tanaris"
+   ],
+   "kind": "fix",
+   "pairs": [],
+   "nums": [
+    4711
+   ],
+   "text": "Tanaris - Fixed an issue where the Model 4711-FTZ Power Source would not clean up from bags after completing the quest “Tanaris Field Sampling.”",
+   "h": "ea27d0e01b5f"
+  },
+  {
+   "path": [
+    "Quests"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Dustwallow Marsh"
+   ],
+   "kind": "fix",
+   "pairs": [],
+   "nums": [],
+   "text": "Dustwallow Marsh - Fixed an issue where players could fail to spy on Jaina during the quest “The Return of the King?”",
+   "h": "53e714b40171"
+  }
+ ],
+ "new_lines": [
+  "2c1528710948",
+  "6d5cfc72d4ed",
+  "1e7d6e208244",
+  "60520c826e17",
+  "f522f4f938af",
+  "6ba9596c06cb",
+  "4da5d92780b9",
+  "4ca65f9979b9",
+  "0a5453797707",
+  "bc8df4ca6b86",
+  "1f0711c6cbac",
+  "1f2b1e30ef5b",
+  "391c17125d46",
+  "818aea0463e9",
+  "dd7b290d9829",
+  "acb073762132",
+  "962020ffc8ba",
+  "7fe804f54800",
+  "ab5c7df208e5",
+  "2d9be92d6e52",
+  "21b985a7069a",
+  "cf6d1934b436",
+  "d48d67129239",
+  "950eb2f2bf00",
+  "80d13626f2ff",
+  "12e88ad4bd53",
+  "999b20192023",
+  "e1f424a4c290",
+  "5d576995a97b",
+  "14efdaa31844",
+  "9958a3df6182",
+  "e8620f9d2ff1",
+  "da85ac16e2ed",
+  "15dbe5e87762",
+  "9d27f161f91a",
+  "57c0d3565502",
+  "63adf74d0f2d",
+  "c666f5eac5ca",
+  "9baabd056cb0",
+  "6a931adb05be",
+  "60fd4dd1b21d",
+  "5cf0a0366748",
+  "ac2183716d45",
+  "f2885fa410b1",
+  "2c1528710948",
+  "6d5cfc72d4ed",
+  "1e7d6e208244",
+  "0a647fd04b89",
+  "5fa4bb3d897f",
+  "cee4638e05f8",
+  "33b904ad3bb7",
+  "f22b9cf1ec59",
+  "1ce2d05762ed",
+  "ea27d0e01b5f",
+  "53e714b40171"
+ ],
+ "gone_lines": [],
+ "outdated": [],
+ "to_check": [
+  "assets/hero/en.json",
+  "classes/mage/",
+  "guides/best-race/",
+  "guides/builds-mage/",
+  "guides/builds-paladin/",
+  "guides/builds-priest/",
+  "guides/dungeons/",
+  "guides/dungeons/blackmaw-hold/",
+  "guides/dungeons/excavation-site-wetlands/",
+  "guides/leveling-druid/",
+  "guides/leveling-mage/",
+  "guides/leveling-paladin/",
+  "guides/leveling-priest/",
+  "guides/leveling-rogue/",
+  "guides/leveling-warlock/",
+  "guides/leveling-warrior/",
+  "guides/leveling/",
+  "guides/raids/",
+  "guides/spec-mage-arcane/",
+  "guides/spec-mage-fire/",
+  "guides/spec-mage-frost/",
+  "guides/spec-paladin-protection/",
+  "guides/spec-priest-discipline/",
+  "guides/spec-priest-holy/",
+  "guides/spec-priest-shadow/",
+  "guides/spec-warrior-arms/",
+  "guides/spec-warrior-protection/",
+  "races/skyborne-alliance/",
+  "races/undead/"
+ ],
+ "check": [
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Stamina",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 15,
+     "old": 10,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "2c1528710948",
+   "findings": [
+    {
+     "page": "guides/builds-paladin/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Stamina first, Mobalytics puts Strength first"
+    },
+    {
+     "page": "guides/dungeons/excavation-site-wetlands/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Stamina and Spirit"
+    },
+    {
+     "page": "guides/leveling-mage/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Stamina"
+    },
+    {
+     "page": "guides/leveling-paladin/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Stamina"
+    },
+    {
+     "page": "guides/leveling-priest/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Stamina"
+    },
+    {
+     "page": "guides/leveling-rogue/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Stamina"
+    },
+    {
+     "page": "guides/leveling-warlock/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Stamina is worth more to a Warlock than to other casters: the more health you have, the more mana Life Tap gives (War"
+    },
+    {
+     "page": "guides/leveling-warrior/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Stamina for dungeons"
+    },
+    {
+     "page": "guides/spec-mage-arcane/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Stamina › Mana per 5 s Icy Veins"
+    },
+    {
+     "page": "guides/spec-mage-fire/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Stamina › Mana per 5 s Icy Veins"
+    },
+    {
+     "page": "guides/spec-paladin-protection/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Stamina, +5 stamina Chest — Enchant Chest - Superior Stamina, +8 stamina Boots — Enchant Boots - Stamina, +5 stamina "
+    },
+    {
+     "page": "guides/spec-warrior-arms/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Stamina Icy Veins"
+    },
+    {
+     "page": "guides/spec-warrior-protection/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Stamina › Crit Icy Veins"
+    }
+   ],
+   "sources": [
+    "content/class_guides.py:183",
+    "content/class_guides.py:316",
+    "content/class_guides.py:590",
+    "content/class_guides.py:738",
+    "content/class_guides.py:1004",
+    "content/class_guides.py:1132",
+    "content/spec_builds.py:119",
+    "content/dungeon_pages.py:1313"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "druid"
+   },
+   "ability": "Demoralizing Roar",
+   "kind": "changed",
+   "pairs": [],
+   "h": "f522f4f938af",
+   "findings": [
+    {
+     "page": "guides/leveling-druid/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Demoralizing Roar The first form"
+    }
+   ],
+   "sources": [
+    "content/class_guides.py:1258"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "mage",
+    "spec": "frost"
+   },
+   "ability": "Fingers of Frost",
+   "kind": "no_longer",
+   "pairs": [],
+   "h": "bc8df4ca6b86",
+   "findings": [
+    {
+     "page": "classes/mage/",
+     "status": "check",
+     "why": "post: no longer …",
+     "seen": "Fingers of Frost New, works with all spells"
+    },
+    {
+     "page": "guides/builds-mage/",
+     "status": "check",
+     "why": "post: no longer …",
+     "seen": "Fingers of Frost lets you hit as if the target were frozen"
+    },
+    {
+     "page": "guides/leveling-mage/",
+     "status": "check",
+     "why": "post: no longer …",
+     "seen": "Fingers of Frost"
+    },
+    {
+     "page": "guides/spec-mage-arcane/",
+     "status": "check",
+     "why": "post: no longer …",
+     "seen": "Fingers of Frost 2"
+    },
+    {
+     "page": "guides/spec-mage-fire/",
+     "status": "check",
+     "why": "post: no longer …",
+     "seen": "Fingers of Frost 2"
+    },
+    {
+     "page": "guides/spec-mage-frost/",
+     "status": "check",
+     "why": "post: no longer …",
+     "seen": "Fingers of Frost ×2 · Improved Frostbolt ×5 · Ice Lance ×1. Order of points by level"
+    }
+   ],
+   "sources": [
+    "content/class_guides.py:917",
+    "content/class_guides.py:952",
+    "content/class_guides.py:966",
+    "content/class_guides.py:987",
+    "content/class_guides.py:1010",
+    "content/spec_builds.py:485",
+    "content/spec_builds.py:486",
+    "content/spec_builds.py:491",
+    "content/spec_builds.py:509",
+    "content/spec_builds.py:510",
+    "content/talents/mage.json:666"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "priest"
+   },
+   "ability": "Shadow Focus",
+   "kind": "changed",
+   "pairs": [],
+   "h": "391c17125d46",
+   "findings": [
+    {
+     "page": "guides/builds-priest/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Shadow Focus 5 and Shadow Weaving 3. With Legacy points both take Devouring Contagion 2: a cheaper Devouring Plague that"
+    },
+    {
+     "page": "guides/leveling-priest/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Shadow Focus 1"
+    },
+    {
+     "page": "guides/spec-priest-discipline/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Shadow Focus 1"
+    },
+    {
+     "page": "guides/spec-priest-holy/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Shadow Focus 1"
+    },
+    {
+     "page": "guides/spec-priest-shadow/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Shadow Focus 5 and Shadow Weaving 3. With Legacy points both take Devouring Contagion 2: a cheaper Devouring Plague that"
+    }
+   ],
+   "sources": [
+    "content/class_guides.py:683",
+    "content/class_guides.py:696",
+    "content/class_guides.py:698",
+    "content/spec_builds.py:963",
+    "content/spec_builds.py:964",
+    "content/spec_builds.py:965",
+    "content/talents/priest.json:537"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "rogue"
+   },
+   "ability": "Sap",
+   "kind": "no_longer",
+   "pairs": [],
+   "h": "dd7b290d9829",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Blackmaw Hold",
+   "kind": "changed",
+   "pairs": [],
+   "h": "950eb2f2bf00",
+   "findings": [
+    {
+     "page": "assets/hero/en.json",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blackmaw Hold"
+    },
+    {
+     "page": "guides/dungeons/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blackmaw Hold"
+    },
+    {
+     "page": "guides/dungeons/blackmaw-hold/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blackmaw Hold leave combat"
+    },
+    {
+     "page": "guides/raids/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blackmaw Hold None"
+    }
+   ],
+   "sources": [
+    "content/guides.py:3121",
+    "content/guides.py:3122",
+    "content/guides.py:3123",
+    "content/guides.py:3128",
+    "content/guides.py:3129",
+    "content/guides.py:3130",
+    "content/dungeon_pages.py:1601",
+    "content/dungeon_pages.py:1602",
+    "content/dungeon_pages.py:1603",
+    "content/dungeon_pages.py:1745",
+    "content/dungeon_pages.py:1746",
+    "content/dungeon_pages.py:1747",
+    "content/dungeon_pages.py:1760"
+   ]
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Stratholme",
+   "kind": "changed",
+   "pairs": [],
+   "h": "e8620f9d2ff1",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Furze",
+   "kind": "no_longer",
+   "pairs": [],
+   "h": "c666f5eac5ca",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Don Rodrigo’s Band",
+   "kind": "no_longer",
+   "pairs": [],
+   "h": "60fd4dd1b21d",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "The Plated Armorfish",
+   "kind": "no_longer",
+   "pairs": [],
+   "h": "ac2183716d45",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Stamina",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 15,
+     "old": 10,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "2c1528710948",
+   "findings": [
+    {
+     "page": "guides/builds-paladin/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Stamina first, Mobalytics puts Strength first"
+    },
+    {
+     "page": "guides/dungeons/excavation-site-wetlands/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Stamina and Spirit"
+    },
+    {
+     "page": "guides/leveling-mage/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Stamina"
+    },
+    {
+     "page": "guides/leveling-paladin/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Stamina"
+    },
+    {
+     "page": "guides/leveling-priest/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Stamina"
+    },
+    {
+     "page": "guides/leveling-rogue/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Stamina"
+    },
+    {
+     "page": "guides/leveling-warlock/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Stamina is worth more to a Warlock than to other casters: the more health you have, the more mana Life Tap gives (War"
+    },
+    {
+     "page": "guides/leveling-warrior/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Stamina for dungeons"
+    },
+    {
+     "page": "guides/spec-mage-arcane/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Stamina › Mana per 5 s Icy Veins"
+    },
+    {
+     "page": "guides/spec-mage-fire/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Stamina › Mana per 5 s Icy Veins"
+    },
+    {
+     "page": "guides/spec-paladin-protection/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Stamina, +5 stamina Chest — Enchant Chest - Superior Stamina, +8 stamina Boots — Enchant Boots - Stamina, +5 stamina "
+    },
+    {
+     "page": "guides/spec-warrior-arms/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Stamina Icy Veins"
+    },
+    {
+     "page": "guides/spec-warrior-protection/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Stamina › Crit Icy Veins"
+    }
+   ],
+   "sources": [
+    "content/class_guides.py:183",
+    "content/class_guides.py:316",
+    "content/class_guides.py:590",
+    "content/class_guides.py:738",
+    "content/class_guides.py:1004",
+    "content/class_guides.py:1132",
+    "content/spec_builds.py:119",
+    "content/dungeon_pages.py:1313"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "mage"
+   },
+   "ability": "Frigid Power",
+   "kind": "changed",
+   "pairs": [],
+   "h": "5fa4bb3d897f",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Skywall",
+   "kind": "changed",
+   "pairs": [],
+   "h": "cee4638e05f8",
+   "findings": [
+    {
+     "page": "guides/leveling/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Skywall Souffle 25 Quest: Restocking the Larders"
+    },
+    {
+     "page": "races/skyborne-alliance/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Skywall beside the spirits of air"
+    }
+   ],
+   "sources": [
+    "content/races.py:72",
+    "i18n/en.txt:1031"
+   ]
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Skywall Souffle",
+   "kind": "changed",
+   "pairs": [],
+   "h": "33b904ad3bb7",
+   "findings": [
+    {
+     "page": "guides/leveling/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Skywall Souffle 25 Quest: Restocking the Larders"
+    }
+   ],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "race",
+    "id": "undead"
+   },
+   "ability": "Touch of the Grave",
+   "kind": "no_longer",
+   "pairs": [],
+   "h": "1ce2d05762ed",
+   "findings": [
+    {
+     "page": "guides/best-race/",
+     "status": "check",
+     "why": "post: no longer …",
+     "seen": "Touch of the Grave: chance to drain health"
+    },
+    {
+     "page": "races/undead/",
+     "status": "check",
+     "why": "post: no longer …",
+     "seen": "Touch of the Grave Chance to drain health on attack"
+    }
+   ],
+   "sources": [
+    "i18n/en.txt:295",
+    "i18n/en.txt:1053"
+   ]
+  }
+ ],
+ "detected_at": "2026-12-01T22:02:03Z"
+}
