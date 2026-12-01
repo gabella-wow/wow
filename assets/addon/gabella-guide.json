@@ -1,5 +1,5 @@
 {
- "version": "14ef50157e69",
+ "version": "241d93ac6ce3",
  "dungeons": [
   {
    "key": "ragefire_chasm",
@@ -362,7 +362,7 @@
    "uiMapID": null,
    "side": "both",
    "entrance": null,
-   "url": "https://gabella.site/wow/guides/dungeons/",
+   "url": "https://gabella.site/wow/guides/dungeons/blackmaw-hold/",
    "verified": false
   },
   {
