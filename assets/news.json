@@ -1,6 +1,11 @@
 [
  {
   "date": "2026-12-03",
+  "title": "WoW: Forever Podcast Episode 9: Get Ready for Raiding",
+  "url": "https://www.wowhead.com/news=384064/wow-forever-podcast-episode-9-get-ready-for-raiding"
+ },
+ {
+  "date": "2026-12-03",
   "title": "Break Into Alcaz Prison: New Dungeon in WoW: Forever",
   "url": "https://www.wowhead.com/news=384055/break-into-alcaz-prison-new-dungeon-in-wow-forever"
  },
@@ -143,10 +148,5 @@
   "date": "2026-11-22",
   "title": "Uldaman Boss No Longer Drops Loot - Nerf to Gold Farming Strategy",
   "url": "https://www.wowhead.com/news=383955/uldaman-boss-no-longer-drops-loot-nerf-targets-gold-farming-strategy"
- },
- {
-  "date": "2026-11-22",
-  "title": "Aidan Moon Announces That World Buffs Dropping on Loading Screen is Bug",
-  "url": "https://www.wowhead.com/news=383959/aidan-moon-announces-that-world-buffs-dropping-on-loading-screen-is-bug"
  }
 ]
