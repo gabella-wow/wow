@@ -255,6 +255,164 @@
   }
  },
  {
+  "id": "art-24315281",
+  "sha": "18174898",
+  "date": "2026-12-01",
+  "at": "2026-12-01T22:28:08Z",
+  "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-1-2026",
+  "kind": "hotfixes",
+  "beta": false,
+  "title_en": "WoW: Forever Hotfixes - December 1, 2026",
+  "n": 281,
+  "upd": "2026-12-02T04:11:30Z",
+  "t": {
+   "ru": {
+    "h": "Хотфиксы от 01.12",
+    "src": "Blizzard, на английском",
+    "upd": "обновлено 02.12",
+    "sum": [
+     "Stamina: 10 → 15",
+     "Stamina: 10 → 15",
+     "Друид · Improved Starfire: 5 pt → 2 pt",
+     "Жрец · Объятия вампира (Vampiric Embrace): 20% → 10%",
+     "Друид · Буйный рост (Wild Growth): 3,3% → 6,6%",
+     "Taran Icebreaker: 1 → 2"
+    ],
+    "more": "Ещё изменений: 275",
+    "site": "https://gabella.site/wow/guides/news/",
+    "site_t": "Подробнее на сайте"
+   },
+   "en": {
+    "h": "Hotfixes of Dec 1",
+    "src": "Blizzard",
+    "upd": "updated Dec 2",
+    "sum": [
+     "Stamina: 10 → 15",
+     "Stamina: 10 → 15",
+     "Druid · Improved Starfire: 5 pt → 2 pt",
+     "Priest · Vampiric Embrace: 20% → 10%",
+     "Druid · Wild Growth: 3.3% → 6.6%",
+     "Taran Icebreaker: 1 → 2"
+    ],
+    "more": "275 more changes",
+    "site": "https://gabella.site/wow/en/guides/news/",
+    "site_t": "More on the site"
+   },
+   "uk": {
+    "h": "Хотфікси від 01.12",
+    "src": "Blizzard, англійською",
+    "upd": "оновлено 02.12",
+    "sum": [
+     "Stamina: 10 → 15",
+     "Stamina: 10 → 15",
+     "Друїд · Improved Starfire: 5 pt → 2 pt",
+     "Жрець · Vampiric Embrace: 20% → 10%",
+     "Друїд · Wild Growth: 3,3% → 6,6%",
+     "Taran Icebreaker: 1 → 2"
+    ],
+    "more": "Ще змін: 275",
+    "site": "https://gabella.site/wow/uk/guides/news/",
+    "site_t": "Детальніше на сайті"
+   },
+   "de": {
+    "h": "Hotfixes vom 01.12",
+    "src": "Blizzard, auf Englisch",
+    "upd": "aktualisiert am 02.12",
+    "sum": [
+     "Stamina: 10 → 15",
+     "Stamina: 10 → 15",
+     "Druide · Improved Starfire: 5 pt → 2 pt",
+     "Priester · Vampirumarmung: 20% → 10%",
+     "Druide · Wildwuchs: 3,3% → 6,6%",
+     "Taran Icebreaker: 1 → 2"
+    ],
+    "more": "Weitere Änderungen: 275",
+    "site": "https://gabella.site/wow/de/guides/news/",
+    "site_t": "Mehr auf der Seite"
+   },
+   "fr": {
+    "h": "Correctifs du 01.12",
+    "src": "Blizzard, en anglais",
+    "upd": "mis à jour le 02.12",
+    "sum": [
+     "Stamina: 10 → 15",
+     "Stamina: 10 → 15",
+     "Druide · Improved Starfire: 5 pt → 2 pt",
+     "Prêtre · Etreinte vampirique: 20% → 10%",
+     "Druide · Croissance sauvage: 3,3% → 6,6%",
+     "Taran Icebreaker: 1 → 2"
+    ],
+    "more": "Autres changements : 275",
+    "site": "https://gabella.site/wow/fr/guides/news/",
+    "site_t": "Plus sur le site"
+   },
+   "es": {
+    "h": "Correcciones del 01.12",
+    "src": "Blizzard, en inglés",
+    "upd": "actualizado el 02.12",
+    "sum": [
+     "Stamina: 10 → 15",
+     "Stamina: 10 → 15",
+     "Druida · Improved Starfire: 5 pt → 2 pt",
+     "Sacerdote · Unirse a vampírica: 20% → 10%",
+     "Druida · Crecimiento salvaje: 3,3% → 6,6%",
+     "Taran Icebreaker: 1 → 2"
+    ],
+    "more": "Más cambios: 275",
+    "site": "https://gabella.site/wow/es/guides/news/",
+    "site_t": "Más en la web"
+   },
+   "pt": {
+    "h": "Hotfixes de 01.12",
+    "src": "Blizzard, em inglês",
+    "upd": "atualizado em 02.12",
+    "sum": [
+     "Stamina: 10 → 15",
+     "Stamina: 10 → 15",
+     "Druida · Improved Starfire: 5 pt → 2 pt",
+     "Sacerdote · Abraço Vampírico: 20% → 10%",
+     "Druida · Crescimento Silvestre: 3,3% → 6,6%",
+     "Taran Icebreaker: 1 → 2"
+    ],
+    "more": "Mais mudanças: 275",
+    "site": "https://gabella.site/wow/pt/guides/news/",
+    "site_t": "Mais no site"
+   },
+   "it": {
+    "h": "Hotfix del 01.12",
+    "src": "Blizzard, in inglese",
+    "upd": "aggiornato il 02.12",
+    "sum": [
+     "Stamina: 10 → 15",
+     "Stamina: 10 → 15",
+     "Druido · Improved Starfire: 5 pt → 2 pt",
+     "Sacerdote · Abbraccio Vampirico: 20% → 10%",
+     "Druido · Crescita Rigogliosa: 3,3% → 6,6%",
+     "Taran Icebreaker: 1 → 2"
+    ],
+    "more": "Altre modifiche: 275",
+    "site": "https://gabella.site/wow/it/guides/news/",
+    "site_t": "Di più sul sito"
+   },
+   "pl": {
+    "h": "Hotfixy z 01.12",
+    "src": "Blizzard, po angielsku",
+    "upd": "zaktualizowano 02.12",
+    "sum": [
+     "Stamina: 10 → 15",
+     "Stamina: 10 → 15",
+     "Druid · Improved Starfire: 5 pt → 2 pt",
+     "Priest · Vampiric Embrace: 20% → 10%",
+     "Druid · Wild Growth: 3,3% → 6,6%",
+     "Taran Icebreaker: 1 → 2"
+    ],
+    "more": "Więcej zmian: 275",
+    "site": "https://gabella.site/wow/pl/guides/news/",
+    "site_t": "Więcej na stronie"
+   }
+  }
+ },
+ {
   "id": "us-2429074-1",
   "sha": "c2c1b11f",
   "date": "2026-11-25",
@@ -813,164 +971,6 @@
     "en": 1,
     "src": "Blizzard, po angielsku",
     "sum": [],
-    "site": "https://gabella.site/wow/pl/guides/news/",
-    "site_t": "Więcej na stronie"
-   }
-  }
- },
- {
-  "id": "art-24315281",
-  "sha": "7ca6df1c",
-  "date": "2026-11-20",
-  "at": "2026-11-20T04:00:15Z",
-  "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-19-2026",
-  "kind": "hotfixes",
-  "beta": false,
-  "title_en": "WoW: Forever Hotfixes - November 19, 2026",
-  "n": 192,
-  "upd": "2026-11-20T04:11:16Z",
-  "t": {
-   "ru": {
-    "h": "Хотфиксы от 20.11",
-    "src": "Blizzard, на английском",
-    "upd": "обновлено 20.11",
-    "sum": [
-     "Жрец · Объятия вампира (Vampiric Embrace): 20% → 10%",
-     "Друид · Буйный рост (Wild Growth): 3,3% → 6,6%",
-     "Taran Icebreaker: 1 → 2",
-     "Riverglades: 1000 → 50",
-     "Red Mageweave Bag: 4 → 5",
-     "Green Silk Pack: 4 → 5"
-    ],
-    "more": "Ещё изменений: 186",
-    "site": "https://gabella.site/wow/guides/news/",
-    "site_t": "Подробнее на сайте"
-   },
-   "en": {
-    "h": "Hotfixes of Nov 20",
-    "src": "Blizzard",
-    "upd": "updated Nov 20",
-    "sum": [
-     "Priest · Vampiric Embrace: 20% → 10%",
-     "Druid · Wild Growth: 3.3% → 6.6%",
-     "Taran Icebreaker: 1 → 2",
-     "Riverglades: 1000 → 50",
-     "Red Mageweave Bag: 4 → 5",
-     "Green Silk Pack: 4 → 5"
-    ],
-    "more": "186 more changes",
-    "site": "https://gabella.site/wow/en/guides/news/",
-    "site_t": "More on the site"
-   },
-   "uk": {
-    "h": "Хотфікси від 20.11",
-    "src": "Blizzard, англійською",
-    "upd": "оновлено 20.11",
-    "sum": [
-     "Жрець · Vampiric Embrace: 20% → 10%",
-     "Друїд · Wild Growth: 3,3% → 6,6%",
-     "Taran Icebreaker: 1 → 2",
-     "Riverglades: 1000 → 50",
-     "Red Mageweave Bag: 4 → 5",
-     "Green Silk Pack: 4 → 5"
-    ],
-    "more": "Ще змін: 186",
-    "site": "https://gabella.site/wow/uk/guides/news/",
-    "site_t": "Детальніше на сайті"
-   },
-   "de": {
-    "h": "Hotfixes vom 20.11",
-    "src": "Blizzard, auf Englisch",
-    "upd": "aktualisiert am 20.11",
-    "sum": [
-     "Priester · Vampirumarmung: 20% → 10%",
-     "Druide · Wildwuchs: 3,3% → 6,6%",
-     "Taran Icebreaker: 1 → 2",
-     "Riverglades: 1000 → 50",
-     "Red Mageweave Bag: 4 → 5",
-     "Green Silk Pack: 4 → 5"
-    ],
-    "more": "Weitere Änderungen: 186",
-    "site": "https://gabella.site/wow/de/guides/news/",
-    "site_t": "Mehr auf der Seite"
-   },
-   "fr": {
-    "h": "Correctifs du 20.11",
-    "src": "Blizzard, en anglais",
-    "upd": "mis à jour le 20.11",
-    "sum": [
-     "Prêtre · Etreinte vampirique: 20% → 10%",
-     "Druide · Croissance sauvage: 3,3% → 6,6%",
-     "Taran Icebreaker: 1 → 2",
-     "Riverglades: 1000 → 50",
-     "Red Mageweave Bag: 4 → 5",
-     "Green Silk Pack: 4 → 5"
-    ],
-    "more": "Autres changements : 186",
-    "site": "https://gabella.site/wow/fr/guides/news/",
-    "site_t": "Plus sur le site"
-   },
-   "es": {
-    "h": "Correcciones del 20.11",
-    "src": "Blizzard, en inglés",
-    "upd": "actualizado el 20.11",
-    "sum": [
-     "Sacerdote · Unirse a vampírica: 20% → 10%",
-     "Druida · Crecimiento salvaje: 3,3% → 6,6%",
-     "Taran Icebreaker: 1 → 2",
-     "Riverglades: 1000 → 50",
-     "Red Mageweave Bag: 4 → 5",
-     "Green Silk Pack: 4 → 5"
-    ],
-    "more": "Más cambios: 186",
-    "site": "https://gabella.site/wow/es/guides/news/",
-    "site_t": "Más en la web"
-   },
-   "pt": {
-    "h": "Hotfixes de 20.11",
-    "src": "Blizzard, em inglês",
-    "upd": "atualizado em 20.11",
-    "sum": [
-     "Sacerdote · Abraço Vampírico: 20% → 10%",
-     "Druida · Crescimento Silvestre: 3,3% → 6,6%",
-     "Taran Icebreaker: 1 → 2",
-     "Riverglades: 1000 → 50",
-     "Red Mageweave Bag: 4 → 5",
-     "Green Silk Pack: 4 → 5"
-    ],
-    "more": "Mais mudanças: 186",
-    "site": "https://gabella.site/wow/pt/guides/news/",
-    "site_t": "Mais no site"
-   },
-   "it": {
-    "h": "Hotfix del 20.11",
-    "src": "Blizzard, in inglese",
-    "upd": "aggiornato il 20.11",
-    "sum": [
-     "Sacerdote · Abbraccio Vampirico: 20% → 10%",
-     "Druido · Crescita Rigogliosa: 3,3% → 6,6%",
-     "Taran Icebreaker: 1 → 2",
-     "Riverglades: 1000 → 50",
-     "Red Mageweave Bag: 4 → 5",
-     "Green Silk Pack: 4 → 5"
-    ],
-    "more": "Altre modifiche: 186",
-    "site": "https://gabella.site/wow/it/guides/news/",
-    "site_t": "Di più sul sito"
-   },
-   "pl": {
-    "h": "Hotfixy z 20.11",
-    "src": "Blizzard, po angielsku",
-    "upd": "zaktualizowano 20.11",
-    "sum": [
-     "Priest · Vampiric Embrace: 20% → 10%",
-     "Druid · Wild Growth: 3,3% → 6,6%",
-     "Taran Icebreaker: 1 → 2",
-     "Riverglades: 1000 → 50",
-     "Red Mageweave Bag: 4 → 5",
-     "Green Silk Pack: 4 → 5"
-    ],
-    "more": "Więcej zmian: 186",
     "site": "https://gabella.site/wow/pl/guides/news/",
     "site_t": "Więcej na stronie"
    }
