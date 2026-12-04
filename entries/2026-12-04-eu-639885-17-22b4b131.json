@@ -1,0 +1,392 @@
+{
+ "event": "new",
+ "key": "eu-639885-17",
+ "source": "forum",
+ "region": "eu",
+ "topic": 639885,
+ "post": 17,
+ "url": "https://eu.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/639885/17",
+ "title": "WoW: Forever Hotfixes - December 3, 2026",
+ "author": "Kaivax",
+ "role": "Community Manager",
+ "created_at": "2026-12-04T00:07:49.538Z",
+ "updated_at": "2026-12-04T00:07:49.538Z",
+ "version": 1,
+ "category": 360,
+ "beta": false,
+ "sha": "22b4b1310902b91a0f5f2e42da8121e07198fb61589798fe3376b160b1c0f2c6",
+ "twin_of": "us-2403040-18",
+ "also": [],
+ "short_news": {
+  "date": "2026-12-04",
+  "at": "2026-12-04T00:07:49Z",
+  "url": "https://eu.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/639885/17",
+  "title_en": "WoW: Forever Hotfixes - December 3, 2026",
+  "kind": "hotfixes",
+  "beta": false
+ },
+ "changes": [
+  {
+   "path": [
+    "Classes"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Dire Maul"
+   ],
+   "kind": "fix",
+   "pairs": [],
+   "nums": [],
+   "text": "Fixed an issue where Dire Maul Tribute buffs were persisting through death.",
+   "h": "840427451208"
+  },
+  {
+   "path": [
+    "Classes",
+    "Paladin",
+    "Retribution"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "paladin",
+    "spec": "retribution"
+   },
+   "abilities": [
+    "Eye for an Eye"
+   ],
+   "kind": "fix",
+   "pairs": [],
+   "nums": [],
+   "text": "Fixed an issue where Eye for an Eye was dealing damage to the Paladin’s current target, instead of the target that struck them.",
+   "h": "91d5dbf5d7ec"
+  },
+  {
+   "path": [
+    "Classes",
+    "Paladin",
+    "Retribution"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "paladin",
+    "spec": "retribution"
+   },
+   "abilities": [
+    "Eye for an Eye",
+    "Heal"
+   ],
+   "kind": "fix",
+   "pairs": [],
+   "nums": [],
+   "text": "Fixed an issue where Eye for an Eye was dealing damage when the Paladin was critically healed by a Heal over Time effect.",
+   "h": "381cfe4b8d75"
+  },
+  {
+   "path": [
+    "Classes",
+    "Paladin",
+    "Retribution"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "paladin",
+    "spec": "retribution"
+   },
+   "abilities": [
+    "Benediction"
+   ],
+   "kind": "fix",
+   "pairs": [],
+   "nums": [],
+   "text": "Fixed an issue where the Sanctified Judgements talent was restoring more Mana than intended when talented into Benediction.",
+   "h": "6079575b78e3"
+  },
+  {
+   "path": [
+    "Classes",
+    "Rogue",
+    "Assassination"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "rogue",
+    "spec": "assassination"
+   },
+   "abilities": [
+    "Relentless Strikes"
+   ],
+   "kind": "fix",
+   "pairs": [],
+   "nums": [
+    5
+   ],
+   "text": "Fixed an issue where Relentless Strikes was being treated as if it were always 5/5.",
+   "h": "08abb6ed47bc"
+  },
+  {
+   "path": [
+    "Classes",
+    "Rogue",
+    "Subtlety"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "rogue",
+    "spec": "subtlety"
+   },
+   "abilities": [
+    "Preparation"
+   ],
+   "kind": "fix",
+   "pairs": [],
+   "nums": [],
+   "text": "Fixed an issue where Shank’s cooldowns was not properly reset by Preparation.",
+   "h": "dd510c28bb59"
+  },
+  {
+   "path": [
+    "Classes",
+    "Warlock",
+    "Demonology"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "warlock",
+    "spec": "demonology"
+   },
+   "abilities": [
+    "Demonic Aegis",
+    "Demon Armor",
+    "Demon Skin"
+   ],
+   "kind": "fix",
+   "pairs": [],
+   "nums": [],
+   "text": "Fixed an issue where Demonic Aegis was causing Demon Skin and Demon Armor to fall off when entering and exiting instances.",
+   "h": "498bf1faf353"
+  },
+  {
+   "path": [
+    "Dungeons",
+    "Stratholme"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Baron Rivendare"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Baron Rivendare now opens the outer portcullis upon his death or reset.",
+   "h": "d13399c24472"
+  },
+  {
+   "path": [
+    "Enemies and NPCs"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Stormwind",
+    "Rend"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Stormwind - A Stormwind Crier now informs players that great heroes of the Alliance have slain Rend Blackhand, cruel warchief of Blackrock’s Dark Horde, as Major Mattingly prepares to deliver news about a certain black dragon’s demise.",
+   "h": "0322169d0477"
+  },
+  {
+   "path": [
+    "Items"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "fix",
+   "pairs": [],
+   "nums": [],
+   "text": "Fixed an issue where the Discombobulator Ray was not dismounting targets.",
+   "h": "96cd7a00add5"
+  },
+  {
+   "path": [
+    "Stranglethorn Fishing Extravaganza"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Tastyfish schools now continue to spawn for the remainder of the event duration after all winners have been declared.",
+   "h": "f3ddad3101a4"
+  },
+  {
+   "path": [
+    "Quests"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Blackrock Depths"
+   ],
+   "kind": "no_longer",
+   "pairs": [],
+   "nums": [],
+   "text": "“A Crumpled-Up Note” will no longer incorrectly drop for Horde players in Blackrock Depths.",
+   "h": "ea28b98fba9d"
+  }
+ ],
+ "new_lines": [
+  "840427451208",
+  "91d5dbf5d7ec",
+  "381cfe4b8d75",
+  "6079575b78e3",
+  "08abb6ed47bc",
+  "dd510c28bb59",
+  "498bf1faf353",
+  "d13399c24472",
+  "0322169d0477",
+  "96cd7a00add5",
+  "f3ddad3101a4",
+  "ea28b98fba9d"
+ ],
+ "gone_lines": [],
+ "outdated": [],
+ "to_check": [
+  "assets/hero/en.json",
+  "guides/changes/",
+  "guides/dungeons/alcaz-prison/",
+  "guides/dungeons/blackmaw-hold/",
+  "guides/dungeons/the-deadmines/",
+  "guides/dungeons/the-stockade/",
+  "guides/leveling/",
+  "guides/raids/",
+  "guides/transport/",
+  "races/human/"
+ ],
+ "check": [
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Baron Rivendare",
+   "kind": "changed",
+   "pairs": [],
+   "h": "d13399c24472",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Stormwind",
+   "kind": "changed",
+   "pairs": [],
+   "h": "0322169d0477",
+   "findings": [
+    {
+     "page": "guides/changes/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Stormwind"
+    },
+    {
+     "page": "guides/dungeons/alcaz-prison/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Stormwind, the Horde with Eitrigg in Orgrimmar"
+    },
+    {
+     "page": "guides/dungeons/the-deadmines/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Stormwind Alliance"
+    },
+    {
+     "page": "guides/dungeons/the-stockade/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Stormwind where the Defias inmates have risen: six bosses counting a rare one, tactics by role, what to interrupt and d"
+    },
+    {
+     "page": "guides/leveling/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Stormwind / Thunder Bluff cheap"
+    },
+    {
+     "page": "guides/transport/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Stormwind Harbor to Darkshore"
+    },
+    {
+     "page": "races/human/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Stormwind survived the First War and rebuilt their capital"
+    }
+   ],
+   "sources": [
+    "content/guides.py:1188",
+    "content/guides.py:1325",
+    "content/dungeon_pages.py:1157",
+    "content/dungeon_pages.py:1158",
+    "content/dungeon_pages.py:1160",
+    "content/dungeon_pages.py:1161",
+    "content/dungeon_pages.py:1419",
+    "content/dungeon_pages.py:1420",
+    "i18n/en.txt:975"
+   ]
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Blackrock Depths",
+   "kind": "no_longer",
+   "pairs": [],
+   "h": "ea28b98fba9d",
+   "findings": [
+    {
+     "page": "assets/hero/en.json",
+     "status": "check",
+     "why": "post: no longer …",
+     "seen": "Blackrock Depths"
+    },
+    {
+     "page": "guides/dungeons/blackmaw-hold/",
+     "status": "check",
+     "why": "post: no longer …",
+     "seen": "Blackrock Depths"
+    },
+    {
+     "page": "guides/raids/",
+     "status": "check",
+     "why": "post: no longer …",
+     "seen": "Blackrock Depths and Upper Blackrock Spire: The True Masters, Marshal Windsor, Jail Break!, The Great Masquerade, The Dr"
+    }
+   ],
+   "sources": [
+    "content/guides.py:3157",
+    "content/guides.py:3158",
+    "content/guides.py:3159",
+    "content/dungeon_pages.py:1582",
+    "content/dungeon_pages.py:1583",
+    "content/dungeon_pages.py:1584"
+   ]
+  }
+ ],
+ "detected_at": "2026-12-04T00:11:57Z"
+}
