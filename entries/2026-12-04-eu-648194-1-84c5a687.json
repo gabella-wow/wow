@@ -1,0 +1,1047 @@
+{
+ "event": "edit",
+ "key": "eu-648194-1",
+ "source": "forum",
+ "region": "eu",
+ "topic": 648194,
+ "post": 1,
+ "url": "https://eu.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/648194/1",
+ "title": "Class Tuning Incoming – December 4, 7",
+ "author": "Kaivax",
+ "role": "Community Manager",
+ "created_at": "2026-12-04T19:37:03.390Z",
+ "updated_at": "2026-12-04T21:11:31.285Z",
+ "version": 2,
+ "category": 360,
+ "beta": false,
+ "sha": "84c5a68760fdd7dae2709dcb1cc05e036802e128cb2f03d044016d74e480ac5a",
+ "twin_of": "us-2438971-1",
+ "also": [],
+ "short_news": {
+  "date": "2026-12-04",
+  "at": "2026-12-04T19:37:03Z",
+  "url": "https://eu.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/648194/1",
+  "title_en": "Class Tuning Incoming – December 4, 7",
+  "kind": "post",
+  "beta": false
+ },
+ "changes": [
+  {
+   "path": [
+    "Classes",
+    "Druid"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "druid"
+   },
+   "abilities": [
+    "Natural Reaction Dodge"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 10,
+     "old": 1,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "nums": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    10
+   ],
+   "text": "Natural Reaction Dodge bonus increased to 2/4/6/8/10% (was 1/2/3/4/5%).",
+   "h": "ced87bbd6adb"
+  },
+  {
+   "path": [
+    "Classes",
+    "Druid"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "druid"
+   },
+   "abilities": [
+    "Thick Hide"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 3,
+     "old": 0.66,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    0.66,
+    1,
+    1.33,
+    2,
+    3
+   ],
+   "text": "Thick Hide armor per level increased to 1/2/3 (was 0.66/1.33/2).",
+   "h": "4194029238d5"
+  },
+  {
+   "path": [
+    "Classes",
+    "Druid"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "druid"
+   },
+   "abilities": [
+    "Lacerate"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 20,
+     "old": 10,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "nums": [
+    10,
+    20
+   ],
+   "text": "Lacerate weapon damage per stack increased to 20% (was 10%).",
+   "h": "eb08af97cde9"
+  },
+  {
+   "path": [
+    "Classes",
+    "Druid"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "druid"
+   },
+   "abilities": [
+    "Maul"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 1.2,
+     "old": 1.75,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    1.2,
+    1.75
+   ],
+   "text": "Maul threat generated is now on a multiplier of 1.2 (was 1.75).",
+   "h": "b1626a763a5d"
+  },
+  {
+   "path": [
+    "Classes",
+    "Druid"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "druid"
+   },
+   "abilities": [
+    "Lacerate"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 1.5,
+     "old": 3.33,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    1.5,
+    3.33
+   ],
+   "text": "Lacerate weapon damage threat generated is now on a multiplier of 1.5 (was 3.33).",
+   "h": "7f82aeaa3119"
+  },
+  {
+   "path": [
+    "Classes",
+    "Druid"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "druid"
+   },
+   "abilities": [
+    "Lacerate"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 2.3,
+     "old": 3.33,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    2.3,
+    3.33
+   ],
+   "text": "Lacerate damage-over-time threat generated is now on a multiplier of 2.3 (was 3.33).",
+   "h": "0c23ee285693"
+  },
+  {
+   "path": [
+    "Classes",
+    "Druid"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "druid"
+   },
+   "abilities": [
+    "Primal Bite"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 2.1,
+     "old": 3,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    2.1,
+    3
+   ],
+   "text": "Primal Bite threat generated is now on a multiplier of 2.1 (was 3).",
+   "h": "505140cb2477"
+  },
+  {
+   "path": [
+    "Classes",
+    "Hunter"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "abilities": [
+    "Strider Kick",
+    "Aimed Shot",
+    "Multi-Shot"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Strider Kick now shares a cooldown with Aimed Shot and Multi-Shot. The tooltip for these will be updated in a future hotfix.",
+   "h": "d5e7f4415690"
+  },
+  {
+   "path": [
+    "Classes",
+    "Hunter"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "abilities": [
+    "Arcane Shot"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    30
+   ],
+   "text": "Damage on all ranks of Arcane Shot reduced by approximately 30%.",
+   "h": "6e536f981da9"
+  },
+  {
+   "path": [
+    "Classes",
+    "Hunter"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "abilities": [
+    "Hunter’s Mark"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 90,
+     "old": 143,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    90,
+    143
+   ],
+   "text": "Hunter’s Mark now grants 90 Ranged Attack Power at max rank (was 143), with lower ranks reduced proportionately.",
+   "h": "b035e0a9db87"
+  },
+  {
+   "path": [
+    "Classes",
+    "Hunter"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "abilities": [
+    "Trueshot Aura"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 90,
+     "old": 100,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    90,
+    100
+   ],
+   "text": "Trueshot Aura now grants 90 Ranged Attack Power at max rank (was 100), with lower ranks reduced proportionately.",
+   "h": "f54cde947bdd"
+  },
+  {
+   "path": [
+    "Classes",
+    "Hunter"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "abilities": [
+    "Lone Wolf"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 15,
+     "old": 20,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "nums": [
+    15,
+    20
+   ],
+   "text": "Lone Wolf now increases damage done while the Hunter has no pet by 15% (was 20%).",
+   "h": "f008a334df8d"
+  },
+  {
+   "path": [
+    "Classes",
+    "Hunter"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "abilities": [
+    "Volley"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    30
+   ],
+   "text": "Volley now has a 30 second cooldown.",
+   "h": "c9f9f29d5a24"
+  },
+  {
+   "path": [
+    "Classes",
+    "Hunter"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "abilities": [
+    "Summon Hawk"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Summon Hawk damage reduced by approximately 25%.",
+   "h": "c77272fdd3a4"
+  },
+  {
+   "path": [
+    "Classes",
+    "Hunter",
+    "Summon Hawk damage reduced by approximately 25%."
+   ],
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "abilities": [
+    "Summon Hawk damage reduced by approximately 25%."
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [],
+   "text": "Developers’ notes: This change accounts for an unintended increase to pet damage that was part of a previous fix.",
+   "h": "1008e3277414"
+  },
+  {
+   "path": [
+    "Classes",
+    "Paladin"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "paladin"
+   },
+   "abilities": [
+    "Righteous Fury"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 80,
+     "old": 33,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "nums": [
+    33,
+    80
+   ],
+   "text": "Righteous Fury bonus to all threat generated increased to 80% (was 33%).",
+   "h": "0f1b3bbe8c0d"
+  },
+  {
+   "path": [
+    "Classes",
+    "Paladin"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "paladin"
+   },
+   "abilities": [
+    "Seal of Fury",
+    "Holy Shield",
+    "Judgement"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    18
+   ],
+   "text": "Damage from Seal of Fury, Judgement of Fury, and Holy Shield reduced by approximately 18%.",
+   "h": "431ec4757b9a"
+  },
+  {
+   "path": [
+    "Classes",
+    "Paladin"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "paladin"
+   },
+   "abilities": [
+    "Seal of Fury"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 100,
+     "old": 50,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "nums": [
+    50,
+    100
+   ],
+   "text": "Seal of Fury will now convert 100% of the damage it deals into an absorb (was 50%).",
+   "h": "eca58a3f8796"
+  },
+  {
+   "path": [
+    "Classes",
+    "Paladin"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "paladin"
+   },
+   "abilities": [
+    "Improved Righteous Fury",
+    "Righteous Fury"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 12,
+     "old": 3,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "nums": [
+    3,
+    4,
+    6,
+    8,
+    9,
+    12
+   ],
+   "text": "Improved Righteous Fury now reduces damage taken while Righteous Fury is active by 4/8/12% (was 3/6/9%).",
+   "h": "319c7a8ea052"
+  },
+  {
+   "path": [
+    "Classes",
+    "Paladin",
+    "Holy"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "paladin",
+    "spec": "holy"
+   },
+   "abilities": [
+    "Holy Shock"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Holy Shock base healing value before modifiers increased by 20%.",
+   "h": "50ec5fc17364"
+  },
+  {
+   "path": [
+    "Classes",
+    "Paladin",
+    "Holy"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "paladin",
+    "spec": "holy"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    50
+   ],
+   "text": "Oath of Light’s benefits increased by approximately 50%.",
+   "h": "920bc5a13928"
+  },
+  {
+   "path": [
+    "Classes",
+    "Priest",
+    "Shadow"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "priest",
+    "spec": "shadow"
+   },
+   "abilities": [
+    "Shadow Weaving"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 3,
+     "old": 2,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "nums": [
+    2,
+    3
+   ],
+   "text": "Shadow Weaving now increases the Priest’s Shadow damage by 3% per stack (was 2% per stack).",
+   "h": "fc987bfbc2e1"
+  },
+  {
+   "path": [
+    "Classes",
+    "Priest",
+    "Shadow"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "priest",
+    "spec": "shadow"
+   },
+   "abilities": [
+    "Improved Mind Flay",
+    "Mind Flay"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 25,
+     "old": 10,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "nums": [
+    10,
+    18,
+    20,
+    25
+   ],
+   "text": "Improved Mind Flay now increases Mind Flay damage per subsequent tick by 18/25% (was 10/20%).",
+   "h": "6839f7bbf3bd"
+  },
+  {
+   "path": [
+    "Classes",
+    "Rogue"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "rogue"
+   },
+   "abilities": [
+    "Eviscerate"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    11
+   ],
+   "text": "Eviscerate damage increased by 11%.",
+   "h": "1b9f9446fc05"
+  },
+  {
+   "path": [
+    "Classes",
+    "Rogue"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "rogue"
+   },
+   "abilities": [
+    "Deadly Poison"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    35
+   ],
+   "text": "Deadly Poison damage increased by 35%.",
+   "h": "80fcde727957"
+  },
+  {
+   "path": [
+    "Classes",
+    "Rogue"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "rogue"
+   },
+   "abilities": [
+    "Instant Poison"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Instant Poison damage increased by 20%.",
+   "h": "282b5da5b365"
+  },
+  {
+   "path": [
+    "Classes",
+    "Rogue"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "rogue"
+   },
+   "abilities": [
+    "Garrote"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    18
+   ],
+   "text": "Garrote damage increased by 18%.",
+   "h": "537953363af2"
+  },
+  {
+   "path": [
+    "Classes",
+    "Rogue"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "rogue"
+   },
+   "abilities": [
+    "Rupture"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    18
+   ],
+   "text": "Rupture damage increased by 18%.",
+   "h": "db668e8b9716"
+  },
+  {
+   "path": [
+    "Classes",
+    "Rogue",
+    "Assassination"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "rogue",
+    "spec": "assassination"
+   },
+   "abilities": [
+    "Mutilate"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 100,
+     "old": 90,
+     "unit": "%",
+     "old_unit": "%"
+    },
+    {
+     "new": 50,
+     "old": 20,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "nums": [
+    20,
+    50,
+    90,
+    100
+   ],
+   "text": "Mutilate damage increased to 100% weapon damage (was 90%) and now deals 50% increased damage to Poisoned targets (was 20%).",
+   "h": "46a7e0c93c01"
+  },
+  {
+   "path": [
+    "Classes",
+    "Rogue",
+    "Combat"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "rogue",
+    "spec": "combat"
+   },
+   "abilities": [
+    "Aggression",
+    "Sinister Strike",
+    "Eviscerate"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 30,
+     "old": 5,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "nums": [
+    5,
+    10,
+    15,
+    20,
+    30
+   ],
+   "text": "Aggression now increases Eviscerate and Sinister Strike damage by 10/20/30% (was 5/10/15%).",
+   "h": "ba60b56ecaa3"
+  },
+  {
+   "path": [
+    "Classes",
+    "Rogue",
+    "Subtlety"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "rogue",
+    "spec": "subtlety"
+   },
+   "abilities": [
+    "Hemorrhage",
+    "Garrote",
+    "Rupture"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 145,
+     "old": 100,
+     "unit": "%",
+     "old_unit": "%"
+    },
+    {
+     "new": 210,
+     "old": 145,
+     "unit": "%",
+     "old_unit": "%"
+    },
+    {
+     "new": 40,
+     "old": 15,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "nums": [
+    15,
+    40,
+    100,
+    145,
+    210
+   ],
+   "text": "Hemorrhage now deals 145% weapon damage (was 100%), increased to 210% with a dagger equipped (was 145%), and increases Rupture and Garrote damage done by the Rogue by 40% (was 15%).",
+   "h": "076b45237641"
+  },
+  {
+   "path": [
+    "Classes",
+    "Rogue",
+    "Subtlety"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "rogue",
+    "spec": "subtlety"
+   },
+   "abilities": [
+    "Boot Knife"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Boot Knife now also decreases the cost of your next Finishing Move by 10 Energy when it triggers.",
+   "h": "f0891e421936"
+  },
+  {
+   "path": [
+    "Classes",
+    "Rogue",
+    "Subtlety"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "rogue",
+    "spec": "subtlety"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    50
+   ],
+   "text": "Death Mark’s cap on stored damage has been increased by 50%.",
+   "h": "0a9e45e6d6f7"
+  },
+  {
+   "path": [
+    "Classes",
+    "Shaman",
+    "Elemental"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "shaman",
+    "spec": "elemental"
+   },
+   "abilities": [
+    "Lightning Bolt"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    50
+   ],
+   "text": "Call of Thunder talent now also reduces the mana cost of Lightning Bolt and Chain Lightning by 50%.",
+   "h": "969287ebab34"
+  },
+  {
+   "path": [
+    "Classes",
+    "Shaman",
+    "Elemental"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "shaman",
+    "spec": "elemental"
+   },
+   "abilities": [
+    "Lightning Mastery"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 2,
+     "old": 3,
+     "unit": "min",
+     "old_unit": "min"
+    }
+   ],
+   "nums": [
+    2,
+    3
+   ],
+   "text": "Lightning Mastery cooldown reduced to 2 minutes (was 3 minutes).",
+   "h": "17036854bf4e"
+  },
+  {
+   "path": [
+    "Classes",
+    "Shaman",
+    "Enhancement"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "shaman",
+    "spec": "enhancement"
+   },
+   "abilities": [
+    "Maelstrom Weapon",
+    "Lightning Bolt"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    1,
+    3,
+    5,
+    6,
+    7,
+    9,
+    12,
+    15
+   ],
+   "text": "Maelstrom Weapon now also increases Spell Hit chance by 1/3/5/7/9% and increases damage done by Lightning Bolt per stack of Maelstrom by 3/6/9/12/15%.",
+   "h": "f391d964881e"
+  }
+ ],
+ "new_lines": [
+  "537953363af2"
+ ],
+ "gone_lines": [],
+ "outdated": [],
+ "to_check": [
+  "guides/builds-rogue/",
+  "guides/dungeons/alcaz-prison/",
+  "guides/leveling-rogue/",
+  "guides/spec-rogue-combat/",
+  "guides/spec-rogue-subtlety/"
+ ],
+ "check": [
+  {
+   "subject": {
+    "type": "class",
+    "id": "rogue"
+   },
+   "ability": "Garrote",
+   "kind": "changed",
+   "pairs": [],
+   "h": "537953363af2",
+   "findings": [
+    {
+     "page": "guides/builds-rogue/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Garrote without one (Icy Veins)"
+    },
+    {
+     "page": "guides/dungeons/alcaz-prison/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Garrote: a large instant hit on a random player plus damage over time until the target is healed above 90% health (Me"
+    },
+    {
+     "page": "guides/leveling-rogue/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Garrote (Icy Veins)"
+    },
+    {
+     "page": "guides/spec-rogue-combat/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Garrote without one (Icy Veins)"
+    },
+    {
+     "page": "guides/spec-rogue-subtlety/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Garrote and Cheap Shot"
+    }
+   ],
+   "sources": [
+    "content/class_guides.py:604",
+    "content/spec_builds.py:777",
+    "content/spec_builds.py:804",
+    "content/spec_builds.py:805",
+    "content/dungeon_pages.py:1507",
+    "content/dungeon_pages.py:1508",
+    "content/dungeon_pages.py:1509",
+    "content/dungeon_pages.py:1512",
+    "content/dungeon_pages.py:1513",
+    "content/dungeon_pages.py:1514"
+   ]
+  }
+ ],
+ "detected_at": "2026-12-04T21:21:08Z"
+}
