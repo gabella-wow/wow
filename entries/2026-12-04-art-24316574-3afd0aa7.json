@@ -1,0 +1,201 @@
+{
+ "event": "new",
+ "key": "art-24316574",
+ "source": "article",
+ "region": "us",
+ "topic": null,
+ "post": null,
+ "url": "https://worldofwarcraft.blizzard.com/en-us/news/24316574/discover-midnight-echoes-of-the-worldcore-talebound-the-wow-forever-podcast-and-more-in-wow-weekly",
+ "title": "Discover Midnight: Echoes of the Worldcore, Talebound, the WoW: Forever Podcast, and More in WoW Weekly",
+ "author": "Blizzard Entertainment",
+ "role": "Blizzard News",
+ "created_at": "2026-12-04T18:00:00.000Z",
+ "updated_at": null,
+ "version": null,
+ "category": null,
+ "beta": false,
+ "sha": "3afd0aa72fe7b86d58639426301291cc545811b733336dbcb56b202a83ba8706",
+ "twin_of": null,
+ "also": [],
+ "short_news": {
+  "date": "2026-12-04",
+  "at": "2026-12-04T18:00:00Z",
+  "url": "https://worldofwarcraft.blizzard.com/en-us/news/24316574/discover-midnight-echoes-of-the-worldcore-talebound-the-wow-forever-podcast-and-more-in-wow-weekly",
+  "title_en": "Discover Midnight: Echoes of the Worldcore, Talebound, the WoW: Forever Podcast, and More in WoW Weekly",
+  "kind": "article",
+  "beta": false
+ },
+ "changes": [
+  {
+   "path": [
+    "Midnight: Echoes of the Worldcore is Now Live"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Azeroth"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [],
+   "text": "Azeroth’s history is waiting beneath the Coreway. Return to Dornogal, face the Storyteller’s macabre tales in Talebound, and join Li Li Stormstout for a Lorewalk through the stories that shaped Azeroth in Midnight: Echoes of the Worldcore.",
+   "h": "b962a5f930af"
+  },
+  {
+   "path": [
+    "Midnight: Echoes of the Worldcore is Now Live"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "The Worldcore"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [],
+   "text": "The Worldcore is calling, and we can't wait to meet you in Dornogal.",
+   "h": "5f8f0492a1aa"
+  },
+  {
+   "path": [
+    "Watch the WoW: Forever Podcast – Get Ready for Raiding"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Join WoW"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [],
+   "text": "Join WoW: Forever Podcast host Countdown To Classic and special guest Joardee as they dive into raiding with Lead Encounter Designer Michael Nuthals, Senior Game Designer Jay Hartman, and Senior Game Designer Rowan Ryder as they call for a Ready Check on the raids ahead.",
+   "h": "cfc15b50e9c9"
+  },
+  {
+   "path": [
+    "BCCA: Fury of the Sunwell Arrives January 14"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Azeroth"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [],
+   "text": "Kael'thas plots to summon the demon lord Kil'jaeden into Azeroth, and the fate of Quel’Danas rests in a sacred fount of untold power.",
+   "h": "a3b0a80b9b37"
+  },
+  {
+   "path": [
+    "World of Warcraft: Midnight \"Eclipse” Overview"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "In Midnight",
+    "Azeroth",
+    "Eclipse"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [],
+   "text": "In Midnight: Eclipse, the Light-wielding forces of Azeroth will join its champions to confront Xal’atath deep within the Worldcore in a bid to stop her and her Devouring Host from claiming her prize.",
+   "h": "488f7a824611"
+  },
+  {
+   "path": [
+    "World of Warcraft: Midnight \"Eclipse” Overview"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Azeroth"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [],
+   "text": "The road to the Worldcore leads deeper into Azeroth than ever before, through hidden Titan vaults and into battle with the Devouring Host, where new allies stand ready for the final confrontation with the Void.",
+   "h": "d12c506f6eaf"
+  },
+  {
+   "path": [
+    "Reflecting on Midnight Season 2 Rewards and Upcoming Reward Changes"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Eclipse"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [],
+   "text": "Join the World of Warcraft development team as they take you through their thoughts on rewards in Midnight and where we’re going next with our developing plans for our next content update, Eclipse.",
+   "h": "00619e233aba"
+  },
+  {
+   "path": [
+    "Twitch Drop Now Live! Get the Cuddly Seafoam Grrgle Housing Decor Item"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Start Time"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [
+    0,
+    1,
+    10,
+    29
+   ],
+   "text": "Start Time: December 1, 10:00 am PST End Time: December 29, 10:00 am PST",
+   "h": "bee03c84172f"
+  }
+ ],
+ "new_lines": [
+  "b962a5f930af",
+  "5f8f0492a1aa",
+  "8ba01d5d5c1c",
+  "32e9bb7bc094",
+  "92c2ee7278d8",
+  "8ba01d5d5c1c",
+  "cfc15b50e9c9",
+  "a3b0a80b9b37",
+  "65d17db2fe96",
+  "bc06d282e76a",
+  "8ba01d5d5c1c",
+  "488f7a824611",
+  "d12c506f6eaf",
+  "8ba01d5d5c1c",
+  "00619e233aba",
+  "45df5bd7bda7",
+  "8ba01d5d5c1c",
+  "e43a28ffadd7",
+  "8ba01d5d5c1c",
+  "f6c0260511ab",
+  "485b183e647c",
+  "7d89ad3daea3",
+  "8ba01d5d5c1c",
+  "868671da2520",
+  "bee03c84172f",
+  "946d0b8fbdca",
+  "8ba01d5d5c1c",
+  "90822cd1daf3",
+  "512a4286dee6"
+ ],
+ "gone_lines": [],
+ "outdated": [],
+ "to_check": [],
+ "check": [],
+ "detected_at": "2026-12-04T18:01:04Z"
+}
