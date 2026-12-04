@@ -1,0 +1,2685 @@
+{
+ "event": "new",
+ "key": "us-2438971-1",
+ "source": "forum",
+ "region": "us",
+ "topic": 2438971,
+ "post": 1,
+ "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+ "title": "Class Tuning Incoming – December 4, 7",
+ "author": "Kaivax",
+ "role": "Community Manager",
+ "created_at": "2026-12-04T19:36:21.017Z",
+ "updated_at": "2026-12-04T19:36:21.017Z",
+ "version": 1,
+ "category": 347,
+ "beta": false,
+ "sha": "a0a73140a7f32aaec6843d6e04b65633f3884356d0ccb778fa3d4667c93b3768",
+ "twin_of": null,
+ "also": [
+  "https://eu.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/648194/1"
+ ],
+ "short_news": {
+  "date": "2026-12-04",
+  "at": "2026-12-04T19:36:21Z",
+  "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+  "title_en": "Class Tuning Incoming – December 4, 7",
+  "kind": "post",
+  "beta": false
+ },
+ "changes": [
+  {
+   "path": [
+    "Classes",
+    "Druid"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "druid"
+   },
+   "abilities": [
+    "Natural Reaction Dodge"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 10,
+     "old": 1,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "nums": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    10
+   ],
+   "text": "Natural Reaction Dodge bonus increased to 2/4/6/8/10% (was 1/2/3/4/5%).",
+   "h": "ced87bbd6adb"
+  },
+  {
+   "path": [
+    "Classes",
+    "Druid"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "druid"
+   },
+   "abilities": [
+    "Thick Hide"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 3,
+     "old": 0.66,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    0.66,
+    1,
+    1.33,
+    2,
+    3
+   ],
+   "text": "Thick Hide armor per level increased to 1/2/3 (was 0.66/1.33/2).",
+   "h": "4194029238d5"
+  },
+  {
+   "path": [
+    "Classes",
+    "Druid"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "druid"
+   },
+   "abilities": [
+    "Lacerate"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 20,
+     "old": 10,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "nums": [
+    10,
+    20
+   ],
+   "text": "Lacerate weapon damage per stack increased to 20% (was 10%).",
+   "h": "eb08af97cde9"
+  },
+  {
+   "path": [
+    "Classes",
+    "Druid"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "druid"
+   },
+   "abilities": [
+    "Maul"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 1.2,
+     "old": 1.75,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    1.2,
+    1.75
+   ],
+   "text": "Maul threat generated is now on a multiplier of 1.2 (was 1.75).",
+   "h": "b1626a763a5d"
+  },
+  {
+   "path": [
+    "Classes",
+    "Druid"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "druid"
+   },
+   "abilities": [
+    "Lacerate"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 1.5,
+     "old": 3.33,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    1.5,
+    3.33
+   ],
+   "text": "Lacerate weapon damage threat generated is now on a multiplier of 1.5 (was 3.33).",
+   "h": "7f82aeaa3119"
+  },
+  {
+   "path": [
+    "Classes",
+    "Druid"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "druid"
+   },
+   "abilities": [
+    "Lacerate"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 2.3,
+     "old": 3.33,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    2.3,
+    3.33
+   ],
+   "text": "Lacerate damage-over-time threat generated is now on a multiplier of 2.3 (was 3.33).",
+   "h": "0c23ee285693"
+  },
+  {
+   "path": [
+    "Classes",
+    "Druid"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "druid"
+   },
+   "abilities": [
+    "Primal Bite"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 2.1,
+     "old": 3,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    2.1,
+    3
+   ],
+   "text": "Primal Bite threat generated is now on a multiplier of 2.1 (was 3).",
+   "h": "505140cb2477"
+  },
+  {
+   "path": [
+    "Classes",
+    "Hunter"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "abilities": [
+    "Strider Kick",
+    "Multi-Shot",
+    "Aimed Shot"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Strider Kick now shares a cooldown with Aimed Shot and Multi-Shot. The tooltip for these will be updated in a future hotfix.",
+   "h": "d5e7f4415690"
+  },
+  {
+   "path": [
+    "Classes",
+    "Hunter"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "abilities": [
+    "Arcane Shot"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    30
+   ],
+   "text": "Damage on all ranks of Arcane Shot reduced by approximately 30%.",
+   "h": "6e536f981da9"
+  },
+  {
+   "path": [
+    "Classes",
+    "Hunter"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "abilities": [
+    "Hunter’s Mark"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 90,
+     "old": 143,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    90,
+    143
+   ],
+   "text": "Hunter’s Mark now grants 90 Ranged Attack Power at max rank (was 143), with lower ranks reduced proportionately.",
+   "h": "b035e0a9db87"
+  },
+  {
+   "path": [
+    "Classes",
+    "Hunter"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "abilities": [
+    "Trueshot Aura"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 90,
+     "old": 100,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    90,
+    100
+   ],
+   "text": "Trueshot Aura now grants 90 Ranged Attack Power at max rank (was 100), with lower ranks reduced proportionately.",
+   "h": "f54cde947bdd"
+  },
+  {
+   "path": [
+    "Classes",
+    "Hunter"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "abilities": [
+    "Lone Wolf"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 15,
+     "old": 20,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "nums": [
+    15,
+    20
+   ],
+   "text": "Lone Wolf now increases damage done while the Hunter has no pet by 15% (was 20%).",
+   "h": "f008a334df8d"
+  },
+  {
+   "path": [
+    "Classes",
+    "Hunter"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "abilities": [
+    "Volley"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    30
+   ],
+   "text": "Volley now has a 30 second cooldown.",
+   "h": "c9f9f29d5a24"
+  },
+  {
+   "path": [
+    "Classes",
+    "Hunter"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "abilities": [
+    "Summon Hawk"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Summon Hawk damage reduced by approximately 25%.",
+   "h": "c77272fdd3a4"
+  },
+  {
+   "path": [
+    "Classes",
+    "Hunter",
+    "Summon Hawk damage reduced by approximately 25%."
+   ],
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "abilities": [
+    "Summon Hawk damage reduced by approximately 25%."
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [],
+   "text": "Developers’ notes: This change accounts for an unintended increase to pet damage that was part of a previous fix.",
+   "h": "1008e3277414"
+  },
+  {
+   "path": [
+    "Classes",
+    "Paladin"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "paladin"
+   },
+   "abilities": [
+    "Righteous Fury"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 80,
+     "old": 33,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "nums": [
+    33,
+    80
+   ],
+   "text": "Righteous Fury bonus to all threat generated increased to 80% (was 33%).",
+   "h": "0f1b3bbe8c0d"
+  },
+  {
+   "path": [
+    "Classes",
+    "Paladin"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "paladin"
+   },
+   "abilities": [
+    "Seal of Fury",
+    "Holy Shield",
+    "Judgement"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    18
+   ],
+   "text": "Damage from Seal of Fury, Judgement of Fury, and Holy Shield reduced by approximately 18%.",
+   "h": "431ec4757b9a"
+  },
+  {
+   "path": [
+    "Classes",
+    "Paladin"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "paladin"
+   },
+   "abilities": [
+    "Seal of Fury"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 100,
+     "old": 50,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "nums": [
+    50,
+    100
+   ],
+   "text": "Seal of Fury will now convert 100% of the damage it deals into an absorb (was 50%).",
+   "h": "eca58a3f8796"
+  },
+  {
+   "path": [
+    "Classes",
+    "Paladin"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "paladin"
+   },
+   "abilities": [
+    "Improved Righteous Fury",
+    "Righteous Fury"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 12,
+     "old": 3,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "nums": [
+    3,
+    4,
+    6,
+    8,
+    9,
+    12
+   ],
+   "text": "Improved Righteous Fury now reduces damage taken while Righteous Fury is active by 4/8/12% (was 3/6/9%).",
+   "h": "319c7a8ea052"
+  },
+  {
+   "path": [
+    "Classes",
+    "Paladin",
+    "Holy"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "paladin",
+    "spec": "holy"
+   },
+   "abilities": [
+    "Holy Shock"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Holy Shock base healing value before modifiers increased by 20%.",
+   "h": "50ec5fc17364"
+  },
+  {
+   "path": [
+    "Classes",
+    "Paladin",
+    "Holy"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "paladin",
+    "spec": "holy"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    50
+   ],
+   "text": "Oath of Light’s benefits increased by approximately 50%.",
+   "h": "920bc5a13928"
+  },
+  {
+   "path": [
+    "Classes",
+    "Priest",
+    "Shadow"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "priest",
+    "spec": "shadow"
+   },
+   "abilities": [
+    "Shadow Weaving"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 3,
+     "old": 2,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "nums": [
+    2,
+    3
+   ],
+   "text": "Shadow Weaving now increases the Priest’s Shadow damage by 3% per stack (was 2% per stack).",
+   "h": "fc987bfbc2e1"
+  },
+  {
+   "path": [
+    "Classes",
+    "Priest",
+    "Shadow"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "priest",
+    "spec": "shadow"
+   },
+   "abilities": [
+    "Improved Mind Flay",
+    "Mind Flay"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 25,
+     "old": 10,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "nums": [
+    10,
+    18,
+    20,
+    25
+   ],
+   "text": "Improved Mind Flay now increases Mind Flay damage per subsequent tick by 18/25% (was 10/20%).",
+   "h": "6839f7bbf3bd"
+  },
+  {
+   "path": [
+    "Classes",
+    "Rogue"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "rogue"
+   },
+   "abilities": [
+    "Eviscerate"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    11
+   ],
+   "text": "Eviscerate damage increased by 11%.",
+   "h": "1b9f9446fc05"
+  },
+  {
+   "path": [
+    "Classes",
+    "Rogue"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "rogue"
+   },
+   "abilities": [
+    "Deadly Poison"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    35
+   ],
+   "text": "Deadly Poison damage increased by 35%.",
+   "h": "80fcde727957"
+  },
+  {
+   "path": [
+    "Classes",
+    "Rogue"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "rogue"
+   },
+   "abilities": [
+    "Instant Poison"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Instant Poison damage increased by 20%.",
+   "h": "282b5da5b365"
+  },
+  {
+   "path": [
+    "Classes",
+    "Rogue"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "rogue"
+   },
+   "abilities": [
+    "Rupture"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    18
+   ],
+   "text": "Rupture damage increased by 18%.",
+   "h": "db668e8b9716"
+  },
+  {
+   "path": [
+    "Classes",
+    "Rogue"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "rogue"
+   },
+   "abilities": [
+    "Rupture"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    18
+   ],
+   "text": "Rupture damage increased by 18%.",
+   "h": "db668e8b9716"
+  },
+  {
+   "path": [
+    "Classes",
+    "Rogue",
+    "Assassination"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "rogue",
+    "spec": "assassination"
+   },
+   "abilities": [
+    "Mutilate"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 100,
+     "old": 90,
+     "unit": "%",
+     "old_unit": "%"
+    },
+    {
+     "new": 50,
+     "old": 20,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "nums": [
+    20,
+    50,
+    90,
+    100
+   ],
+   "text": "Mutilate damage increased to 100% weapon damage (was 90%) and now deals 50% increased damage to Poisoned targets (was 20%).",
+   "h": "46a7e0c93c01"
+  },
+  {
+   "path": [
+    "Classes",
+    "Rogue",
+    "Combat"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "rogue",
+    "spec": "combat"
+   },
+   "abilities": [
+    "Aggression",
+    "Sinister Strike",
+    "Eviscerate"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 30,
+     "old": 5,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "nums": [
+    5,
+    10,
+    15,
+    20,
+    30
+   ],
+   "text": "Aggression now increases Eviscerate and Sinister Strike damage by 10/20/30% (was 5/10/15%).",
+   "h": "ba60b56ecaa3"
+  },
+  {
+   "path": [
+    "Classes",
+    "Rogue",
+    "Subtlety"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "rogue",
+    "spec": "subtlety"
+   },
+   "abilities": [
+    "Hemorrhage",
+    "Rupture",
+    "Garrote"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 145,
+     "old": 100,
+     "unit": "%",
+     "old_unit": "%"
+    },
+    {
+     "new": 210,
+     "old": 145,
+     "unit": "%",
+     "old_unit": "%"
+    },
+    {
+     "new": 40,
+     "old": 15,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "nums": [
+    15,
+    40,
+    100,
+    145,
+    210
+   ],
+   "text": "Hemorrhage now deals 145% weapon damage (was 100%), increased to 210% with a dagger equipped (was 145%), and increases Rupture and Garrote damage done by the Rogue by 40% (was 15%).",
+   "h": "076b45237641"
+  },
+  {
+   "path": [
+    "Classes",
+    "Rogue",
+    "Subtlety"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "rogue",
+    "spec": "subtlety"
+   },
+   "abilities": [
+    "Boot Knife"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Boot Knife now also decreases the cost of your next Finishing Move by 10 Energy when it triggers.",
+   "h": "f0891e421936"
+  },
+  {
+   "path": [
+    "Classes",
+    "Rogue",
+    "Subtlety"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "rogue",
+    "spec": "subtlety"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    50
+   ],
+   "text": "Death Mark’s cap on stored damage has been increased by 50%.",
+   "h": "0a9e45e6d6f7"
+  },
+  {
+   "path": [
+    "Classes",
+    "Shaman",
+    "Elemental"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "shaman",
+    "spec": "elemental"
+   },
+   "abilities": [
+    "Lightning Bolt"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    50
+   ],
+   "text": "Call of Thunder talent now also reduces the mana cost of Lightning Bolt and Chain Lightning by 50%.",
+   "h": "969287ebab34"
+  },
+  {
+   "path": [
+    "Classes",
+    "Shaman",
+    "Elemental"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "shaman",
+    "spec": "elemental"
+   },
+   "abilities": [
+    "Lightning Mastery"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 2,
+     "old": 3,
+     "unit": "min",
+     "old_unit": "min"
+    }
+   ],
+   "nums": [
+    2,
+    3
+   ],
+   "text": "Lightning Mastery cooldown reduced to 2 minutes (was 3 minutes).",
+   "h": "17036854bf4e"
+  },
+  {
+   "path": [
+    "Classes",
+    "Shaman",
+    "Enhancement"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "shaman",
+    "spec": "enhancement"
+   },
+   "abilities": [
+    "Maelstrom Weapon",
+    "Lightning Bolt"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    1,
+    3,
+    5,
+    6,
+    7,
+    9,
+    12,
+    15
+   ],
+   "text": "Maelstrom Weapon now also increases Spell Hit chance by 1/3/5/7/9% and increases damage done by Lightning Bolt per stack of Maelstrom by 3/6/9/12/15%.",
+   "h": "f391d964881e"
+  }
+ ],
+ "new_lines": [
+  "ced87bbd6adb",
+  "4194029238d5",
+  "eb08af97cde9",
+  "b1626a763a5d",
+  "7f82aeaa3119",
+  "0c23ee285693",
+  "505140cb2477",
+  "d71c54a843f2",
+  "d5e7f4415690",
+  "6e536f981da9",
+  "b035e0a9db87",
+  "f54cde947bdd",
+  "f008a334df8d",
+  "c9f9f29d5a24",
+  "c77272fdd3a4",
+  "1008e3277414",
+  "0f1b3bbe8c0d",
+  "431ec4757b9a",
+  "eca58a3f8796",
+  "319c7a8ea052",
+  "50ec5fc17364",
+  "920bc5a13928",
+  "fc987bfbc2e1",
+  "6839f7bbf3bd",
+  "1b9f9446fc05",
+  "80fcde727957",
+  "282b5da5b365",
+  "db668e8b9716",
+  "db668e8b9716",
+  "46a7e0c93c01",
+  "ba60b56ecaa3",
+  "076b45237641",
+  "f0891e421936",
+  "0a9e45e6d6f7",
+  "969287ebab34",
+  "17036854bf4e",
+  "f391d964881e",
+  "b7f7fa4bb1aa",
+  "3ed2afd36867"
+ ],
+ "gone_lines": [],
+ "outdated": [
+  "guides/builds-hunter/",
+  "guides/builds-rogue/",
+  "guides/leveling-priest/",
+  "guides/spec-hunter-marksmanship/",
+  "guides/spec-priest-discipline/",
+  "guides/spec-priest-holy/",
+  "guides/spec-priest-shadow/",
+  "guides/spec-rogue-subtlety/"
+ ],
+ "to_check": [
+  "classes/druid/",
+  "classes/hunter/",
+  "classes/paladin/",
+  "classes/priest/",
+  "classes/rogue/",
+  "classes/shaman/",
+  "guides/builds-druid/",
+  "guides/builds-hunter/",
+  "guides/builds-paladin/",
+  "guides/builds-priest/",
+  "guides/builds-rogue/",
+  "guides/builds-shaman/",
+  "guides/changes/",
+  "guides/dungeons/alcaz-prison/",
+  "guides/dungeons/blackmaw-hold/",
+  "guides/dungeons/wailing-caverns/",
+  "guides/legacy/",
+  "guides/leveling-druid/",
+  "guides/leveling-hunter/",
+  "guides/leveling-paladin/",
+  "guides/leveling-priest/",
+  "guides/leveling-rogue/",
+  "guides/leveling-shaman/",
+  "guides/leveling/",
+  "guides/spec-druid-balance/",
+  "guides/spec-druid-feral/",
+  "guides/spec-druid-restoration/",
+  "guides/spec-hunter-beast-mastery/",
+  "guides/spec-hunter-marksmanship/",
+  "guides/spec-hunter-survival/",
+  "guides/spec-paladin-holy/",
+  "guides/spec-paladin-protection/",
+  "guides/spec-paladin-retribution/",
+  "guides/spec-priest-discipline/",
+  "guides/spec-priest-holy/",
+  "guides/spec-priest-shadow/",
+  "guides/spec-rogue-assassination/",
+  "guides/spec-rogue-combat/",
+  "guides/spec-rogue-subtlety/",
+  "guides/spec-shaman-elemental/",
+  "guides/spec-shaman-enhancement/",
+  "guides/spec-shaman-restoration/",
+  "guides/tier-list/"
+ ],
+ "check": [
+  {
+   "subject": {
+    "type": "class",
+    "id": "druid"
+   },
+   "ability": "Natural Reaction Dodge",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 10,
+     "old": 1,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "h": "ced87bbd6adb",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "druid"
+   },
+   "ability": "Thick Hide",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 3,
+     "old": 0.66,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "4194029238d5",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "druid"
+   },
+   "ability": "Lacerate",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 20,
+     "old": 10,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "h": "eb08af97cde9",
+   "findings": [
+    {
+     "page": "classes/druid/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Lacerate Stacking bleed for the bear"
+    }
+   ],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "druid"
+   },
+   "ability": "Maul",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 1.2,
+     "old": 1.75,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "b1626a763a5d",
+   "findings": [
+    {
+     "page": "guides/builds-druid/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Maul, Primal Bite, Swipe, Claw and Rake"
+    },
+    {
+     "page": "guides/dungeons/blackmaw-hold/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Maul is a heavy physical hit on the tank (Method)"
+    },
+    {
+     "page": "guides/leveling-druid/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Maul, Demoralizing Roar The first form"
+    },
+    {
+     "page": "guides/spec-druid-feral/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Maul, Primal Bite, Swipe, Claw and Rake"
+    }
+   ],
+   "sources": [
+    "content/class_guides.py:1237",
+    "content/class_guides.py:1258",
+    "content/spec_builds.py:1393",
+    "content/spec_builds.py:1397",
+    "content/spec_builds.py:1418",
+    "content/dungeon_pages.py:1648",
+    "content/dungeon_pages.py:1649",
+    "content/dungeon_pages.py:1650",
+    "content/dungeon_pages.py:1651",
+    "content/dungeon_pages.py:1652",
+    "content/dungeon_pages.py:1653",
+    "content/dungeon_pages.py:1654",
+    "content/dungeon_pages.py:1655",
+    "content/dungeon_pages.py:1656"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "druid"
+   },
+   "ability": "Lacerate",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 1.5,
+     "old": 3.33,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "7f82aeaa3119",
+   "findings": [
+    {
+     "page": "classes/druid/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Lacerate Stacking bleed for the bear"
+    }
+   ],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "druid"
+   },
+   "ability": "Lacerate",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 2.3,
+     "old": 3.33,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "0c23ee285693",
+   "findings": [
+    {
+     "page": "classes/druid/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Lacerate Stacking bleed for the bear"
+    }
+   ],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "druid"
+   },
+   "ability": "Primal Bite",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 2.1,
+     "old": 3,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "505140cb2477",
+   "findings": [
+    {
+     "page": "guides/builds-druid/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Primal Bite, Swipe, Claw and Rake"
+    },
+    {
+     "page": "guides/leveling-druid/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Primal Bite 1"
+    },
+    {
+     "page": "guides/spec-druid-balance/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Primal Bite 1"
+    },
+    {
+     "page": "guides/spec-druid-feral/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Primal Bite, Shifting Power and Blood Frenzy are new Forever talents"
+    },
+    {
+     "page": "guides/spec-druid-restoration/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Primal Bite 1"
+    }
+   ],
+   "sources": [
+    "content/class_guides.py:1286",
+    "content/spec_builds.py:1393",
+    "content/spec_builds.py:1404",
+    "content/spec_builds.py:1405",
+    "content/spec_builds.py:1406",
+    "content/spec_builds.py:1420",
+    "content/spec_builds.py:1421",
+    "content/spec_builds.py:1422",
+    "content/spec_builds.py:1462",
+    "content/talents/druid.json:420"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "ability": "Strider Kick",
+   "kind": "changed",
+   "pairs": [],
+   "h": "d5e7f4415690",
+   "findings": [
+    {
+     "page": "classes/hunter/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Strider Kick New"
+    },
+    {
+     "page": "guides/builds-hunter/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Strider Kick"
+    },
+    {
+     "page": "guides/leveling-hunter/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Strider Kick, Expose Prey"
+    },
+    {
+     "page": "guides/spec-hunter-survival/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Strider Kick ×1 · Improved Tracking ×5 · Predator’s Edge ×4 · Surefooted ×3 · Savage Strikes ×2. Order of points by leve"
+    }
+   ],
+   "sources": [
+    "content/class_guides.py:464",
+    "content/spec_builds.py:634",
+    "content/spec_builds.py:635",
+    "content/spec_builds.py:636",
+    "content/spec_builds.py:662",
+    "content/spec_builds.py:663",
+    "content/spec_builds.py:664",
+    "content/talents/hunter.json:1183"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "ability": "Arcane Shot",
+   "kind": "changed",
+   "pairs": [],
+   "h": "6e536f981da9",
+   "findings": [
+    {
+     "page": "guides/builds-hunter/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Arcane Shot"
+    },
+    {
+     "page": "guides/leveling-hunter/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Arcane Shot, Hunter's Mark An instant shot"
+    },
+    {
+     "page": "guides/spec-hunter-beast-mastery/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Arcane Shot"
+    }
+   ],
+   "sources": [
+    "content/class_guides.py:420",
+    "content/class_guides.py:437",
+    "content/spec_builds.py:564",
+    "content/spec_builds.py:565"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "ability": "Hunter’s Mark",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 90,
+     "old": 143,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "b035e0a9db87",
+   "findings": [
+    {
+     "page": "guides/builds-hunter/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Hunter’s Mark"
+    },
+    {
+     "page": "guides/spec-hunter-beast-mastery/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Hunter’s Mark"
+    },
+    {
+     "page": "guides/spec-hunter-marksmanship/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Hunter’s Mark"
+    },
+    {
+     "page": "guides/spec-hunter-survival/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Hunter’s Mark sometimes enable Mongoose Bite"
+    }
+   ],
+   "sources": [
+    "content/spec_builds.py:647",
+    "content/spec_builds.py:648"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "ability": "Trueshot Aura",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 90,
+     "old": 100,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "f54cde947bdd",
+   "findings": [
+    {
+     "page": "classes/hunter/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Trueshot Aura Earlier in the tree, ranged attack power only"
+    },
+    {
+     "page": "guides/builds-hunter/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Trueshot Aura for the group, area damage"
+    },
+    {
+     "page": "guides/changes/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Trueshot Aura are free"
+    },
+    {
+     "page": "guides/legacy/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Trueshot Aura"
+    },
+    {
+     "page": "guides/spec-hunter-marksmanship/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Trueshot Aura for the group, area damage"
+    }
+   ],
+   "sources": [
+    "content/guides.py:2310",
+    "content/guides.py:3051",
+    "content/spec_builds.py:602",
+    "content/spec_builds.py:603",
+    "content/spec_builds.py:608",
+    "i18n/en.txt:168",
+    "i18n/en.txt:222",
+    "i18n/en.txt:709",
+    "content/talents/hunter.json:642"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "ability": "Lone Wolf",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 15,
+     "old": 20,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "h": "f008a334df8d",
+   "findings": [
+    {
+     "page": "guides/builds-hunter/",
+     "status": "outdated",
+     "why": "shows the old value 20%",
+     "seen": "Lone Wolf (+20% damage without a pet) for Multi-Shot in dungeons, Rapid Killing and Efficiency"
+    },
+    {
+     "page": "guides/spec-hunter-marksmanship/",
+     "status": "outdated",
+     "why": "shows the old value 20%",
+     "seen": "Lone Wolf (+20% damage without a pet) for Multi-Shot in dungeons, Rapid Killing and Efficiency"
+    },
+    {
+     "page": "classes/hunter/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Lone Wolf New: damage without a pet"
+    },
+    {
+     "page": "guides/builds-hunter/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Lone Wolf — in its view the pet hits harder — and puts 5 points into Improved Arcane Shot and one into Scatter Shot"
+    },
+    {
+     "page": "guides/leveling-hunter/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Lone Wolf without a pet for leveling"
+    },
+    {
+     "page": "guides/spec-hunter-beast-mastery/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Lone Wolf without a pet for leveling"
+    },
+    {
+     "page": "guides/spec-hunter-marksmanship/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Lone Wolf — in its view the pet hits harder — and puts 5 points into Improved Arcane Shot and one into Scatter Shot"
+    },
+    {
+     "page": "guides/spec-hunter-survival/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Lone Wolf without a pet for leveling"
+    }
+   ],
+   "sources": [
+    "content/class_guides.py:378",
+    "content/spec_builds.py:612",
+    "content/spec_builds.py:613",
+    "content/spec_builds.py:614",
+    "content/spec_builds.py:670",
+    "i18n/en.txt:702",
+    "content/talents/hunter.json:618"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "ability": "Volley",
+   "kind": "changed",
+   "pairs": [],
+   "h": "c9f9f29d5a24",
+   "findings": [
+    {
+     "page": "guides/dungeons/alcaz-prison/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Volley, heavy damage to the whole group"
+    },
+    {
+     "page": "guides/dungeons/blackmaw-hold/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Volley (Method)"
+    }
+   ],
+   "sources": [
+    "content/dungeon_pages.py:1435",
+    "content/dungeon_pages.py:1436",
+    "content/dungeon_pages.py:1437",
+    "content/dungeon_pages.py:1467",
+    "content/dungeon_pages.py:1468",
+    "content/dungeon_pages.py:1469",
+    "content/dungeon_pages.py:1472",
+    "content/dungeon_pages.py:1473",
+    "content/dungeon_pages.py:1474",
+    "content/dungeon_pages.py:1475",
+    "content/dungeon_pages.py:1476",
+    "content/dungeon_pages.py:1477",
+    "content/dungeon_pages.py:1481",
+    "content/dungeon_pages.py:1482",
+    "content/dungeon_pages.py:1483",
+    "content/dungeon_pages.py:1638",
+    "content/dungeon_pages.py:1639",
+    "content/dungeon_pages.py:1640",
+    "content/dungeon_pages.py:1718",
+    "content/dungeon_pages.py:1719",
+    "content/dungeon_pages.py:1720",
+    "content/dungeon_pages.py:1722",
+    "content/dungeon_pages.py:1723",
+    "content/dungeon_pages.py:1724",
+    "content/dungeon_pages.py:1725",
+    "content/dungeon_pages.py:1726"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "ability": "Summon Hawk",
+   "kind": "changed",
+   "pairs": [],
+   "h": "c77272fdd3a4",
+   "findings": [
+    {
+     "page": "classes/hunter/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Summon Hawk New"
+    },
+    {
+     "page": "guides/builds-hunter/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Summon Hawk unlocks at level 25 (20 with Legacy points): a hawk attacks your targets for 18 seconds, and two can be acti"
+    },
+    {
+     "page": "guides/leveling-hunter/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Summon Hawk talent"
+    },
+    {
+     "page": "guides/spec-hunter-beast-mastery/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Summon Hawk ×1. Order of points by level"
+    },
+    {
+     "page": "guides/spec-hunter-marksmanship/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Summon Hawk 1"
+    },
+    {
+     "page": "guides/spec-hunter-survival/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Summon Hawk 1"
+    }
+   ],
+   "sources": [
+    "content/class_guides.py:362",
+    "content/class_guides.py:393",
+    "content/class_guides.py:409",
+    "content/spec_builds.py:563",
+    "content/spec_builds.py:564",
+    "content/spec_builds.py:565",
+    "content/talents/hunter.json:253"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "paladin"
+   },
+   "ability": "Righteous Fury",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 80,
+     "old": 33,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "h": "0f1b3bbe8c0d",
+   "findings": [
+    {
+     "page": "guides/builds-paladin/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Righteous Fury, an aura and Seal of Fury"
+    },
+    {
+     "page": "guides/spec-paladin-protection/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Righteous Fury, an aura and Seal of Fury"
+    }
+   ],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "paladin"
+   },
+   "ability": "Seal of Fury",
+   "kind": "changed",
+   "pairs": [],
+   "h": "431ec4757b9a",
+   "findings": [
+    {
+     "page": "classes/paladin/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Seal of Fury New seal: Judgement taunts the enemy"
+    },
+    {
+     "page": "guides/builds-paladin/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Seal of Fury active is a taunt, and Consecration holds threat on a group: it comes from the trainer at level 20. Mana co"
+    },
+    {
+     "page": "guides/leveling-paladin/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Seal of Fury A rescue and the tank seal"
+    },
+    {
+     "page": "guides/spec-paladin-protection/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Seal of Fury active is a taunt, and Consecration holds threat on a group: it comes from the trainer at level 20. Mana co"
+    },
+    {
+     "page": "guides/tier-list/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Seal of Fury gives a taunt"
+    }
+   ],
+   "sources": [
+    "content/class_guides.py:304",
+    "content/guides.py:1793",
+    "content/spec_builds.py:108",
+    "content/spec_builds.py:109",
+    "content/spec_builds.py:115",
+    "content/spec_builds.py:124",
+    "content/spec_builds.py:211",
+    "i18n/en.txt:668"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "paladin"
+   },
+   "ability": "Seal of Fury",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 100,
+     "old": 50,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "h": "eca58a3f8796",
+   "findings": [
+    {
+     "page": "classes/paladin/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Seal of Fury New seal: Judgement taunts the enemy"
+    },
+    {
+     "page": "guides/builds-paladin/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Seal of Fury active is a taunt, and Consecration holds threat on a group: it comes from the trainer at level 20. Mana co"
+    },
+    {
+     "page": "guides/leveling-paladin/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Seal of Fury A rescue and the tank seal"
+    },
+    {
+     "page": "guides/spec-paladin-protection/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Seal of Fury active is a taunt, and Consecration holds threat on a group: it comes from the trainer at level 20. Mana co"
+    },
+    {
+     "page": "guides/tier-list/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Seal of Fury gives a taunt"
+    }
+   ],
+   "sources": [
+    "content/class_guides.py:304",
+    "content/guides.py:1793",
+    "content/spec_builds.py:108",
+    "content/spec_builds.py:109",
+    "content/spec_builds.py:115",
+    "content/spec_builds.py:124",
+    "content/spec_builds.py:211",
+    "i18n/en.txt:668"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "paladin"
+   },
+   "ability": "Improved Righteous Fury",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 12,
+     "old": 3,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "h": "319c7a8ea052",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "paladin",
+    "spec": "holy"
+   },
+   "ability": "Holy Shock",
+   "kind": "changed",
+   "pairs": [],
+   "h": "50ec5fc17364",
+   "findings": [
+    {
+     "page": "classes/paladin/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Holy Shock, Flash of Light and Holy Light instead of spamming one spell"
+    },
+    {
+     "page": "guides/builds-paladin/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Holy Shock is instant"
+    },
+    {
+     "page": "guides/leveling-paladin/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Holy Shock With spell power gear Opens up only with the Holy Shock talent"
+    },
+    {
+     "page": "guides/spec-paladin-holy/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Holy Shock ×1 · Divine Intellect ×5 · Illumination ×5 · Healing Light ×3 · Reverence ×3. Order of points by level"
+    },
+    {
+     "page": "guides/spec-paladin-protection/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Holy Shock With spell power gear Opens up only with the Holy Shock talent"
+    },
+    {
+     "page": "guides/spec-paladin-retribution/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Holy Shock With spell power gear Opens up only with the Holy Shock talent"
+    }
+   ],
+   "sources": [
+    "content/class_guides.py:245",
+    "content/class_guides.py:339",
+    "content/spec_builds.py:141",
+    "content/spec_builds.py:142",
+    "content/spec_builds.py:150",
+    "content/spec_builds.py:154",
+    "content/spec_builds.py:155",
+    "i18n/en.txt:643",
+    "content/talents/paladin.json:202"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "priest",
+    "spec": "shadow"
+   },
+   "ability": "Shadow Weaving",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 3,
+     "old": 2,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "h": "fc987bfbc2e1",
+   "findings": [
+    {
+     "page": "guides/leveling-priest/",
+     "status": "outdated",
+     "why": "shows the old value 2%",
+     "seen": "Shadow Weaving 2"
+    },
+    {
+     "page": "guides/spec-priest-discipline/",
+     "status": "outdated",
+     "why": "shows the old value 2%",
+     "seen": "Shadow Weaving 2"
+    },
+    {
+     "page": "guides/spec-priest-holy/",
+     "status": "outdated",
+     "why": "shows the old value 2%",
+     "seen": "Shadow Weaving 2"
+    },
+    {
+     "page": "guides/spec-priest-shadow/",
+     "status": "outdated",
+     "why": "shows the old value 2%",
+     "seen": "Shadow Weaving 2"
+    },
+    {
+     "page": "guides/builds-priest/",
+     "status": "ok",
+     "why": "already shows 3%",
+     "seen": "Shadow Weaving 3. With Legacy points both take Devouring Contagion 2: a cheaper Devouring Plague that jumps to nearby en"
+    },
+    {
+     "page": "guides/leveling-priest/",
+     "status": "ok",
+     "why": "already shows 3%",
+     "seen": "Shadow Weaving 3/3"
+    },
+    {
+     "page": "guides/spec-priest-discipline/",
+     "status": "ok",
+     "why": "already shows 3%",
+     "seen": "Shadow Weaving 3/3"
+    },
+    {
+     "page": "guides/spec-priest-holy/",
+     "status": "ok",
+     "why": "already shows 3%",
+     "seen": "Shadow Weaving 3/3"
+    },
+    {
+     "page": "guides/spec-priest-shadow/",
+     "status": "ok",
+     "why": "already shows 3%",
+     "seen": "Shadow Weaving 3. With Legacy points both take Devouring Contagion 2: a cheaper Devouring Plague that jumps to nearby en"
+    }
+   ],
+   "sources": [
+    "content/class_guides.py:688",
+    "content/class_guides.py:694",
+    "content/class_guides.py:698",
+    "content/spec_builds.py:963",
+    "content/spec_builds.py:964",
+    "content/spec_builds.py:965",
+    "content/talents/priest.json:700"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "priest",
+    "spec": "shadow"
+   },
+   "ability": "Improved Mind Flay",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 25,
+     "old": 10,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "h": "6839f7bbf3bd",
+   "findings": [
+    {
+     "page": "classes/priest/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Improved Mind Flay New: more damage"
+    },
+    {
+     "page": "guides/builds-priest/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Improved Mind Flay 2 Each Mind Flay tick hits harder than the last"
+    },
+    {
+     "page": "guides/leveling-priest/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Improved Mind Flay 2"
+    },
+    {
+     "page": "guides/spec-priest-discipline/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Improved Mind Flay 2"
+    },
+    {
+     "page": "guides/spec-priest-holy/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Improved Mind Flay 2"
+    },
+    {
+     "page": "guides/spec-priest-shadow/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Improved Mind Flay ×2. Order of points by level"
+    }
+   ],
+   "sources": [
+    "content/class_guides.py:681",
+    "content/class_guides.py:747",
+    "content/spec_builds.py:963",
+    "content/spec_builds.py:964",
+    "content/spec_builds.py:965",
+    "content/talents/priest.json:658"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "rogue"
+   },
+   "ability": "Eviscerate",
+   "kind": "changed",
+   "pairs": [],
+   "h": "1b9f9446fc05",
+   "findings": [
+    {
+     "page": "classes/rogue/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Eviscerate"
+    },
+    {
+     "page": "guides/builds-rogue/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Eviscerate spend them"
+    },
+    {
+     "page": "guides/leveling-rogue/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Eviscerate, Stealth A combo point builder and a finisher"
+    },
+    {
+     "page": "guides/spec-rogue-assassination/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Eviscerate spend them"
+    },
+    {
+     "page": "guides/spec-rogue-combat/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Eviscerate spend them (Wowhead)"
+    }
+   ],
+   "sources": [
+    "content/class_guides.py:554",
+    "content/spec_builds.py:718",
+    "content/spec_builds.py:719",
+    "content/spec_builds.py:755",
+    "content/spec_builds.py:756",
+    "i18n/en.txt:734"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "rogue"
+   },
+   "ability": "Deadly Poison",
+   "kind": "changed",
+   "pairs": [],
+   "h": "80fcde727957",
+   "findings": [
+    {
+     "page": "guides/builds-rogue/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Deadly Poison at level 30 (Wowhead)"
+    },
+    {
+     "page": "guides/dungeons/alcaz-prison/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Deadly Poison on the tank, heavy damage over time (Method)"
+    },
+    {
+     "page": "guides/leveling-rogue/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Deadly Poison in the off hand (Mobalytics)"
+    }
+   ],
+   "sources": [
+    "content/class_guides.py:578",
+    "content/spec_builds.py:837",
+    "content/dungeon_pages.py:1447",
+    "content/dungeon_pages.py:1448",
+    "content/dungeon_pages.py:1507",
+    "content/dungeon_pages.py:1508",
+    "content/dungeon_pages.py:1509",
+    "content/dungeon_pages.py:1512",
+    "content/dungeon_pages.py:1513",
+    "content/dungeon_pages.py:1514"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "rogue"
+   },
+   "ability": "Instant Poison",
+   "kind": "changed",
+   "pairs": [],
+   "h": "282b5da5b365",
+   "findings": [
+    {
+     "page": "guides/builds-rogue/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Instant Poison on both weapons, Stealth"
+    },
+    {
+     "page": "guides/leveling-rogue/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Instant Poison in the main hand, Deadly Poison in the off hand (Mobalytics)"
+    },
+    {
+     "page": "guides/spec-rogue-assassination/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Instant Poison — on both weapons, extra damage with each hit Rough Sharpening Stone — goes on together with a poison: in"
+    },
+    {
+     "page": "guides/spec-rogue-combat/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Instant Poison — on both weapons, extra damage with each hit Rough Sharpening Stone — goes on together with a poison: in"
+    },
+    {
+     "page": "guides/spec-rogue-subtlety/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Instant Poison — on both weapons, extra damage with each hit Rough Sharpening Stone — goes on together with a poison: in"
+    }
+   ],
+   "sources": [
+    "content/class_guides.py:578",
+    "content/spec_builds.py:837"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "rogue"
+   },
+   "ability": "Rupture",
+   "kind": "changed",
+   "pairs": [],
+   "h": "db668e8b9716",
+   "findings": [
+    {
+     "page": "classes/rogue/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Rupture"
+    },
+    {
+     "page": "guides/builds-rogue/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Rupture against targets with heavy armor"
+    },
+    {
+     "page": "guides/spec-rogue-assassination/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Rupture against targets with heavy armor"
+    },
+    {
+     "page": "guides/spec-rogue-subtlety/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Rupture deal 15% more damage for 15 seconds"
+    }
+   ],
+   "sources": [
+    "content/spec_builds.py:718",
+    "content/spec_builds.py:719",
+    "content/spec_builds.py:744",
+    "content/spec_builds.py:796",
+    "content/spec_builds.py:797",
+    "content/spec_builds.py:803",
+    "i18n/en.txt:739"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "rogue"
+   },
+   "ability": "Rupture",
+   "kind": "changed",
+   "pairs": [],
+   "h": "db668e8b9716",
+   "findings": [
+    {
+     "page": "classes/rogue/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Rupture"
+    },
+    {
+     "page": "guides/builds-rogue/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Rupture against targets with heavy armor"
+    },
+    {
+     "page": "guides/spec-rogue-assassination/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Rupture against targets with heavy armor"
+    },
+    {
+     "page": "guides/spec-rogue-subtlety/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Rupture deal 15% more damage for 15 seconds"
+    }
+   ],
+   "sources": [
+    "content/spec_builds.py:718",
+    "content/spec_builds.py:719",
+    "content/spec_builds.py:744",
+    "content/spec_builds.py:796",
+    "content/spec_builds.py:797",
+    "content/spec_builds.py:803",
+    "i18n/en.txt:739"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "rogue",
+    "spec": "assassination"
+   },
+   "ability": "Mutilate",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 100,
+     "old": 90,
+     "unit": "%",
+     "old_unit": "%"
+    },
+    {
+     "new": 50,
+     "old": 20,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "h": "46a7e0c93c01",
+   "findings": [
+    {
+     "page": "classes/rogue/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Mutilate New: combo point builder, daggers only"
+    },
+    {
+     "page": "guides/builds-rogue/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Mutilate with two daggers, poisons"
+    },
+    {
+     "page": "guides/leveling-rogue/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Mutilate, but fragile), and Subtlety is good for an ambush opener but weaker in dungeons"
+    },
+    {
+     "page": "guides/spec-rogue-assassination/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Mutilate with two daggers, poisons"
+    },
+    {
+     "page": "guides/spec-rogue-combat/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Mutilate, but fragile), and Subtlety is good for an ambush opener but weaker in dungeons"
+    },
+    {
+     "page": "guides/spec-rogue-subtlety/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Mutilate damage"
+    }
+   ],
+   "sources": [
+    "content/class_guides.py:511",
+    "content/class_guides.py:515",
+    "content/spec_builds.py:718",
+    "content/spec_builds.py:719",
+    "content/spec_builds.py:727",
+    "content/spec_builds.py:805",
+    "content/spec_builds.py:835",
+    "i18n/en.txt:744",
+    "content/talents/rogue.json:209"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "rogue",
+    "spec": "combat"
+   },
+   "ability": "Aggression",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 30,
+     "old": 5,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "h": "ba60b56ecaa3",
+   "findings": [
+    {
+     "page": "guides/leveling-rogue/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Aggression 3"
+    },
+    {
+     "page": "guides/leveling/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Aggression, Precision, Swiftness) need skill 300, which is the end of leveling"
+    },
+    {
+     "page": "guides/spec-rogue-assassination/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Aggression 3"
+    },
+    {
+     "page": "guides/spec-rogue-combat/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Aggression 3"
+    },
+    {
+     "page": "guides/spec-rogue-subtlety/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Aggression 3"
+    }
+   ],
+   "sources": [
+    "content/class_guides.py:537",
+    "content/guides.py:635",
+    "content/talents/rogue.json:495"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "rogue",
+    "spec": "subtlety"
+   },
+   "ability": "Hemorrhage",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 145,
+     "old": 100,
+     "unit": "%",
+     "old_unit": "%"
+    },
+    {
+     "new": 210,
+     "old": 145,
+     "unit": "%",
+     "old_unit": "%"
+    },
+    {
+     "new": 40,
+     "old": 15,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "h": "076b45237641",
+   "findings": [
+    {
+     "page": "guides/builds-rogue/",
+     "status": "outdated",
+     "why": "shows the old value 100%, 145%, 15%",
+     "seen": "Hemorrhage, a strike with no need to stand behind the target that makes Rupture deal 15% more damage for 15 seconds"
+    },
+    {
+     "page": "guides/spec-rogue-subtlety/",
+     "status": "outdated",
+     "why": "shows the old value 100%, 145%, 15%",
+     "seen": "Hemorrhage, a strike with no need to stand behind the target that makes Rupture deal 15% more damage for 15 seconds"
+    },
+    {
+     "page": "classes/rogue/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Hemorrhage Now empowers Rupture"
+    },
+    {
+     "page": "guides/builds-rogue/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Hemorrhage 1 Your main strike"
+    },
+    {
+     "page": "guides/leveling-rogue/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Hemorrhage (Warcraft Tavern)"
+    },
+    {
+     "page": "guides/spec-rogue-subtlety/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Hemorrhage and Puncturing Wounds, and at level 30 there are not enough points for both (Wowhead)"
+    }
+   ],
+   "sources": [
+    "content/class_guides.py:604",
+    "content/spec_builds.py:796",
+    "content/spec_builds.py:797",
+    "content/spec_builds.py:801",
+    "content/spec_builds.py:809",
+    "content/spec_builds.py:810",
+    "content/spec_builds.py:827",
+    "content/spec_builds.py:828",
+    "content/talents/rogue.json:753"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "rogue",
+    "spec": "subtlety"
+   },
+   "ability": "Boot Knife",
+   "kind": "changed",
+   "pairs": [],
+   "h": "f0891e421936",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "shaman",
+    "spec": "elemental"
+   },
+   "ability": "Lightning Bolt",
+   "kind": "changed",
+   "pairs": [],
+   "h": "969287ebab34",
+   "findings": [
+    {
+     "page": "classes/shaman/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Lightning Bolt"
+    },
+    {
+     "page": "guides/builds-shaman/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Lightning Bolt, Chain Lightning and Earth Shock damage"
+    },
+    {
+     "page": "guides/dungeons/blackmaw-hold/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Lightning Bolt"
+    },
+    {
+     "page": "guides/dungeons/wailing-caverns/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Lightning Bolt and Healing Touch"
+    },
+    {
+     "page": "guides/leveling-shaman/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Lightning Bolt A weapon enchant, pulling enemies"
+    },
+    {
+     "page": "guides/spec-shaman-elemental/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Lightning Bolt (Icy Veins)"
+    },
+    {
+     "page": "guides/spec-shaman-enhancement/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Lightning Bolt or Earth Shock"
+    },
+    {
+     "page": "guides/spec-shaman-restoration/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Lightning Bolt"
+    }
+   ],
+   "sources": [
+    "content/class_guides.py:852",
+    "content/spec_builds.py:1041",
+    "content/spec_builds.py:1042",
+    "content/spec_builds.py:1045",
+    "content/spec_builds.py:1047",
+    "content/spec_builds.py:1069",
+    "content/spec_builds.py:1070",
+    "content/spec_builds.py:1085",
+    "content/spec_builds.py:1097",
+    "content/spec_builds.py:1143",
+    "content/dungeon_pages.py:691",
+    "content/dungeon_pages.py:692",
+    "content/dungeon_pages.py:693",
+    "content/dungeon_pages.py:721",
+    "content/dungeon_pages.py:722",
+    "content/dungeon_pages.py:723",
+    "content/dungeon_pages.py:728",
+    "content/dungeon_pages.py:729",
+    "content/dungeon_pages.py:739",
+    "content/dungeon_pages.py:740",
+    "content/dungeon_pages.py:741",
+    "content/dungeon_pages.py:757",
+    "content/dungeon_pages.py:758",
+    "content/dungeon_pages.py:759",
+    "content/dungeon_pages.py:763",
+    "content/dungeon_pages.py:764",
+    "content/dungeon_pages.py:777",
+    "content/dungeon_pages.py:778",
+    "content/dungeon_pages.py:1704",
+    "content/dungeon_pages.py:1705",
+    "content/dungeon_pages.py:1706",
+    "i18n/en.txt:803"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "shaman",
+    "spec": "elemental"
+   },
+   "ability": "Lightning Mastery",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 2,
+     "old": 3,
+     "unit": "min",
+     "old_unit": "min"
+    }
+   ],
+   "h": "17036854bf4e",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "shaman",
+    "spec": "enhancement"
+   },
+   "ability": "Maelstrom Weapon",
+   "kind": "changed",
+   "pairs": [],
+   "h": "f391d964881e",
+   "findings": [
+    {
+     "page": "classes/shaman/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Maelstrom Weapon Up to 5 stacks for Lightning Bolt"
+    },
+    {
+     "page": "guides/builds-shaman/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Maelstrom Weapon until you can put all 5 points into it"
+    },
+    {
+     "page": "guides/changes/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Maelstrom Weapon: 20% less cast time and mana cost per stack, 6–10 procs per minute"
+    },
+    {
+     "page": "guides/leveling-shaman/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Maelstrom Weapon 5"
+    },
+    {
+     "page": "guides/spec-shaman-elemental/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Maelstrom Weapon 5"
+    },
+    {
+     "page": "guides/spec-shaman-enhancement/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Maelstrom Weapon until you can put all 5 points into it"
+    },
+    {
+     "page": "guides/spec-shaman-restoration/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Maelstrom Weapon 5"
+    }
+   ],
+   "sources": [
+    "content/class_guides.py:825",
+    "content/guides.py:3028",
+    "content/spec_builds.py:1089",
+    "content/spec_builds.py:1090",
+    "content/spec_builds.py:1091",
+    "content/talents/shaman.json:492"
+   ]
+  }
+ ],
+ "detected_at": "2026-12-04T19:41:10Z"
+}
