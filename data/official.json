@@ -2683,20 +2683,20 @@
  },
  {
   "id": "us-2403040-1",
-  "sha": "d022eb0d",
+  "sha": "fd008af2",
   "date": "2026-11-06",
   "at": "2026-11-06T02:34:10Z",
-  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-1-2026/2403040/1",
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/1",
   "kind": "hotfixes",
   "beta": false,
-  "title_en": "WoW: Forever Hotfixes - December 1, 2026",
-  "n": 280,
-  "upd": "2026-12-01T22:02:03Z",
+  "title_en": "WoW: Forever Hotfixes - December 3, 2026",
+  "n": 285,
+  "upd": "2026-12-04T00:11:57Z",
   "t": {
    "ru": {
     "h": "Хотфиксы от 06.11",
     "src": "Blizzard, на английском",
-    "upd": "обновлено 01.12",
+    "upd": "обновлено 04.12",
     "sum": [
      "Stamina: 10 → 15",
      "Stamina: 10 → 15",
@@ -2705,14 +2705,14 @@
      "Друид · Буйный рост (Wild Growth): 3,3% → 6,6%",
      "Taran Icebreaker: 1 → 2"
     ],
-    "more": "Ещё изменений: 274",
+    "more": "Ещё изменений: 279",
     "site": "https://gabella.site/wow/guides/news/",
     "site_t": "Подробнее на сайте"
    },
    "en": {
     "h": "Hotfixes of Nov 6",
     "src": "Blizzard",
-    "upd": "updated Dec 1",
+    "upd": "updated Dec 4",
     "sum": [
      "Stamina: 10 → 15",
      "Stamina: 10 → 15",
@@ -2721,14 +2721,14 @@
      "Druid · Wild Growth: 3.3% → 6.6%",
      "Taran Icebreaker: 1 → 2"
     ],
-    "more": "274 more changes",
+    "more": "279 more changes",
     "site": "https://gabella.site/wow/en/guides/news/",
     "site_t": "More on the site"
    },
    "uk": {
     "h": "Хотфікси від 06.11",
     "src": "Blizzard, англійською",
-    "upd": "оновлено 01.12",
+    "upd": "оновлено 04.12",
     "sum": [
      "Stamina: 10 → 15",
      "Stamina: 10 → 15",
@@ -2737,14 +2737,14 @@
      "Друїд · Wild Growth: 3,3% → 6,6%",
      "Taran Icebreaker: 1 → 2"
     ],
-    "more": "Ще змін: 274",
+    "more": "Ще змін: 279",
     "site": "https://gabella.site/wow/uk/guides/news/",
     "site_t": "Детальніше на сайті"
    },
    "de": {
     "h": "Hotfixes vom 06.11",
     "src": "Blizzard, auf Englisch",
-    "upd": "aktualisiert am 01.12",
+    "upd": "aktualisiert am 04.12",
     "sum": [
      "Stamina: 10 → 15",
      "Stamina: 10 → 15",
@@ -2753,14 +2753,14 @@
      "Druide · Wildwuchs: 3,3% → 6,6%",
      "Taran Icebreaker: 1 → 2"
     ],
-    "more": "Weitere Änderungen: 274",
+    "more": "Weitere Änderungen: 279",
     "site": "https://gabella.site/wow/de/guides/news/",
     "site_t": "Mehr auf der Seite"
    },
    "fr": {
     "h": "Correctifs du 06.11",
     "src": "Blizzard, en anglais",
-    "upd": "mis à jour le 01.12",
+    "upd": "mis à jour le 04.12",
     "sum": [
      "Stamina: 10 → 15",
      "Stamina: 10 → 15",
@@ -2769,14 +2769,14 @@
      "Druide · Croissance sauvage: 3,3% → 6,6%",
      "Taran Icebreaker: 1 → 2"
     ],
-    "more": "Autres changements : 274",
+    "more": "Autres changements : 279",
     "site": "https://gabella.site/wow/fr/guides/news/",
     "site_t": "Plus sur le site"
    },
    "es": {
     "h": "Correcciones del 06.11",
     "src": "Blizzard, en inglés",
-    "upd": "actualizado el 01.12",
+    "upd": "actualizado el 04.12",
     "sum": [
      "Stamina: 10 → 15",
      "Stamina: 10 → 15",
@@ -2785,14 +2785,14 @@
      "Druida · Crecimiento salvaje: 3,3% → 6,6%",
      "Taran Icebreaker: 1 → 2"
     ],
-    "more": "Más cambios: 274",
+    "more": "Más cambios: 279",
     "site": "https://gabella.site/wow/es/guides/news/",
     "site_t": "Más en la web"
    },
    "pt": {
     "h": "Hotfixes de 06.11",
     "src": "Blizzard, em inglês",
-    "upd": "atualizado em 01.12",
+    "upd": "atualizado em 04.12",
     "sum": [
      "Stamina: 10 → 15",
      "Stamina: 10 → 15",
@@ -2801,14 +2801,14 @@
      "Druida · Crescimento Silvestre: 3,3% → 6,6%",
      "Taran Icebreaker: 1 → 2"
     ],
-    "more": "Mais mudanças: 274",
+    "more": "Mais mudanças: 279",
     "site": "https://gabella.site/wow/pt/guides/news/",
     "site_t": "Mais no site"
    },
    "it": {
     "h": "Hotfix del 06.11",
     "src": "Blizzard, in inglese",
-    "upd": "aggiornato il 01.12",
+    "upd": "aggiornato il 04.12",
     "sum": [
      "Stamina: 10 → 15",
      "Stamina: 10 → 15",
@@ -2817,14 +2817,14 @@
      "Druido · Crescita Rigogliosa: 3,3% → 6,6%",
      "Taran Icebreaker: 1 → 2"
     ],
-    "more": "Altre modifiche: 274",
+    "more": "Altre modifiche: 279",
     "site": "https://gabella.site/wow/it/guides/news/",
     "site_t": "Di più sul sito"
    },
    "pl": {
     "h": "Hotfixy z 06.11",
     "src": "Blizzard, po angielsku",
-    "upd": "zaktualizowano 01.12",
+    "upd": "zaktualizowano 04.12",
     "sum": [
      "Stamina: 10 → 15",
      "Stamina: 10 → 15",
@@ -2833,7 +2833,7 @@
      "Druid · Wild Growth: 3,3% → 6,6%",
      "Taran Icebreaker: 1 → 2"
     ],
-    "more": "Więcej zmian: 274",
+    "more": "Więcej zmian: 279",
     "site": "https://gabella.site/wow/pl/guides/news/",
     "site_t": "Więcej na stronie"
    }
