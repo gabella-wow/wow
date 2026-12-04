@@ -1,7 +1,7 @@
 [
  {
   "id": "us-2438971-1",
-  "sha": "a0a73140",
+  "sha": "84c5a687",
   "date": "2026-12-04",
   "at": "2026-12-04T19:36:21Z",
   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
@@ -9,11 +9,13 @@
   "beta": false,
   "title_en": "Class Tuning Incoming – December 4, 7",
   "n": 35,
+  "upd": "2026-12-04T21:21:08Z",
   "t": {
    "ru": {
     "h": "Class Tuning Incoming – December 4, 7",
     "en": 1,
     "src": "Blizzard, на английском",
+    "upd": "обновлено 04.12",
     "sum": [
      "Друид · Natural Reaction Dodge: 1% → 10%",
      "Друид · Thick Hide: 0,66 → 3",
@@ -30,6 +32,7 @@
     "h": "Class Tuning Incoming – December 4, 7",
     "en": 1,
     "src": "Blizzard",
+    "upd": "updated Dec 4",
     "sum": [
      "Druid · Natural Reaction Dodge: 1% → 10%",
      "Druid · Thick Hide: 0.66 → 3",
@@ -46,6 +49,7 @@
     "h": "Class Tuning Incoming – December 4, 7",
     "en": 1,
     "src": "Blizzard, англійською",
+    "upd": "оновлено 04.12",
     "sum": [
      "Друїд · Natural Reaction Dodge: 1% → 10%",
      "Друїд · Thick Hide: 0,66 → 3",
@@ -62,6 +66,7 @@
     "h": "Class Tuning Incoming – December 4, 7",
     "en": 1,
     "src": "Blizzard, auf Englisch",
+    "upd": "aktualisiert am 04.12",
     "sum": [
      "Druide · Natural Reaction Dodge: 1% → 10%",
      "Druide · Thick Hide: 0,66 → 3",
@@ -78,6 +83,7 @@
     "h": "Class Tuning Incoming – December 4, 7",
     "en": 1,
     "src": "Blizzard, en anglais",
+    "upd": "mis à jour le 04.12",
     "sum": [
      "Druide · Natural Reaction Dodge: 1% → 10%",
      "Druide · Thick Hide: 0,66 → 3",
@@ -94,6 +100,7 @@
     "h": "Class Tuning Incoming – December 4, 7",
     "en": 1,
     "src": "Blizzard, en inglés",
+    "upd": "actualizado el 04.12",
     "sum": [
      "Druida · Natural Reaction Dodge: 1% → 10%",
      "Druida · Thick Hide: 0,66 → 3",
@@ -110,6 +117,7 @@
     "h": "Class Tuning Incoming – December 4, 7",
     "en": 1,
     "src": "Blizzard, em inglês",
+    "upd": "atualizado em 04.12",
     "sum": [
      "Druida · Natural Reaction Dodge: 1% → 10%",
      "Druida · Thick Hide: 0,66 → 3",
@@ -126,6 +134,7 @@
     "h": "Class Tuning Incoming – December 4, 7",
     "en": 1,
     "src": "Blizzard, in inglese",
+    "upd": "aggiornato il 04.12",
     "sum": [
      "Druido · Natural Reaction Dodge: 1% → 10%",
      "Druido · Thick Hide: 0,66 → 3",
@@ -142,6 +151,7 @@
     "h": "Class Tuning Incoming – December 4, 7",
     "en": 1,
     "src": "Blizzard, po angielsku",
+    "upd": "zaktualizowano 04.12",
     "sum": [
      "Druid · Natural Reaction Dodge: 1% → 10%",
      "Druid · Thick Hide: 0,66 → 3",
