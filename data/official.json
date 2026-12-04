@@ -1,5 +1,162 @@
 [
  {
+  "id": "us-2438971-1",
+  "sha": "a0a73140",
+  "date": "2026-12-04",
+  "at": "2026-12-04T19:36:21Z",
+  "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+  "kind": "post",
+  "beta": false,
+  "title_en": "Class Tuning Incoming – December 4, 7",
+  "n": 35,
+  "t": {
+   "ru": {
+    "h": "Class Tuning Incoming – December 4, 7",
+    "en": 1,
+    "src": "Blizzard, на английском",
+    "sum": [
+     "Друид · Natural Reaction Dodge: 1% → 10%",
+     "Друид · Thick Hide: 0,66 → 3",
+     "Друид · Растерзать (Lacerate): 10% → 20%",
+     "Друид · Трепка (Maul): 1,75 → 1,2",
+     "Друид · Растерзать (Lacerate): 3,33 → 1,5",
+     "Друид · Растерзать (Lacerate): 3,33 → 2,3"
+    ],
+    "more": "Ещё изменений: 29",
+    "site": "https://gabella.site/wow/guides/news/",
+    "site_t": "Подробнее на сайте"
+   },
+   "en": {
+    "h": "Class Tuning Incoming – December 4, 7",
+    "en": 1,
+    "src": "Blizzard",
+    "sum": [
+     "Druid · Natural Reaction Dodge: 1% → 10%",
+     "Druid · Thick Hide: 0.66 → 3",
+     "Druid · Lacerate: 10% → 20%",
+     "Druid · Maul: 1.75 → 1.2",
+     "Druid · Lacerate: 3.33 → 1.5",
+     "Druid · Lacerate: 3.33 → 2.3"
+    ],
+    "more": "29 more changes",
+    "site": "https://gabella.site/wow/en/guides/news/",
+    "site_t": "More on the site"
+   },
+   "uk": {
+    "h": "Class Tuning Incoming – December 4, 7",
+    "en": 1,
+    "src": "Blizzard, англійською",
+    "sum": [
+     "Друїд · Natural Reaction Dodge: 1% → 10%",
+     "Друїд · Thick Hide: 0,66 → 3",
+     "Друїд · Lacerate: 10% → 20%",
+     "Друїд · Maul: 1,75 → 1,2",
+     "Друїд · Lacerate: 3,33 → 1,5",
+     "Друїд · Lacerate: 3,33 → 2,3"
+    ],
+    "more": "Ще змін: 29",
+    "site": "https://gabella.site/wow/uk/guides/news/",
+    "site_t": "Детальніше на сайті"
+   },
+   "de": {
+    "h": "Class Tuning Incoming – December 4, 7",
+    "en": 1,
+    "src": "Blizzard, auf Englisch",
+    "sum": [
+     "Druide · Natural Reaction Dodge: 1% → 10%",
+     "Druide · Thick Hide: 0,66 → 3",
+     "Druide · Aufschlitzen: 10% → 20%",
+     "Druide · Zermalmen: 1,75 → 1,2",
+     "Druide · Aufschlitzen: 3,33 → 1,5",
+     "Druide · Aufschlitzen: 3,33 → 2,3"
+    ],
+    "more": "Weitere Änderungen: 29",
+    "site": "https://gabella.site/wow/de/guides/news/",
+    "site_t": "Mehr auf der Seite"
+   },
+   "fr": {
+    "h": "Class Tuning Incoming – December 4, 7",
+    "en": 1,
+    "src": "Blizzard, en anglais",
+    "sum": [
+     "Druide · Natural Reaction Dodge: 1% → 10%",
+     "Druide · Thick Hide: 0,66 → 3",
+     "Druide · Lacérer: 10% → 20%",
+     "Druide · Mutiler: 1,75 → 1,2",
+     "Druide · Lacérer: 3,33 → 1,5",
+     "Druide · Lacérer: 3,33 → 2,3"
+    ],
+    "more": "Autres changements : 29",
+    "site": "https://gabella.site/wow/fr/guides/news/",
+    "site_t": "Plus sur le site"
+   },
+   "es": {
+    "h": "Class Tuning Incoming – December 4, 7",
+    "en": 1,
+    "src": "Blizzard, en inglés",
+    "sum": [
+     "Druida · Natural Reaction Dodge: 1% → 10%",
+     "Druida · Thick Hide: 0,66 → 3",
+     "Druida · Lacerar: 10% → 20%",
+     "Druida · Machaque: 1,75 → 1,2",
+     "Druida · Lacerar: 3,33 → 1,5",
+     "Druida · Lacerar: 3,33 → 2,3"
+    ],
+    "more": "Más cambios: 29",
+    "site": "https://gabella.site/wow/es/guides/news/",
+    "site_t": "Más en la web"
+   },
+   "pt": {
+    "h": "Class Tuning Incoming – December 4, 7",
+    "en": 1,
+    "src": "Blizzard, em inglês",
+    "sum": [
+     "Druida · Natural Reaction Dodge: 1% → 10%",
+     "Druida · Thick Hide: 0,66 → 3",
+     "Druida · Lacerar: 10% → 20%",
+     "Druida · Malho: 1,75 → 1,2",
+     "Druida · Lacerar: 3,33 → 1,5",
+     "Druida · Lacerar: 3,33 → 2,3"
+    ],
+    "more": "Mais mudanças: 29",
+    "site": "https://gabella.site/wow/pt/guides/news/",
+    "site_t": "Mais no site"
+   },
+   "it": {
+    "h": "Class Tuning Incoming – December 4, 7",
+    "en": 1,
+    "src": "Blizzard, in inglese",
+    "sum": [
+     "Druido · Natural Reaction Dodge: 1% → 10%",
+     "Druido · Thick Hide: 0,66 → 3",
+     "Druido · Lacerazione: 10% → 20%",
+     "Druido · Maul: 1,75 → 1,2",
+     "Druido · Lacerazione: 3,33 → 1,5",
+     "Druido · Lacerazione: 3,33 → 2,3"
+    ],
+    "more": "Altre modifiche: 29",
+    "site": "https://gabella.site/wow/it/guides/news/",
+    "site_t": "Di più sul sito"
+   },
+   "pl": {
+    "h": "Class Tuning Incoming – December 4, 7",
+    "en": 1,
+    "src": "Blizzard, po angielsku",
+    "sum": [
+     "Druid · Natural Reaction Dodge: 1% → 10%",
+     "Druid · Thick Hide: 0,66 → 3",
+     "Druid · Lacerate: 10% → 20%",
+     "Druid · Maul: 1,75 → 1,2",
+     "Druid · Lacerate: 3,33 → 1,5",
+     "Druid · Lacerate: 3,33 → 2,3"
+    ],
+    "more": "Więcej zmian: 29",
+    "site": "https://gabella.site/wow/pl/guides/news/",
+    "site_t": "Więcej na stronie"
+   }
+  }
+ },
+ {
   "id": "art-24316574",
   "sha": "3afd0aa7",
   "date": "2026-12-04",
@@ -3616,91 +3773,6 @@
    },
    "pl": {
     "h": "Explore WoW: Forever with a Gamepad",
-    "en": 1,
-    "src": "Blizzard, po angielsku",
-    "sum": [],
-    "site": "https://gabella.site/wow/pl/guides/news/",
-    "site_t": "Więcej na stronie"
-   }
-  }
- },
- {
-  "id": "art-24315821",
-  "sha": "1e888382",
-  "date": "2026-11-03",
-  "at": "2026-11-03T18:00:00Z",
-  "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315821/wow-forever-whats-new-and-what-feels-familiar",
-  "kind": "article",
-  "beta": false,
-  "title_en": "WoW: Forever—What’s New and What Feels Familiar",
-  "n": 1,
-  "t": {
-   "ru": {
-    "h": "WoW: Forever—What’s New and What Feels Familiar",
-    "en": 1,
-    "src": "Blizzard, на английском",
-    "sum": [],
-    "site": "https://gabella.site/wow/guides/news/",
-    "site_t": "Подробнее на сайте"
-   },
-   "en": {
-    "h": "WoW: Forever—What’s New and What Feels Familiar",
-    "en": 1,
-    "src": "Blizzard",
-    "sum": [],
-    "site": "https://gabella.site/wow/en/guides/news/",
-    "site_t": "More on the site"
-   },
-   "uk": {
-    "h": "WoW: Forever—What’s New and What Feels Familiar",
-    "en": 1,
-    "src": "Blizzard, англійською",
-    "sum": [],
-    "site": "https://gabella.site/wow/uk/guides/news/",
-    "site_t": "Детальніше на сайті"
-   },
-   "de": {
-    "h": "WoW: Forever—What’s New and What Feels Familiar",
-    "en": 1,
-    "src": "Blizzard, auf Englisch",
-    "sum": [],
-    "site": "https://gabella.site/wow/de/guides/news/",
-    "site_t": "Mehr auf der Seite"
-   },
-   "fr": {
-    "h": "WoW: Forever—What’s New and What Feels Familiar",
-    "en": 1,
-    "src": "Blizzard, en anglais",
-    "sum": [],
-    "site": "https://gabella.site/wow/fr/guides/news/",
-    "site_t": "Plus sur le site"
-   },
-   "es": {
-    "h": "WoW: Forever—What’s New and What Feels Familiar",
-    "en": 1,
-    "src": "Blizzard, en inglés",
-    "sum": [],
-    "site": "https://gabella.site/wow/es/guides/news/",
-    "site_t": "Más en la web"
-   },
-   "pt": {
-    "h": "WoW: Forever—What’s New and What Feels Familiar",
-    "en": 1,
-    "src": "Blizzard, em inglês",
-    "sum": [],
-    "site": "https://gabella.site/wow/pt/guides/news/",
-    "site_t": "Mais no site"
-   },
-   "it": {
-    "h": "WoW: Forever—What’s New and What Feels Familiar",
-    "en": 1,
-    "src": "Blizzard, in inglese",
-    "sum": [],
-    "site": "https://gabella.site/wow/it/guides/news/",
-    "site_t": "Di più sul sito"
-   },
-   "pl": {
-    "h": "WoW: Forever—What’s New and What Feels Familiar",
     "en": 1,
     "src": "Blizzard, po angielsku",
     "sum": [],
