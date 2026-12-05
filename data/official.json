@@ -337,6 +337,109 @@
   }
  },
  {
+  "id": "us-2403040-18",
+  "sha": "22b4b131",
+  "date": "2026-12-04",
+  "at": "2026-12-04T00:06:30Z",
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/18",
+  "kind": "hotfixes",
+  "beta": false,
+  "title_en": "WoW: Forever Hotfixes - December 3, 2026",
+  "n": 4,
+  "t": {
+   "ru": {
+    "h": "Хотфиксы от 04.12",
+    "src": "Blizzard, на английском",
+    "sum": [
+     "Глубины Черной горы (Blackrock Depths): ограничено"
+    ],
+    "more": "Ещё изменений: 3",
+    "site": "https://gabella.site/wow/guides/news/",
+    "site_t": "Подробнее на сайте"
+   },
+   "en": {
+    "h": "Hotfixes of Dec 4",
+    "src": "Blizzard",
+    "sum": [
+     "Blackrock Depths: narrowed"
+    ],
+    "more": "3 more changes",
+    "site": "https://gabella.site/wow/en/guides/news/",
+    "site_t": "More on the site"
+   },
+   "uk": {
+    "h": "Хотфікси від 04.12",
+    "src": "Blizzard, англійською",
+    "sum": [
+     "Blackrock Depths: обмежено"
+    ],
+    "more": "Ще змін: 3",
+    "site": "https://gabella.site/wow/uk/guides/news/",
+    "site_t": "Детальніше на сайті"
+   },
+   "de": {
+    "h": "Hotfixes vom 04.12",
+    "src": "Blizzard, auf Englisch",
+    "sum": [
+     "Blackrocktiefen: eingeschränkt"
+    ],
+    "more": "Weitere Änderungen: 3",
+    "site": "https://gabella.site/wow/de/guides/news/",
+    "site_t": "Mehr auf der Seite"
+   },
+   "fr": {
+    "h": "Correctifs du 04.12",
+    "src": "Blizzard, en anglais",
+    "sum": [
+     "Profondeurs de Blackrock: restreint"
+    ],
+    "more": "Autres changements : 3",
+    "site": "https://gabella.site/wow/fr/guides/news/",
+    "site_t": "Plus sur le site"
+   },
+   "es": {
+    "h": "Correcciones del 04.12",
+    "src": "Blizzard, en inglés",
+    "sum": [
+     "Profundidades de Roca Negra: limitado"
+    ],
+    "more": "Más cambios: 3",
+    "site": "https://gabella.site/wow/es/guides/news/",
+    "site_t": "Más en la web"
+   },
+   "pt": {
+    "h": "Hotfixes de 04.12",
+    "src": "Blizzard, em inglês",
+    "sum": [
+     "Abismo Rocha Negra: restrito"
+    ],
+    "more": "Mais mudanças: 3",
+    "site": "https://gabella.site/wow/pt/guides/news/",
+    "site_t": "Mais no site"
+   },
+   "it": {
+    "h": "Hotfix del 04.12",
+    "src": "Blizzard, in inglese",
+    "sum": [
+     "Sotterranei di Roccianera: limitato"
+    ],
+    "more": "Altre modifiche: 3",
+    "site": "https://gabella.site/wow/it/guides/news/",
+    "site_t": "Di più sul sito"
+   },
+   "pl": {
+    "h": "Hotfixy z 04.12",
+    "src": "Blizzard, po angielsku",
+    "sum": [
+     "Blackrock Depths: ograniczone"
+    ],
+    "more": "Więcej zmian: 3",
+    "site": "https://gabella.site/wow/pl/guides/news/",
+    "site_t": "Więcej na stronie"
+   }
+  }
+ },
+ {
   "id": "art-24320506",
   "sha": "09564bfc",
   "date": "2026-12-03",
@@ -3687,101 +3790,6 @@
    },
    "pl": {
     "h": "World of Warcraft: Forever Now Live!",
-    "en": 1,
-    "src": "Blizzard, po angielsku",
-    "upd": "zaktualizowano 04.11",
-    "sum": [],
-    "site": "https://gabella.site/wow/pl/guides/news/",
-    "site_t": "Więcej na stronie"
-   }
-  }
- },
- {
-  "id": "us-2400905-1",
-  "sha": "490dee31",
-  "date": "2026-11-04",
-  "at": "2026-11-04T18:13:53Z",
-  "url": "https://us.forums.blizzard.com/en/wow/t/world-of-warcraft-forever-launch-time/2400905/1",
-  "kind": "post",
-  "beta": false,
-  "title_en": "World of Warcraft: Forever Launch Time",
-  "n": 0,
-  "upd": "2026-11-04T20:11:05Z",
-  "t": {
-   "ru": {
-    "h": "World of Warcraft: Forever Launch Time",
-    "en": 1,
-    "src": "Blizzard, на английском",
-    "upd": "обновлено 04.11",
-    "sum": [],
-    "site": "https://gabella.site/wow/guides/news/",
-    "site_t": "Подробнее на сайте"
-   },
-   "en": {
-    "h": "World of Warcraft: Forever Launch Time",
-    "en": 1,
-    "src": "Blizzard",
-    "upd": "updated Nov 4",
-    "sum": [],
-    "site": "https://gabella.site/wow/en/guides/news/",
-    "site_t": "More on the site"
-   },
-   "uk": {
-    "h": "World of Warcraft: Forever Launch Time",
-    "en": 1,
-    "src": "Blizzard, англійською",
-    "upd": "оновлено 04.11",
-    "sum": [],
-    "site": "https://gabella.site/wow/uk/guides/news/",
-    "site_t": "Детальніше на сайті"
-   },
-   "de": {
-    "h": "World of Warcraft: Forever Launch Time",
-    "en": 1,
-    "src": "Blizzard, auf Englisch",
-    "upd": "aktualisiert am 04.11",
-    "sum": [],
-    "site": "https://gabella.site/wow/de/guides/news/",
-    "site_t": "Mehr auf der Seite"
-   },
-   "fr": {
-    "h": "World of Warcraft: Forever Launch Time",
-    "en": 1,
-    "src": "Blizzard, en anglais",
-    "upd": "mis à jour le 04.11",
-    "sum": [],
-    "site": "https://gabella.site/wow/fr/guides/news/",
-    "site_t": "Plus sur le site"
-   },
-   "es": {
-    "h": "World of Warcraft: Forever Launch Time",
-    "en": 1,
-    "src": "Blizzard, en inglés",
-    "upd": "actualizado el 04.11",
-    "sum": [],
-    "site": "https://gabella.site/wow/es/guides/news/",
-    "site_t": "Más en la web"
-   },
-   "pt": {
-    "h": "World of Warcraft: Forever Launch Time",
-    "en": 1,
-    "src": "Blizzard, em inglês",
-    "upd": "atualizado em 04.11",
-    "sum": [],
-    "site": "https://gabella.site/wow/pt/guides/news/",
-    "site_t": "Mais no site"
-   },
-   "it": {
-    "h": "World of Warcraft: Forever Launch Time",
-    "en": 1,
-    "src": "Blizzard, in inglese",
-    "upd": "aggiornato il 04.11",
-    "sum": [],
-    "site": "https://gabella.site/wow/it/guides/news/",
-    "site_t": "Di più sul sito"
-   },
-   "pl": {
-    "h": "World of Warcraft: Forever Launch Time",
     "en": 1,
     "src": "Blizzard, po angielsku",
     "upd": "zaktualizowano 04.11",
