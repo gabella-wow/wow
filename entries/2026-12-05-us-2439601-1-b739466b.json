@@ -1,0 +1,37 @@
+{
+ "event": "new",
+ "key": "us-2439601-1",
+ "source": "forum",
+ "region": "us",
+ "topic": 2439601,
+ "post": 1,
+ "url": "https://us.forums.blizzard.com/en/wow/t/subscription-purchase-issue-december-4/2439601/1",
+ "title": "Subscription Purchase Issue - December 4",
+ "author": "Kaivax",
+ "role": "Community Manager",
+ "created_at": "2026-12-05T02:01:39.472Z",
+ "updated_at": "2026-12-05T02:01:39.472Z",
+ "version": 1,
+ "category": 347,
+ "beta": false,
+ "sha": "b739466bfd1ebaf9accc5d040715dde843da844aefa9c83ddc43758633407c69",
+ "twin_of": null,
+ "also": [
+  "https://eu.forums.blizzard.com/en/wow/t/subscription-purchase-issue-5-december/648322/1"
+ ],
+ "short_news": {
+  "date": "2026-12-05",
+  "at": "2026-12-05T02:01:39Z",
+  "url": "https://us.forums.blizzard.com/en/wow/t/subscription-purchase-issue-december-4/2439601/1",
+  "title_en": "Subscription Purchase Issue - December 4",
+  "kind": "post",
+  "beta": false
+ },
+ "changes": [],
+ "new_lines": [],
+ "gone_lines": [],
+ "outdated": [],
+ "to_check": [],
+ "check": [],
+ "detected_at": "2026-12-05T02:11:05Z"
+}
