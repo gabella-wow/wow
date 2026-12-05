@@ -1,0 +1,702 @@
+{
+ "event": "new",
+ "key": "eu-639885-18",
+ "source": "forum",
+ "region": "eu",
+ "topic": 639885,
+ "post": 18,
+ "url": "https://eu.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-4-2026/639885/18",
+ "title": "WoW: Forever Hotfixes - December 4, 2026",
+ "author": "Kaivax",
+ "role": "Community Manager",
+ "created_at": "2026-12-05T02:14:09.807Z",
+ "updated_at": "2026-12-05T02:14:09.807Z",
+ "version": 1,
+ "category": 360,
+ "beta": false,
+ "sha": "cbec2076067a816dbc7198536a819012824222c174be5766dd6983d805a54b32",
+ "twin_of": "us-2403040-19",
+ "also": [],
+ "short_news": {
+  "date": "2026-12-05",
+  "at": "2026-12-05T02:14:09Z",
+  "url": "https://eu.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-4-2026/639885/18",
+  "title_en": "WoW: Forever Hotfixes - December 4, 2026",
+  "kind": "hotfixes",
+  "beta": false
+ },
+ "changes": [
+  {
+   "path": [
+    "Classes",
+    "Hunter"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "abilities": [
+    "Strider Kick",
+    "Multi-Shot",
+    "Aimed Shot"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Strider Kick now shares a cooldown with Aimed Shot and Multi-Shot. The tooltip for these will be updated in a future hotfix.",
+   "h": "d5e7f4415690"
+  },
+  {
+   "path": [
+    "Classes",
+    "Hunter"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "abilities": [
+    "Arcane Shot"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    30
+   ],
+   "text": "Damage on all ranks of Arcane Shot reduced by approximately 30%.",
+   "h": "6e536f981da9"
+  },
+  {
+   "path": [
+    "Classes",
+    "Hunter"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "abilities": [
+    "Hunter’s Mark"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 90,
+     "old": 143,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    90,
+    143
+   ],
+   "text": "Hunter’s Mark now grants 90 Ranged Attack Power at max rank (was 143), with lower ranks reduced proportionately.",
+   "h": "b035e0a9db87"
+  },
+  {
+   "path": [
+    "Classes",
+    "Hunter"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "abilities": [
+    "Trueshot Aura"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 90,
+     "old": 100,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    90,
+    100
+   ],
+   "text": "Trueshot Aura now grants 90 Ranged Attack Power at max rank (was 100), with lower ranks reduced proportionately.",
+   "h": "f54cde947bdd"
+  },
+  {
+   "path": [
+    "Classes",
+    "Hunter"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "abilities": [
+    "Lone Wolf"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 15,
+     "old": 20,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "nums": [
+    15,
+    20
+   ],
+   "text": "Lone Wolf now increases damage done while the Hunter has no pet by 15% (was 20%).",
+   "h": "f008a334df8d"
+  },
+  {
+   "path": [
+    "Classes",
+    "Hunter"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "abilities": [
+    "Volley"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    30
+   ],
+   "text": "Volley now has a 30 second cooldown.",
+   "h": "c9f9f29d5a24"
+  },
+  {
+   "path": [
+    "Classes",
+    "Hunter"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "abilities": [
+    "Summon Hawk"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Summon Hawk damage reduced by approximately 25%.",
+   "h": "c77272fdd3a4"
+  },
+  {
+   "path": [
+    "Classes",
+    "Hunter",
+    "Summon Hawk damage reduced by approximately 25%."
+   ],
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "abilities": [
+    "Summon Hawk damage reduced by approximately 25%."
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [],
+   "text": "Developers’ notes: This change accounts for an unintended increase to pet damage that was part of a previous fix.",
+   "h": "1008e3277414"
+  },
+  {
+   "path": [
+    "Dungeons",
+    "Blackmaw Hold"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Purge"
+   ],
+   "kind": "no_longer",
+   "pairs": [],
+   "nums": [],
+   "text": "Elder Bloodmane’s Purge spell can no longer remove player buffs.",
+   "h": "e25baddea3e1"
+  },
+  {
+   "path": [
+    "Quests"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Reginald Windsor"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Reginald Windsor is now immune to Sap and other similar effects during the quest “The Great Masquerade.”",
+   "h": "e07945d1dc7c"
+  }
+ ],
+ "new_lines": [
+  "d71c54a843f2",
+  "d5e7f4415690",
+  "6e536f981da9",
+  "b035e0a9db87",
+  "f54cde947bdd",
+  "f008a334df8d",
+  "c9f9f29d5a24",
+  "c77272fdd3a4",
+  "1008e3277414",
+  "e25baddea3e1",
+  "e07945d1dc7c"
+ ],
+ "gone_lines": [],
+ "outdated": [
+  "guides/builds-hunter/",
+  "guides/spec-hunter-marksmanship/"
+ ],
+ "to_check": [
+  "classes/hunter/",
+  "classes/shaman/",
+  "guides/builds-hunter/",
+  "guides/changes/",
+  "guides/dungeons/alcaz-prison/",
+  "guides/dungeons/blackmaw-hold/",
+  "guides/dungeons/the-stockade/",
+  "guides/legacy/",
+  "guides/leveling-hunter/",
+  "guides/spec-hunter-beast-mastery/",
+  "guides/spec-hunter-marksmanship/",
+  "guides/spec-hunter-survival/"
+ ],
+ "check": [
+  {
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "ability": "Strider Kick",
+   "kind": "changed",
+   "pairs": [],
+   "h": "d5e7f4415690",
+   "findings": [
+    {
+     "page": "classes/hunter/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Strider Kick New"
+    },
+    {
+     "page": "guides/builds-hunter/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Strider Kick"
+    },
+    {
+     "page": "guides/leveling-hunter/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Strider Kick, Expose Prey"
+    },
+    {
+     "page": "guides/spec-hunter-survival/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Strider Kick ×1 · Improved Tracking ×5 · Predator’s Edge ×4 · Surefooted ×3 · Savage Strikes ×2. Order of points by leve"
+    }
+   ],
+   "sources": [
+    "content/class_guides.py:464",
+    "content/spec_builds.py:634",
+    "content/spec_builds.py:635",
+    "content/spec_builds.py:636",
+    "content/spec_builds.py:662",
+    "content/spec_builds.py:663",
+    "content/spec_builds.py:664",
+    "content/talents/hunter.json:1183"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "ability": "Arcane Shot",
+   "kind": "changed",
+   "pairs": [],
+   "h": "6e536f981da9",
+   "findings": [
+    {
+     "page": "guides/builds-hunter/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Arcane Shot"
+    },
+    {
+     "page": "guides/leveling-hunter/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Arcane Shot, Hunter's Mark An instant shot"
+    },
+    {
+     "page": "guides/spec-hunter-beast-mastery/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Arcane Shot"
+    }
+   ],
+   "sources": [
+    "content/class_guides.py:420",
+    "content/class_guides.py:437",
+    "content/spec_builds.py:564",
+    "content/spec_builds.py:565"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "ability": "Hunter’s Mark",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 90,
+     "old": 143,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "b035e0a9db87",
+   "findings": [
+    {
+     "page": "guides/builds-hunter/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Hunter’s Mark"
+    },
+    {
+     "page": "guides/spec-hunter-beast-mastery/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Hunter’s Mark"
+    },
+    {
+     "page": "guides/spec-hunter-marksmanship/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Hunter’s Mark"
+    },
+    {
+     "page": "guides/spec-hunter-survival/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Hunter’s Mark sometimes enable Mongoose Bite"
+    }
+   ],
+   "sources": [
+    "content/spec_builds.py:647",
+    "content/spec_builds.py:648"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "ability": "Trueshot Aura",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 90,
+     "old": 100,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "f54cde947bdd",
+   "findings": [
+    {
+     "page": "classes/hunter/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Trueshot Aura Earlier in the tree, ranged attack power only"
+    },
+    {
+     "page": "guides/builds-hunter/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Trueshot Aura for the group, area damage"
+    },
+    {
+     "page": "guides/changes/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Trueshot Aura are free"
+    },
+    {
+     "page": "guides/legacy/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Trueshot Aura"
+    },
+    {
+     "page": "guides/spec-hunter-marksmanship/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Trueshot Aura for the group, area damage"
+    }
+   ],
+   "sources": [
+    "content/guides.py:2310",
+    "content/guides.py:3051",
+    "content/spec_builds.py:602",
+    "content/spec_builds.py:603",
+    "content/spec_builds.py:608",
+    "i18n/en.txt:168",
+    "i18n/en.txt:222",
+    "i18n/en.txt:709",
+    "content/talents/hunter.json:642"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "ability": "Lone Wolf",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 15,
+     "old": 20,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "h": "f008a334df8d",
+   "findings": [
+    {
+     "page": "guides/builds-hunter/",
+     "status": "outdated",
+     "why": "shows the old value 20%",
+     "seen": "Lone Wolf (+20% damage without a pet) for Multi-Shot in dungeons, Rapid Killing and Efficiency"
+    },
+    {
+     "page": "guides/spec-hunter-marksmanship/",
+     "status": "outdated",
+     "why": "shows the old value 20%",
+     "seen": "Lone Wolf (+20% damage without a pet) for Multi-Shot in dungeons, Rapid Killing and Efficiency"
+    },
+    {
+     "page": "classes/hunter/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Lone Wolf New: damage without a pet"
+    },
+    {
+     "page": "guides/builds-hunter/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Lone Wolf — in its view the pet hits harder — and puts 5 points into Improved Arcane Shot and one into Scatter Shot"
+    },
+    {
+     "page": "guides/leveling-hunter/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Lone Wolf without a pet for leveling"
+    },
+    {
+     "page": "guides/spec-hunter-beast-mastery/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Lone Wolf without a pet for leveling"
+    },
+    {
+     "page": "guides/spec-hunter-marksmanship/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Lone Wolf — in its view the pet hits harder — and puts 5 points into Improved Arcane Shot and one into Scatter Shot"
+    },
+    {
+     "page": "guides/spec-hunter-survival/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Lone Wolf without a pet for leveling"
+    }
+   ],
+   "sources": [
+    "content/class_guides.py:378",
+    "content/spec_builds.py:612",
+    "content/spec_builds.py:613",
+    "content/spec_builds.py:614",
+    "content/spec_builds.py:670",
+    "i18n/en.txt:702",
+    "content/talents/hunter.json:618"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "ability": "Volley",
+   "kind": "changed",
+   "pairs": [],
+   "h": "c9f9f29d5a24",
+   "findings": [
+    {
+     "page": "guides/dungeons/alcaz-prison/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Volley, heavy damage to the whole group"
+    },
+    {
+     "page": "guides/dungeons/blackmaw-hold/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Volley (Method)"
+    }
+   ],
+   "sources": [
+    "content/dungeon_pages.py:1435",
+    "content/dungeon_pages.py:1436",
+    "content/dungeon_pages.py:1437",
+    "content/dungeon_pages.py:1467",
+    "content/dungeon_pages.py:1468",
+    "content/dungeon_pages.py:1469",
+    "content/dungeon_pages.py:1472",
+    "content/dungeon_pages.py:1473",
+    "content/dungeon_pages.py:1474",
+    "content/dungeon_pages.py:1475",
+    "content/dungeon_pages.py:1476",
+    "content/dungeon_pages.py:1477",
+    "content/dungeon_pages.py:1481",
+    "content/dungeon_pages.py:1482",
+    "content/dungeon_pages.py:1483",
+    "content/dungeon_pages.py:1638",
+    "content/dungeon_pages.py:1639",
+    "content/dungeon_pages.py:1640",
+    "content/dungeon_pages.py:1718",
+    "content/dungeon_pages.py:1719",
+    "content/dungeon_pages.py:1720",
+    "content/dungeon_pages.py:1722",
+    "content/dungeon_pages.py:1723",
+    "content/dungeon_pages.py:1724",
+    "content/dungeon_pages.py:1725",
+    "content/dungeon_pages.py:1726"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "ability": "Summon Hawk",
+   "kind": "changed",
+   "pairs": [],
+   "h": "c77272fdd3a4",
+   "findings": [
+    {
+     "page": "classes/hunter/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Summon Hawk New"
+    },
+    {
+     "page": "guides/builds-hunter/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Summon Hawk unlocks at level 25 (20 with Legacy points): a hawk attacks your targets for 18 seconds, and two can be acti"
+    },
+    {
+     "page": "guides/leveling-hunter/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Summon Hawk talent"
+    },
+    {
+     "page": "guides/spec-hunter-beast-mastery/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Summon Hawk ×1. Order of points by level"
+    },
+    {
+     "page": "guides/spec-hunter-marksmanship/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Summon Hawk 1"
+    },
+    {
+     "page": "guides/spec-hunter-survival/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Summon Hawk 1"
+    }
+   ],
+   "sources": [
+    "content/class_guides.py:362",
+    "content/class_guides.py:393",
+    "content/class_guides.py:409",
+    "content/spec_builds.py:563",
+    "content/spec_builds.py:564",
+    "content/spec_builds.py:565",
+    "content/talents/hunter.json:253"
+   ]
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Purge",
+   "kind": "no_longer",
+   "pairs": [],
+   "h": "e25baddea3e1",
+   "findings": [
+    {
+     "page": "classes/shaman/",
+     "status": "check",
+     "why": "post: no longer …",
+     "seen": "Purge removes buffs from enemies"
+    },
+    {
+     "page": "guides/dungeons/blackmaw-hold/",
+     "status": "check",
+     "why": "post: no longer …",
+     "seen": "Purge stuns a player and removes a buff"
+    },
+    {
+     "page": "guides/dungeons/the-stockade/",
+     "status": "check",
+     "why": "post: no longer …",
+     "seen": "Purge an enemy buff Hamhock: Bloodlust on himself and those nearby, +30% attack and casting speed (Method)"
+    }
+   ],
+   "sources": [
+    "content/dungeon_pages.py:1189",
+    "content/dungeon_pages.py:1694",
+    "content/dungeon_pages.py:1695",
+    "content/dungeon_pages.py:1696",
+    "i18n/en.txt:822"
+   ]
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Reginald Windsor",
+   "kind": "changed",
+   "pairs": [],
+   "h": "e07945d1dc7c",
+   "findings": [],
+   "sources": []
+  }
+ ],
+ "detected_at": "2026-12-05T02:21:44Z"
+}
