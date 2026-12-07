@@ -1,0 +1,37 @@
+{
+ "event": "new",
+ "key": "art-24315648",
+ "source": "article",
+ "region": "us",
+ "topic": null,
+ "post": null,
+ "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315648/watch-the-wow-forever-short-story-the-road-to-eternity",
+ "title": "Watch the WoW: Forever Short Story, “The Road to Eternity”",
+ "author": "Blizzard Entertainment",
+ "role": "Blizzard News",
+ "created_at": "2026-12-07T18:00:00.000Z",
+ "updated_at": null,
+ "version": null,
+ "category": null,
+ "beta": false,
+ "sha": "8a62b6732f6748024c45f98b80ee88ea5f859e3a2da5d09eebce5e33485182f4",
+ "twin_of": null,
+ "also": [],
+ "short_news": {
+  "date": "2026-12-07",
+  "at": "2026-12-07T18:00:00Z",
+  "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315648/watch-the-wow-forever-short-story-the-road-to-eternity",
+  "title_en": "Watch the WoW: Forever Short Story, “The Road to Eternity”",
+  "kind": "article",
+  "beta": false
+ },
+ "changes": [],
+ "new_lines": [
+  "324b6512b0ce"
+ ],
+ "gone_lines": [],
+ "outdated": [],
+ "to_check": [],
+ "check": [],
+ "detected_at": "2026-12-07T18:11:04Z"
+}

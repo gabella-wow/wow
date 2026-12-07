@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-07T18:01:03Z",
+ "last_run": "2026-12-07T18:11:02Z",
  "posts": {
   "art-24301455": {
    "checked": "2026-10-29T20:21:03Z",
@@ -796,6 +796,16 @@
    "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315647/wow-celebration-pass-wow-forevers-alaketh-rising-comic-december-trading-post-and-more-in-wow-weekly",
    "version": null
   },
+  "art-24315648": {
+   "checked": "2026-12-07T18:11:02Z",
+   "lines": [],
+   "seen": "2026-12-07T18:11:02Z",
+   "sha": "8a62b6732f6748024c45f98b80ee88ea5f859e3a2da5d09eebce5e33485182f4",
+   "title": "Watch the WoW: Forever Short Story, “The Road to Eternity”",
+   "updated_at": null,
+   "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315648/watch-the-wow-forever-short-story-the-road-to-eternity",
+   "version": null
+  },
   "art-24315819": {
    "checked": "2026-11-18T21:41:04Z",
    "lines": [],
@@ -1185,7 +1195,7 @@
    "version": 1
   },
   "eu-631316-1": {
-   "checked": "2026-12-07T18:01:03Z",
+   "checked": "2026-12-07T18:11:02Z",
    "lines": [
     "b980faad67e4",
     "551f003b8fd3",
@@ -1323,7 +1333,7 @@
    "version": 5
   },
   "eu-631316-10": {
-   "checked": "2026-12-07T18:01:03Z",
+   "checked": "2026-12-07T18:11:02Z",
    "lines": [
     "65ad0c5dbf28",
     "ce9a126c7693",
@@ -1341,7 +1351,7 @@
    "version": 1
   },
   "eu-631316-4": {
-   "checked": "2026-12-07T18:01:03Z",
+   "checked": "2026-12-07T18:11:02Z",
    "lines": [
     "a9f91ef9a1d3",
     "3f0687de02e8",
@@ -1496,7 +1506,7 @@
    "version": 3
   },
   "eu-631316-5": {
-   "checked": "2026-12-07T18:01:03Z",
+   "checked": "2026-12-07T18:11:02Z",
    "lines": [
     "862affbc3ad5",
     "3e1771b3fd67",
@@ -1634,7 +1644,7 @@
    "version": 1
   },
   "eu-631316-6": {
-   "checked": "2026-12-07T18:01:03Z",
+   "checked": "2026-12-07T18:11:02Z",
    "lines": [
     "ba02c8dc2b40",
     "cdd748e437cc",
@@ -1872,7 +1882,7 @@
    "version": 2
   },
   "eu-631316-7": {
-   "checked": "2026-12-07T18:01:03Z",
+   "checked": "2026-12-07T18:11:02Z",
    "lines": [
     "c2f53382556d",
     "157b13cf95b2",
@@ -1900,7 +1910,7 @@
    "version": 4
   },
   "eu-631316-8": {
-   "checked": "2026-12-07T18:01:03Z",
+   "checked": "2026-12-07T18:11:02Z",
    "lines": [
     "180749eee47d",
     "57c724e3010c",
@@ -1917,7 +1927,7 @@
    "version": 2
   },
   "eu-631316-9": {
-   "checked": "2026-12-07T18:01:03Z",
+   "checked": "2026-12-07T18:11:02Z",
    "lines": [
     "eabd14472cc2",
     "e75ab1fa1bb9",
@@ -3912,7 +3922,7 @@
    "version": 3
   },
   "us-2360696-1": {
-   "checked": "2026-12-07T18:01:03Z",
+   "checked": "2026-12-07T18:11:02Z",
    "lines": [
     "b980faad67e4",
     "551f003b8fd3",
@@ -4050,7 +4060,7 @@
    "version": 5
   },
   "us-2360696-10": {
-   "checked": "2026-12-07T18:01:03Z",
+   "checked": "2026-12-07T18:11:02Z",
    "lines": [
     "65ad0c5dbf28",
     "ce9a126c7693",
@@ -4068,7 +4078,7 @@
    "version": 1
   },
   "us-2360696-4": {
-   "checked": "2026-12-07T18:01:03Z",
+   "checked": "2026-12-07T18:11:02Z",
    "lines": [
     "a9f91ef9a1d3",
     "3f0687de02e8",
@@ -4223,7 +4233,7 @@
    "version": 4
   },
   "us-2360696-5": {
-   "checked": "2026-12-07T18:01:03Z",
+   "checked": "2026-12-07T18:11:02Z",
    "lines": [
     "862affbc3ad5",
     "3e1771b3fd67",
@@ -4361,7 +4371,7 @@
    "version": 1
   },
   "us-2360696-6": {
-   "checked": "2026-12-07T18:01:03Z",
+   "checked": "2026-12-07T18:11:02Z",
    "lines": [
     "ba02c8dc2b40",
     "cdd748e437cc",
@@ -4599,7 +4609,7 @@
    "version": 2
   },
   "us-2360696-7": {
-   "checked": "2026-12-07T18:01:03Z",
+   "checked": "2026-12-07T18:11:02Z",
    "lines": [
     "c2f53382556d",
     "157b13cf95b2",
@@ -4627,7 +4637,7 @@
    "version": 4
   },
   "us-2360696-8": {
-   "checked": "2026-12-07T18:01:03Z",
+   "checked": "2026-12-07T18:11:02Z",
    "lines": [
     "180749eee47d",
     "57c724e3010c",
@@ -4644,7 +4654,7 @@
    "version": 2
   },
   "us-2360696-9": {
-   "checked": "2026-12-07T18:01:03Z",
+   "checked": "2026-12-07T18:11:02Z",
    "lines": [
     "eabd14472cc2",
     "e75ab1fa1bb9",
@@ -6810,6 +6820,7 @@
   "art-24315281": "18174898",
   "art-24315643": "43803f81",
   "art-24315647": "b463e20d",
+  "art-24315648": "8a62b673",
   "art-24315820": "93eb6a45",
   "art-24315821": "1e888382",
   "art-24316094": "8e0d688b",
@@ -6854,7 +6865,7 @@
   "us-2438971-1": "84c5a687",
   "us-2439601-1": "b739466b"
  },
- "requests": 14,
+ "requests": 13,
  "sources": {
   "articles:24301455": {
    "fails": 0,
@@ -6919,6 +6930,10 @@
   "articles:24315647": {
    "fails": 0,
    "ok": "2026-12-07T18:01:02Z"
+  },
+  "articles:24315648": {
+   "fails": 0,
+   "ok": "2026-12-07T18:11:02Z"
   },
   "articles:24315819": {
    "fails": 0,
@@ -6988,31 +7003,31 @@
    "err": "HTTPError: HTTP Error 502: Bad Gateway",
    "err_at": "2026-11-12T05:40:56Z",
    "fails": 0,
-   "ok": "2026-12-07T18:01:01Z"
+   "ok": "2026-12-07T18:11:02Z"
   },
   "eu:c/wow-forever-beta-discussion/362": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-07T11:11:08Z",
    "fails": 0,
-   "ok": "2026-12-07T18:00:59Z"
+   "ok": "2026-12-07T18:10:59Z"
   },
   "eu:c/wow-forever-beta-discussion/362/new": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-07T09:11:02Z",
    "fails": 0,
-   "ok": "2026-12-07T18:01:00Z"
+   "ok": "2026-12-07T18:11:00Z"
   },
   "eu:c/wow-forever/359": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-07T11:11:04Z",
    "fails": 0,
-   "ok": "2026-12-07T18:00:57Z"
+   "ok": "2026-12-07T18:10:57Z"
   },
   "eu:c/wow-forever/359/new": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-02T07:00:59Z",
    "fails": 0,
-   "ok": "2026-12-07T18:00:58Z"
+   "ok": "2026-12-07T18:10:58Z"
   },
   "eu:t/628701": {
    "fails": 0,
@@ -7070,7 +7085,7 @@
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-11-28T03:21:02Z",
    "fails": 0,
-   "ok": "2026-12-07T18:01:01Z"
+   "ok": "2026-12-07T18:11:01Z"
   },
   "eu:t/631603": {
    "fails": 0,
@@ -8972,25 +8987,25 @@
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-11-09T22:10:49Z",
    "fails": 0,
-   "ok": "2026-12-07T18:00:53Z"
+   "ok": "2026-12-07T18:10:53Z"
   },
   "us:c/wow-forever-beta-discussion/349/new": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-02T09:50:53Z",
    "fails": 0,
-   "ok": "2026-12-07T18:00:54Z"
+   "ok": "2026-12-07T18:10:54Z"
   },
   "us:c/wow-forever/346": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-11-06T15:00:48Z",
    "fails": 0,
-   "ok": "2026-12-07T18:00:51Z"
+   "ok": "2026-12-07T18:10:51Z"
   },
   "us:c/wow-forever/346/new": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-07T16:20:59Z",
    "fails": 0,
-   "ok": "2026-12-07T18:00:52Z"
+   "ok": "2026-12-07T18:10:52Z"
   },
   "us:t/2352595": {
    "fails": 0,
@@ -9056,7 +9071,7 @@
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-02T09:21:03Z",
    "fails": 0,
-   "ok": "2026-12-07T18:00:55Z"
+   "ok": "2026-12-07T18:10:55Z"
   },
   "us:t/2361993": {
    "fails": 0,
@@ -9118,7 +9133,7 @@
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-02T10:00:56Z",
    "fails": 0,
-   "ok": "2026-12-07T18:00:56Z"
+   "ok": "2026-12-07T18:10:56Z"
   },
   "us:t/2381433": {
    "fails": 0,
