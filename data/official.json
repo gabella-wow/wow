@@ -3208,157 +3208,157 @@
  },
  {
   "id": "us-2403040-1",
-  "sha": "2fb49a7a",
+  "sha": "4db73c6d",
   "date": "2026-11-06",
   "at": "2026-11-06T02:34:10Z",
-  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-4-2026/2403040/1",
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-7-2026/2403040/1",
   "kind": "hotfixes",
   "beta": false,
-  "title_en": "WoW: Forever Hotfixes - December 4, 2026",
-  "n": 294,
-  "upd": "2026-12-05T02:21:44Z",
+  "title_en": "WoW: Forever Hotfixes - December 7, 2026",
+  "n": 328,
+  "upd": "2026-12-08T01:21:36Z",
   "t": {
    "ru": {
     "h": "Хотфиксы от 06.11",
     "src": "Blizzard, на английском",
-    "upd": "обновлено 05.12",
+    "upd": "обновлено 08.12",
     "sum": [
-     "Охотник · Hunter’s Mark: 143 → 90",
-     "Охотник · Аура меткого выстрела (Trueshot Aura): 100 → 90",
-     "Охотник · Одинокий волк (Lone Wolf): 20% → 15%",
-     "Stamina: 10 → 15",
-     "Stamina: 10 → 15",
-     "Друид · Improved Starfire: 5 pt → 2 pt"
+     "Друид · Natural Reaction Dodge: 1% → 10%",
+     "Друид · Thick Hide: 0,66 → 3",
+     "Друид · Растерзать (Lacerate): 10% → 20%",
+     "Друид · Трепка (Maul): 1,75 → 1,2",
+     "Друид · Растерзать (Lacerate): 3,33 → 1,5",
+     "Друид · Растерзать (Lacerate): 3,33 → 2,3"
     ],
-    "more": "Ещё изменений: 288",
+    "more": "Ещё изменений: 322",
     "site": "https://gabella.site/wow/guides/news/",
     "site_t": "Подробнее на сайте"
    },
    "en": {
     "h": "Hotfixes of Nov 6",
     "src": "Blizzard",
-    "upd": "updated Dec 5",
+    "upd": "updated Dec 8",
     "sum": [
-     "Hunter · Hunter’s Mark: 143 → 90",
-     "Hunter · Trueshot Aura: 100 → 90",
-     "Hunter · Lone Wolf: 20% → 15%",
-     "Stamina: 10 → 15",
-     "Stamina: 10 → 15",
-     "Druid · Improved Starfire: 5 pt → 2 pt"
+     "Druid · Natural Reaction Dodge: 1% → 10%",
+     "Druid · Thick Hide: 0.66 → 3",
+     "Druid · Lacerate: 10% → 20%",
+     "Druid · Maul: 1.75 → 1.2",
+     "Druid · Lacerate: 3.33 → 1.5",
+     "Druid · Lacerate: 3.33 → 2.3"
     ],
-    "more": "288 more changes",
+    "more": "322 more changes",
     "site": "https://gabella.site/wow/en/guides/news/",
     "site_t": "More on the site"
    },
    "uk": {
     "h": "Хотфікси від 06.11",
     "src": "Blizzard, англійською",
-    "upd": "оновлено 05.12",
+    "upd": "оновлено 08.12",
     "sum": [
-     "Мисливець · Hunter’s Mark: 143 → 90",
-     "Мисливець · Trueshot Aura: 100 → 90",
-     "Мисливець · Lone Wolf: 20% → 15%",
-     "Stamina: 10 → 15",
-     "Stamina: 10 → 15",
-     "Друїд · Improved Starfire: 5 pt → 2 pt"
+     "Друїд · Natural Reaction Dodge: 1% → 10%",
+     "Друїд · Thick Hide: 0,66 → 3",
+     "Друїд · Lacerate: 10% → 20%",
+     "Друїд · Maul: 1,75 → 1,2",
+     "Друїд · Lacerate: 3,33 → 1,5",
+     "Друїд · Lacerate: 3,33 → 2,3"
     ],
-    "more": "Ще змін: 288",
+    "more": "Ще змін: 322",
     "site": "https://gabella.site/wow/uk/guides/news/",
     "site_t": "Детальніше на сайті"
    },
    "de": {
     "h": "Hotfixes vom 06.11",
     "src": "Blizzard, auf Englisch",
-    "upd": "aktualisiert am 05.12",
+    "upd": "aktualisiert am 08.12",
     "sum": [
-     "Jäger · Hunter’s Mark: 143 → 90",
-     "Jäger · Aura des Volltreffers: 100 → 90",
-     "Jäger · Einsamer Wolf: 20% → 15%",
-     "Stamina: 10 → 15",
-     "Stamina: 10 → 15",
-     "Druide · Improved Starfire: 5 pt → 2 pt"
+     "Druide · Natural Reaction Dodge: 1% → 10%",
+     "Druide · Thick Hide: 0,66 → 3",
+     "Druide · Aufschlitzen: 10% → 20%",
+     "Druide · Zermalmen: 1,75 → 1,2",
+     "Druide · Aufschlitzen: 3,33 → 1,5",
+     "Druide · Aufschlitzen: 3,33 → 2,3"
     ],
-    "more": "Weitere Änderungen: 288",
+    "more": "Weitere Änderungen: 322",
     "site": "https://gabella.site/wow/de/guides/news/",
     "site_t": "Mehr auf der Seite"
    },
    "fr": {
     "h": "Correctifs du 06.11",
     "src": "Blizzard, en anglais",
-    "upd": "mis à jour le 05.12",
+    "upd": "mis à jour le 08.12",
     "sum": [
-     "Chasseur · Hunter’s Mark: 143 → 90",
-     "Chasseur · Aura de précision: 100 → 90",
-     "Chasseur · Loup solitaire: 20% → 15%",
-     "Stamina: 10 → 15",
-     "Stamina: 10 → 15",
-     "Druide · Improved Starfire: 5 pt → 2 pt"
+     "Druide · Natural Reaction Dodge: 1% → 10%",
+     "Druide · Thick Hide: 0,66 → 3",
+     "Druide · Lacérer: 10% → 20%",
+     "Druide · Mutiler: 1,75 → 1,2",
+     "Druide · Lacérer: 3,33 → 1,5",
+     "Druide · Lacérer: 3,33 → 2,3"
     ],
-    "more": "Autres changements : 288",
+    "more": "Autres changements : 322",
     "site": "https://gabella.site/wow/fr/guides/news/",
     "site_t": "Plus sur le site"
    },
    "es": {
     "h": "Correcciones del 06.11",
     "src": "Blizzard, en inglés",
-    "upd": "actualizado el 05.12",
+    "upd": "actualizado el 08.12",
     "sum": [
-     "Cazador · Hunter’s Mark: 143 → 90",
-     "Cazador · Aura de disparo certero: 100 → 90",
-     "Cazador · Lobo solitario: 20% → 15%",
-     "Stamina: 10 → 15",
-     "Stamina: 10 → 15",
-     "Druida · Improved Starfire: 5 pt → 2 pt"
+     "Druida · Natural Reaction Dodge: 1% → 10%",
+     "Druida · Thick Hide: 0,66 → 3",
+     "Druida · Lacerar: 10% → 20%",
+     "Druida · Machaque: 1,75 → 1,2",
+     "Druida · Lacerar: 3,33 → 1,5",
+     "Druida · Lacerar: 3,33 → 2,3"
     ],
-    "more": "Más cambios: 288",
+    "more": "Más cambios: 322",
     "site": "https://gabella.site/wow/es/guides/news/",
     "site_t": "Más en la web"
    },
    "pt": {
     "h": "Hotfixes de 06.11",
     "src": "Blizzard, em inglês",
-    "upd": "atualizado em 05.12",
+    "upd": "atualizado em 08.12",
     "sum": [
-     "Caçador · Hunter’s Mark: 143 → 90",
-     "Caçador · Aura de Tiro Certeiro: 100 → 90",
-     "Caçador · Lobo Solitário: 20% → 15%",
-     "Stamina: 10 → 15",
-     "Stamina: 10 → 15",
-     "Druida · Improved Starfire: 5 pt → 2 pt"
+     "Druida · Natural Reaction Dodge: 1% → 10%",
+     "Druida · Thick Hide: 0,66 → 3",
+     "Druida · Lacerar: 10% → 20%",
+     "Druida · Malho: 1,75 → 1,2",
+     "Druida · Lacerar: 3,33 → 1,5",
+     "Druida · Lacerar: 3,33 → 2,3"
     ],
-    "more": "Mais mudanças: 288",
+    "more": "Mais mudanças: 322",
     "site": "https://gabella.site/wow/pt/guides/news/",
     "site_t": "Mais no site"
    },
    "it": {
     "h": "Hotfix del 06.11",
     "src": "Blizzard, in inglese",
-    "upd": "aggiornato il 05.12",
+    "upd": "aggiornato il 08.12",
     "sum": [
-     "Cacciatore · Hunter’s Mark: 143 → 90",
-     "Cacciatore · Aura di Precisione: 100 → 90",
-     "Cacciatore · Lupo Solitario: 20% → 15%",
-     "Stamina: 10 → 15",
-     "Stamina: 10 → 15",
-     "Druido · Improved Starfire: 5 pt → 2 pt"
+     "Druido · Natural Reaction Dodge: 1% → 10%",
+     "Druido · Thick Hide: 0,66 → 3",
+     "Druido · Lacerazione: 10% → 20%",
+     "Druido · Maul: 1,75 → 1,2",
+     "Druido · Lacerazione: 3,33 → 1,5",
+     "Druido · Lacerazione: 3,33 → 2,3"
     ],
-    "more": "Altre modifiche: 288",
+    "more": "Altre modifiche: 322",
     "site": "https://gabella.site/wow/it/guides/news/",
     "site_t": "Di più sul sito"
    },
    "pl": {
     "h": "Hotfixy z 06.11",
     "src": "Blizzard, po angielsku",
-    "upd": "zaktualizowano 05.12",
+    "upd": "zaktualizowano 08.12",
     "sum": [
-     "Hunter · Hunter’s Mark: 143 → 90",
-     "Hunter · Trueshot Aura: 100 → 90",
-     "Hunter · Lone Wolf: 20% → 15%",
-     "Stamina: 10 → 15",
-     "Stamina: 10 → 15",
-     "Druid · Improved Starfire: 5 pt → 2 pt"
+     "Druid · Natural Reaction Dodge: 1% → 10%",
+     "Druid · Thick Hide: 0,66 → 3",
+     "Druid · Lacerate: 10% → 20%",
+     "Druid · Maul: 1,75 → 1,2",
+     "Druid · Lacerate: 3,33 → 1,5",
+     "Druid · Lacerate: 3,33 → 2,3"
     ],
-    "more": "Więcej zmian: 288",
+    "more": "Więcej zmian: 322",
     "site": "https://gabella.site/wow/pl/guides/news/",
     "site_t": "Więcej na stronie"
    }
