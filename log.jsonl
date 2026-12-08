@@ -288,3 +288,4 @@
 {"at": "2026-12-08T01:21:36Z", "event": "new", "key": "us-2403040-20", "sha": "90891bcf115f3af2", "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-7-2026/2403040/20", "twin_of": null, "outdated": 6}
 {"at": "2026-12-08T01:21:36Z", "event": "edit", "key": "eu-639885-1", "sha": "2857530cbdd066a1", "url": "https://eu.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-7-2026/639885/1", "twin_of": "us-2403040-1", "outdated": 6}
 {"at": "2026-12-08T01:21:36Z", "event": "new", "key": "eu-639885-19", "sha": "90891bcf115f3af2", "url": "https://eu.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-7-2026/639885/19", "twin_of": "us-2403040-20", "outdated": 6}
+{"at": "2026-12-08T01:31:14Z", "event": "edit", "key": "art-24315281", "sha": "0361efd48251c0a9", "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-7-2026", "twin_of": null, "outdated": 6}
