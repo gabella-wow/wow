@@ -3208,157 +3208,157 @@
  },
  {
   "id": "us-2403040-1",
-  "sha": "4db73c6d",
+  "sha": "8cd4dcbf",
   "date": "2026-11-06",
   "at": "2026-11-06T02:34:10Z",
-  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-7-2026/2403040/1",
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-8-2026/2403040/1",
   "kind": "hotfixes",
   "beta": false,
-  "title_en": "WoW: Forever Hotfixes - December 7, 2026",
-  "n": 328,
-  "upd": "2026-12-08T01:21:36Z",
+  "title_en": "WoW: Forever Hotfixes - December 8, 2026",
+  "n": 372,
+  "upd": "2026-12-09T01:11:50Z",
   "t": {
    "ru": {
     "h": "Хотфиксы от 06.11",
     "src": "Blizzard, на английском",
-    "upd": "обновлено 08.12",
+    "upd": "обновлено 09.12",
     "sum": [
+     "Могильное касание (Touch of the Grave): 5% → 4%",
      "Друид · Natural Reaction Dodge: 1% → 10%",
      "Друид · Thick Hide: 0,66 → 3",
      "Друид · Растерзать (Lacerate): 10% → 20%",
      "Друид · Трепка (Maul): 1,75 → 1,2",
-     "Друид · Растерзать (Lacerate): 3,33 → 1,5",
-     "Друид · Растерзать (Lacerate): 3,33 → 2,3"
+     "Друид · Растерзать (Lacerate): 3,33 → 1,5"
     ],
-    "more": "Ещё изменений: 322",
+    "more": "Ещё изменений: 366",
     "site": "https://gabella.site/wow/guides/news/",
     "site_t": "Подробнее на сайте"
    },
    "en": {
     "h": "Hotfixes of Nov 6",
     "src": "Blizzard",
-    "upd": "updated Dec 8",
+    "upd": "updated Dec 9",
     "sum": [
+     "Touch of the Grave: 5% → 4%",
      "Druid · Natural Reaction Dodge: 1% → 10%",
      "Druid · Thick Hide: 0.66 → 3",
      "Druid · Lacerate: 10% → 20%",
      "Druid · Maul: 1.75 → 1.2",
-     "Druid · Lacerate: 3.33 → 1.5",
-     "Druid · Lacerate: 3.33 → 2.3"
+     "Druid · Lacerate: 3.33 → 1.5"
     ],
-    "more": "322 more changes",
+    "more": "366 more changes",
     "site": "https://gabella.site/wow/en/guides/news/",
     "site_t": "More on the site"
    },
    "uk": {
     "h": "Хотфікси від 06.11",
     "src": "Blizzard, англійською",
-    "upd": "оновлено 08.12",
+    "upd": "оновлено 09.12",
     "sum": [
+     "Touch of the Grave: 5% → 4%",
      "Друїд · Natural Reaction Dodge: 1% → 10%",
      "Друїд · Thick Hide: 0,66 → 3",
      "Друїд · Lacerate: 10% → 20%",
      "Друїд · Maul: 1,75 → 1,2",
-     "Друїд · Lacerate: 3,33 → 1,5",
-     "Друїд · Lacerate: 3,33 → 2,3"
+     "Друїд · Lacerate: 3,33 → 1,5"
     ],
-    "more": "Ще змін: 322",
+    "more": "Ще змін: 366",
     "site": "https://gabella.site/wow/uk/guides/news/",
     "site_t": "Детальніше на сайті"
    },
    "de": {
     "h": "Hotfixes vom 06.11",
     "src": "Blizzard, auf Englisch",
-    "upd": "aktualisiert am 08.12",
+    "upd": "aktualisiert am 09.12",
     "sum": [
+     "Berührung des Grabes: 5% → 4%",
      "Druide · Natural Reaction Dodge: 1% → 10%",
      "Druide · Thick Hide: 0,66 → 3",
      "Druide · Aufschlitzen: 10% → 20%",
      "Druide · Zermalmen: 1,75 → 1,2",
-     "Druide · Aufschlitzen: 3,33 → 1,5",
-     "Druide · Aufschlitzen: 3,33 → 2,3"
+     "Druide · Aufschlitzen: 3,33 → 1,5"
     ],
-    "more": "Weitere Änderungen: 322",
+    "more": "Weitere Änderungen: 366",
     "site": "https://gabella.site/wow/de/guides/news/",
     "site_t": "Mehr auf der Seite"
    },
    "fr": {
     "h": "Correctifs du 06.11",
     "src": "Blizzard, en anglais",
-    "upd": "mis à jour le 08.12",
+    "upd": "mis à jour le 09.12",
     "sum": [
+     "Toucher du tombeau: 5% → 4%",
      "Druide · Natural Reaction Dodge: 1% → 10%",
      "Druide · Thick Hide: 0,66 → 3",
      "Druide · Lacérer: 10% → 20%",
      "Druide · Mutiler: 1,75 → 1,2",
-     "Druide · Lacérer: 3,33 → 1,5",
-     "Druide · Lacérer: 3,33 → 2,3"
+     "Druide · Lacérer: 3,33 → 1,5"
     ],
-    "more": "Autres changements : 322",
+    "more": "Autres changements : 366",
     "site": "https://gabella.site/wow/fr/guides/news/",
     "site_t": "Plus sur le site"
    },
    "es": {
     "h": "Correcciones del 06.11",
     "src": "Blizzard, en inglés",
-    "upd": "actualizado el 08.12",
+    "upd": "actualizado el 09.12",
     "sum": [
+     "Toque de la tumba: 5% → 4%",
      "Druida · Natural Reaction Dodge: 1% → 10%",
      "Druida · Thick Hide: 0,66 → 3",
      "Druida · Lacerar: 10% → 20%",
      "Druida · Machaque: 1,75 → 1,2",
-     "Druida · Lacerar: 3,33 → 1,5",
-     "Druida · Lacerar: 3,33 → 2,3"
+     "Druida · Lacerar: 3,33 → 1,5"
     ],
-    "more": "Más cambios: 322",
+    "more": "Más cambios: 366",
     "site": "https://gabella.site/wow/es/guides/news/",
     "site_t": "Más en la web"
    },
    "pt": {
     "h": "Hotfixes de 06.11",
     "src": "Blizzard, em inglês",
-    "upd": "atualizado em 08.12",
+    "upd": "atualizado em 09.12",
     "sum": [
+     "Toque do Túmulo: 5% → 4%",
      "Druida · Natural Reaction Dodge: 1% → 10%",
      "Druida · Thick Hide: 0,66 → 3",
      "Druida · Lacerar: 10% → 20%",
      "Druida · Malho: 1,75 → 1,2",
-     "Druida · Lacerar: 3,33 → 1,5",
-     "Druida · Lacerar: 3,33 → 2,3"
+     "Druida · Lacerar: 3,33 → 1,5"
     ],
-    "more": "Mais mudanças: 322",
+    "more": "Mais mudanças: 366",
     "site": "https://gabella.site/wow/pt/guides/news/",
     "site_t": "Mais no site"
    },
    "it": {
     "h": "Hotfix del 06.11",
     "src": "Blizzard, in inglese",
-    "upd": "aggiornato il 08.12",
+    "upd": "aggiornato il 09.12",
     "sum": [
+     "Tocco Tombale: 5% → 4%",
      "Druido · Natural Reaction Dodge: 1% → 10%",
      "Druido · Thick Hide: 0,66 → 3",
      "Druido · Lacerazione: 10% → 20%",
      "Druido · Maul: 1,75 → 1,2",
-     "Druido · Lacerazione: 3,33 → 1,5",
-     "Druido · Lacerazione: 3,33 → 2,3"
+     "Druido · Lacerazione: 3,33 → 1,5"
     ],
-    "more": "Altre modifiche: 322",
+    "more": "Altre modifiche: 366",
     "site": "https://gabella.site/wow/it/guides/news/",
     "site_t": "Di più sul sito"
    },
    "pl": {
     "h": "Hotfixy z 06.11",
     "src": "Blizzard, po angielsku",
-    "upd": "zaktualizowano 08.12",
+    "upd": "zaktualizowano 09.12",
     "sum": [
+     "Touch of the Grave: 5% → 4%",
      "Druid · Natural Reaction Dodge: 1% → 10%",
      "Druid · Thick Hide: 0,66 → 3",
      "Druid · Lacerate: 10% → 20%",
      "Druid · Maul: 1,75 → 1,2",
-     "Druid · Lacerate: 3,33 → 1,5",
-     "Druid · Lacerate: 3,33 → 2,3"
+     "Druid · Lacerate: 3,33 → 1,5"
     ],
-    "more": "Więcej zmian: 322",
+    "more": "Więcej zmian: 366",
     "site": "https://gabella.site/wow/pl/guides/news/",
     "site_t": "Więcej na stronie"
    }
