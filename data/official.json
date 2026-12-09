@@ -1,5 +1,117 @@
 [
  {
+  "id": "us-2403040-21",
+  "sha": "c1571f7d",
+  "date": "2026-12-09",
+  "at": "2026-12-09T01:09:16Z",
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-8-2026/2403040/21",
+  "kind": "hotfixes",
+  "beta": false,
+  "title_en": "WoW: Forever Hotfixes - December 8, 2026",
+  "n": 44,
+  "t": {
+   "ru": {
+    "h": "Хотфиксы от 09.12",
+    "src": "Blizzard, на английском",
+    "sum": [
+     "Могильное касание (Touch of the Grave): 5% → 4%",
+     "The Revelation Enchant: ограничено"
+    ],
+    "more": "Ещё изменений: 42",
+    "site": "https://gabella.site/wow/guides/news/",
+    "site_t": "Подробнее на сайте"
+   },
+   "en": {
+    "h": "Hotfixes of Dec 9",
+    "src": "Blizzard",
+    "sum": [
+     "Touch of the Grave: 5% → 4%",
+     "The Revelation Enchant: narrowed"
+    ],
+    "more": "42 more changes",
+    "site": "https://gabella.site/wow/en/guides/news/",
+    "site_t": "More on the site"
+   },
+   "uk": {
+    "h": "Хотфікси від 09.12",
+    "src": "Blizzard, англійською",
+    "sum": [
+     "Touch of the Grave: 5% → 4%",
+     "The Revelation Enchant: обмежено"
+    ],
+    "more": "Ще змін: 42",
+    "site": "https://gabella.site/wow/uk/guides/news/",
+    "site_t": "Детальніше на сайті"
+   },
+   "de": {
+    "h": "Hotfixes vom 09.12",
+    "src": "Blizzard, auf Englisch",
+    "sum": [
+     "Berührung des Grabes: 5% → 4%",
+     "The Revelation Enchant: eingeschränkt"
+    ],
+    "more": "Weitere Änderungen: 42",
+    "site": "https://gabella.site/wow/de/guides/news/",
+    "site_t": "Mehr auf der Seite"
+   },
+   "fr": {
+    "h": "Correctifs du 09.12",
+    "src": "Blizzard, en anglais",
+    "sum": [
+     "Toucher du tombeau: 5% → 4%",
+     "The Revelation Enchant: restreint"
+    ],
+    "more": "Autres changements : 42",
+    "site": "https://gabella.site/wow/fr/guides/news/",
+    "site_t": "Plus sur le site"
+   },
+   "es": {
+    "h": "Correcciones del 09.12",
+    "src": "Blizzard, en inglés",
+    "sum": [
+     "Toque de la tumba: 5% → 4%",
+     "The Revelation Enchant: limitado"
+    ],
+    "more": "Más cambios: 42",
+    "site": "https://gabella.site/wow/es/guides/news/",
+    "site_t": "Más en la web"
+   },
+   "pt": {
+    "h": "Hotfixes de 09.12",
+    "src": "Blizzard, em inglês",
+    "sum": [
+     "Toque do Túmulo: 5% → 4%",
+     "The Revelation Enchant: restrito"
+    ],
+    "more": "Mais mudanças: 42",
+    "site": "https://gabella.site/wow/pt/guides/news/",
+    "site_t": "Mais no site"
+   },
+   "it": {
+    "h": "Hotfix del 09.12",
+    "src": "Blizzard, in inglese",
+    "sum": [
+     "Tocco Tombale: 5% → 4%",
+     "The Revelation Enchant: limitato"
+    ],
+    "more": "Altre modifiche: 42",
+    "site": "https://gabella.site/wow/it/guides/news/",
+    "site_t": "Di più sul sito"
+   },
+   "pl": {
+    "h": "Hotfixy z 09.12",
+    "src": "Blizzard, po angielsku",
+    "sum": [
+     "Touch of the Grave: 5% → 4%",
+     "The Revelation Enchant: ograniczone"
+    ],
+    "more": "Więcej zmian: 42",
+    "site": "https://gabella.site/wow/pl/guides/news/",
+    "site_t": "Więcej na stronie"
+   }
+  }
+ },
+ {
   "id": "art-24315281",
   "sha": "0361efd4",
   "date": "2026-12-08",
@@ -3696,91 +3808,6 @@
    },
    "pl": {
     "h": "Set Your Campfire Ablaze with the Pouch of Violet Dust!",
-    "en": 1,
-    "src": "Blizzard, po angielsku",
-    "sum": [],
-    "site": "https://gabella.site/wow/pl/guides/news/",
-    "site_t": "Więcej na stronie"
-   }
-  }
- },
- {
-  "id": "eu-639555-1",
-  "sha": "2efa72a1",
-  "date": "2026-11-04",
-  "at": "2026-11-04T23:44:07Z",
-  "url": "https://eu.forums.blizzard.com/en/wow/t/language-and-social-settings/639555/1",
-  "kind": "post",
-  "beta": false,
-  "title_en": "Language and Social Settings",
-  "n": 0,
-  "t": {
-   "ru": {
-    "h": "Language and Social Settings",
-    "en": 1,
-    "src": "Blizzard, на английском",
-    "sum": [],
-    "site": "https://gabella.site/wow/guides/news/",
-    "site_t": "Подробнее на сайте"
-   },
-   "en": {
-    "h": "Language and Social Settings",
-    "en": 1,
-    "src": "Blizzard",
-    "sum": [],
-    "site": "https://gabella.site/wow/en/guides/news/",
-    "site_t": "More on the site"
-   },
-   "uk": {
-    "h": "Language and Social Settings",
-    "en": 1,
-    "src": "Blizzard, англійською",
-    "sum": [],
-    "site": "https://gabella.site/wow/uk/guides/news/",
-    "site_t": "Детальніше на сайті"
-   },
-   "de": {
-    "h": "Language and Social Settings",
-    "en": 1,
-    "src": "Blizzard, auf Englisch",
-    "sum": [],
-    "site": "https://gabella.site/wow/de/guides/news/",
-    "site_t": "Mehr auf der Seite"
-   },
-   "fr": {
-    "h": "Language and Social Settings",
-    "en": 1,
-    "src": "Blizzard, en anglais",
-    "sum": [],
-    "site": "https://gabella.site/wow/fr/guides/news/",
-    "site_t": "Plus sur le site"
-   },
-   "es": {
-    "h": "Language and Social Settings",
-    "en": 1,
-    "src": "Blizzard, en inglés",
-    "sum": [],
-    "site": "https://gabella.site/wow/es/guides/news/",
-    "site_t": "Más en la web"
-   },
-   "pt": {
-    "h": "Language and Social Settings",
-    "en": 1,
-    "src": "Blizzard, em inglês",
-    "sum": [],
-    "site": "https://gabella.site/wow/pt/guides/news/",
-    "site_t": "Mais no site"
-   },
-   "it": {
-    "h": "Language and Social Settings",
-    "en": 1,
-    "src": "Blizzard, in inglese",
-    "sum": [],
-    "site": "https://gabella.site/wow/it/guides/news/",
-    "site_t": "Di più sul sito"
-   },
-   "pl": {
-    "h": "Language and Social Settings",
     "en": 1,
     "src": "Blizzard, po angielsku",
     "sum": [],
