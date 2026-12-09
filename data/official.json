@@ -1,5 +1,100 @@
 [
  {
+  "id": "art-24320506",
+  "sha": "2234e558",
+  "date": "2026-12-09",
+  "at": "2026-12-09T23:00:00Z",
+  "url": "https://worldofwarcraft.blizzard.com/en-us/news/24320506/world-of-warcraft-forever-raids-now-live",
+  "kind": "article",
+  "beta": false,
+  "title_en": "World of Warcraft: Forever Raids Now Live!",
+  "n": 2,
+  "upd": "2026-12-09T23:10:58Z",
+  "t": {
+   "ru": {
+    "h": "World of Warcraft: Forever Raids Now Live!",
+    "en": 1,
+    "src": "Blizzard, на английском",
+    "upd": "обновлено 09.12",
+    "sum": [],
+    "site": "https://gabella.site/wow/guides/news/",
+    "site_t": "Подробнее на сайте"
+   },
+   "en": {
+    "h": "World of Warcraft: Forever Raids Now Live!",
+    "en": 1,
+    "src": "Blizzard",
+    "upd": "updated Dec 9",
+    "sum": [],
+    "site": "https://gabella.site/wow/en/guides/news/",
+    "site_t": "More on the site"
+   },
+   "uk": {
+    "h": "World of Warcraft: Forever Raids Now Live!",
+    "en": 1,
+    "src": "Blizzard, англійською",
+    "upd": "оновлено 09.12",
+    "sum": [],
+    "site": "https://gabella.site/wow/uk/guides/news/",
+    "site_t": "Детальніше на сайті"
+   },
+   "de": {
+    "h": "World of Warcraft: Forever Raids Now Live!",
+    "en": 1,
+    "src": "Blizzard, auf Englisch",
+    "upd": "aktualisiert am 09.12",
+    "sum": [],
+    "site": "https://gabella.site/wow/de/guides/news/",
+    "site_t": "Mehr auf der Seite"
+   },
+   "fr": {
+    "h": "World of Warcraft: Forever Raids Now Live!",
+    "en": 1,
+    "src": "Blizzard, en anglais",
+    "upd": "mis à jour le 09.12",
+    "sum": [],
+    "site": "https://gabella.site/wow/fr/guides/news/",
+    "site_t": "Plus sur le site"
+   },
+   "es": {
+    "h": "World of Warcraft: Forever Raids Now Live!",
+    "en": 1,
+    "src": "Blizzard, en inglés",
+    "upd": "actualizado el 09.12",
+    "sum": [],
+    "site": "https://gabella.site/wow/es/guides/news/",
+    "site_t": "Más en la web"
+   },
+   "pt": {
+    "h": "World of Warcraft: Forever Raids Now Live!",
+    "en": 1,
+    "src": "Blizzard, em inglês",
+    "upd": "atualizado em 09.12",
+    "sum": [],
+    "site": "https://gabella.site/wow/pt/guides/news/",
+    "site_t": "Mais no site"
+   },
+   "it": {
+    "h": "World of Warcraft: Forever Raids Now Live!",
+    "en": 1,
+    "src": "Blizzard, in inglese",
+    "upd": "aggiornato il 09.12",
+    "sum": [],
+    "site": "https://gabella.site/wow/it/guides/news/",
+    "site_t": "Di più sul sito"
+   },
+   "pl": {
+    "h": "World of Warcraft: Forever Raids Now Live!",
+    "en": 1,
+    "src": "Blizzard, po angielsku",
+    "upd": "zaktualizowano 09.12",
+    "sum": [],
+    "site": "https://gabella.site/wow/pl/guides/news/",
+    "site_t": "Więcej na stronie"
+   }
+  }
+ },
+ {
   "id": "us-2403040-21",
   "sha": "c1571f7d",
   "date": "2026-12-09",
@@ -789,91 +884,6 @@
      "Blackrock Depths: ograniczone"
     ],
     "more": "Więcej zmian: 3",
-    "site": "https://gabella.site/wow/pl/guides/news/",
-    "site_t": "Więcej na stronie"
-   }
-  }
- },
- {
-  "id": "art-24320506",
-  "sha": "09564bfc",
-  "date": "2026-12-03",
-  "at": "2026-12-03T20:00:00Z",
-  "url": "https://worldofwarcraft.blizzard.com/en-us/news/24320506/world-of-warcraft-forever-raids-go-live-december-9",
-  "kind": "article",
-  "beta": false,
-  "title_en": "World of Warcraft: Forever Raids Go Live December 9",
-  "n": 2,
-  "t": {
-   "ru": {
-    "h": "World of Warcraft: Forever Raids Go Live December 9",
-    "en": 1,
-    "src": "Blizzard, на английском",
-    "sum": [],
-    "site": "https://gabella.site/wow/guides/news/",
-    "site_t": "Подробнее на сайте"
-   },
-   "en": {
-    "h": "World of Warcraft: Forever Raids Go Live December 9",
-    "en": 1,
-    "src": "Blizzard",
-    "sum": [],
-    "site": "https://gabella.site/wow/en/guides/news/",
-    "site_t": "More on the site"
-   },
-   "uk": {
-    "h": "World of Warcraft: Forever Raids Go Live December 9",
-    "en": 1,
-    "src": "Blizzard, англійською",
-    "sum": [],
-    "site": "https://gabella.site/wow/uk/guides/news/",
-    "site_t": "Детальніше на сайті"
-   },
-   "de": {
-    "h": "World of Warcraft: Forever Raids Go Live December 9",
-    "en": 1,
-    "src": "Blizzard, auf Englisch",
-    "sum": [],
-    "site": "https://gabella.site/wow/de/guides/news/",
-    "site_t": "Mehr auf der Seite"
-   },
-   "fr": {
-    "h": "World of Warcraft: Forever Raids Go Live December 9",
-    "en": 1,
-    "src": "Blizzard, en anglais",
-    "sum": [],
-    "site": "https://gabella.site/wow/fr/guides/news/",
-    "site_t": "Plus sur le site"
-   },
-   "es": {
-    "h": "World of Warcraft: Forever Raids Go Live December 9",
-    "en": 1,
-    "src": "Blizzard, en inglés",
-    "sum": [],
-    "site": "https://gabella.site/wow/es/guides/news/",
-    "site_t": "Más en la web"
-   },
-   "pt": {
-    "h": "World of Warcraft: Forever Raids Go Live December 9",
-    "en": 1,
-    "src": "Blizzard, em inglês",
-    "sum": [],
-    "site": "https://gabella.site/wow/pt/guides/news/",
-    "site_t": "Mais no site"
-   },
-   "it": {
-    "h": "World of Warcraft: Forever Raids Go Live December 9",
-    "en": 1,
-    "src": "Blizzard, in inglese",
-    "sum": [],
-    "site": "https://gabella.site/wow/it/guides/news/",
-    "site_t": "Di più sul sito"
-   },
-   "pl": {
-    "h": "World of Warcraft: Forever Raids Go Live December 9",
-    "en": 1,
-    "src": "Blizzard, po angielsku",
-    "sum": [],
     "site": "https://gabella.site/wow/pl/guides/news/",
     "site_t": "Więcej na stronie"
    }
