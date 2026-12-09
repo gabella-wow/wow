@@ -1,0 +1,583 @@
+{
+ "event": "new",
+ "key": "us-2403040-22",
+ "source": "forum",
+ "region": "us",
+ "topic": 2403040,
+ "post": 22,
+ "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-9-2026/2403040/22",
+ "title": "WoW: Forever Hotfixes - December 9, 2026",
+ "author": "Kaivax",
+ "role": "Community Manager",
+ "created_at": "2026-12-09T21:48:47.393Z",
+ "updated_at": "2026-12-09T21:48:47.393Z",
+ "version": 1,
+ "category": 352,
+ "beta": false,
+ "sha": "b298794ace8610331aa3228c2317bb85a8b5d4158882c6f7c82f2f9354e5b0f6",
+ "twin_of": null,
+ "also": [
+  "https://eu.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-9-2026/639885/21"
+ ],
+ "short_news": {
+  "date": "2026-12-09",
+  "at": "2026-12-09T21:48:47Z",
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-9-2026/2403040/22",
+  "title_en": "WoW: Forever Hotfixes - December 9, 2026",
+  "kind": "hotfixes",
+  "beta": false
+ },
+ "changes": [
+  {
+   "path": [
+    "Dungeons",
+    "Stratholme"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Premium Grimm Tobacco should now consistently spawn Ezra Grimm.",
+   "h": "eb3e9ea55791"
+  },
+  {
+   "path": [
+    "Dungeons",
+    "Stratholme"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    40
+   ],
+   "text": "Grand Crusader Dathrohan should now always transform when his health reaches 40%.",
+   "h": "602af9e4c429"
+  },
+  {
+   "path": [
+    "Items and Spells"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Thunder Bluff",
+    "Ironforge",
+    "Undercity",
+    "Orgrimmar",
+    "Darnassus"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "The Warchief’s Blessing, Might of Stormwind, and Rallying Cry of the Dragonslayer world buffs now affect players in all capital cities (Orgrimmar, Undercity, Thunder Bluff, Stormwind, Ironforge, and Darnassus).",
+   "h": "a7de67e09cf8"
+  },
+  {
+   "path": [
+    "Items and Spells"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Redridge Mountains",
+    "Elwynn Forest",
+    "The Barrens",
+    "Westfall",
+    "Durotar"
+   ],
+   "kind": "no_longer",
+   "pairs": [],
+   "nums": [],
+   "text": "Warchief’s Blessing and Might of Stormwind no longer affect players in Durotar, The Barrens, Elwynn Forest, Westfall, or Redridge Mountains.",
+   "h": "8e5cc1bec39d"
+  },
+  {
+   "path": [
+    "Items and Spells",
+    "Warchief’s Blessing and Might of Stormwind no longer affect "
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Orgrimmar"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [],
+   "text": "Developers’ notes: These adjustments stem from our goal of protecting and nurturing social experiences, leaning in on the shared moment of celebrating in capital cities where players naturally gather before heading off to their next adventure. We also want all of the cities to be relevant places for obtaining these powerful benefits - not just Stormwind and Orgrimmar. We also recognize that having the Warchief’s Blessing and Might of Stormwind go to the low-level human and orc zones in a realmless world meant that low-level characters were perpetually powered up in a way that trivialized the early leveling experience and could create pressure to level only in those zones. A new character can still travel to their nearby capital city to obtain this buff.",
+   "h": "08e12fb29a05"
+  },
+  {
+   "path": [
+    "Items and Spells"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Darkmoon Faire Decks are now operational.",
+   "h": "92618d748fba"
+  },
+  {
+   "path": [
+    "Professions",
+    "Enchanting"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Enchant Bracer",
+    "Deflection"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 5,
+     "old": 2,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    2,
+    5
+   ],
+   "text": "Enchant Bracer - Lesser Deflection and Enchant Necklace - Deflection now grant their stated +5 Defense (was incorrectly +2).",
+   "h": "66010000e191"
+  },
+  {
+   "path": [
+    "Quests"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Alcaz Prison"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "“The Man in the Iron Chains\" can now be handed in to Mason Connery at the entrance to Alcaz Prison after being freed from his cell near the final boss of the dungeon.",
+   "h": "597cc5a326a6"
+  },
+  {
+   "path": [
+    "Quests"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Paladin players may now purchase “The Bloody Missive” quest starter item from Bartender Lillian at the Theramore Inn if they fail to loot the item or lose the item after completing the quest “Elrick, Paladin of the Silver Hand”.",
+   "h": "eaf502fc31d2"
+  },
+  {
+   "path": [
+    "Quests"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Searing Gorge"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Searing Gorge - Significantly reduced the time it takes or players to be eligible to loot the Twilight Artifact for the quest “Release Them”.",
+   "h": "d8be64c67ac9"
+  }
+ ],
+ "new_lines": [
+  "eb3e9ea55791",
+  "602af9e4c429",
+  "a7de67e09cf8",
+  "8e5cc1bec39d",
+  "08e12fb29a05",
+  "92618d748fba",
+  "66010000e191",
+  "597cc5a326a6",
+  "eaf502fc31d2",
+  "d8be64c67ac9",
+  "5da75daa9283",
+  "db556615d7eb"
+ ],
+ "gone_lines": [],
+ "outdated": [
+  "guides/spec-priest-shadow/",
+  "guides/spec-warlock-affliction/",
+  "guides/spec-warlock-demonology/",
+  "guides/spec-warlock-destruction/"
+ ],
+ "to_check": [
+  "guides/changes/",
+  "guides/dungeons/",
+  "guides/dungeons/alcaz-prison/",
+  "guides/dungeons/blackfathom-deeps/",
+  "guides/dungeons/blackmaw-hold/",
+  "guides/dungeons/excavation-site-wetlands/",
+  "guides/dungeons/ragefire-chasm/",
+  "guides/dungeons/the-stockade/",
+  "guides/dungeons/wailing-caverns/",
+  "guides/leveling/",
+  "guides/professions/",
+  "guides/spec-druid-balance/",
+  "guides/spec-druid-restoration/",
+  "guides/spec-mage-arcane/",
+  "guides/spec-mage-fire/",
+  "guides/spec-mage-frost/",
+  "guides/spec-priest-discipline/",
+  "guides/spec-priest-holy/",
+  "guides/spec-shaman-restoration/",
+  "guides/transport/",
+  "races/skyborne-horde/",
+  "races/tauren/"
+ ],
+ "check": [
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Thunder Bluff",
+   "kind": "changed",
+   "pairs": [],
+   "h": "a7de67e09cf8",
+   "findings": [
+    {
+     "page": "guides/dungeons/blackfathom-deeps/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Thunder Bluff Both factions"
+    },
+    {
+     "page": "guides/dungeons/blackmaw-hold/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Thunder Bluff"
+    },
+    {
+     "page": "guides/dungeons/excavation-site-wetlands/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Thunder Bluff Horde"
+    },
+    {
+     "page": "guides/dungeons/ragefire-chasm/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Thunder Bluff Horde"
+    },
+    {
+     "page": "guides/dungeons/wailing-caverns/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Thunder Bluff Horde"
+    },
+    {
+     "page": "guides/leveling/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Thunder Bluff cheap"
+    },
+    {
+     "page": "guides/transport/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Thunder Bluff"
+    },
+    {
+     "page": "races/skyborne-horde/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Thunder Bluff, aboard a skycutter ship from Valanaar"
+    },
+    {
+     "page": "races/tauren/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Thunder Bluff"
+    }
+   ],
+   "sources": [
+    "content/races.py:116",
+    "content/races.py:152",
+    "content/guides.py:694",
+    "content/guides.py:1216",
+    "content/guides.py:1275",
+    "content/dungeon_pages.py:487",
+    "content/dungeon_pages.py:488",
+    "content/dungeon_pages.py:811",
+    "content/dungeon_pages.py:812",
+    "content/dungeon_pages.py:813",
+    "content/dungeon_pages.py:1141",
+    "content/dungeon_pages.py:1736",
+    "content/dungeon_pages.py:1737",
+    "content/dungeon_pages.py:1738",
+    "i18n/en.txt:1058",
+    "i18n/en.txt:1067",
+    "i18n/en.txt:1086"
+   ]
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Redridge Mountains",
+   "kind": "no_longer",
+   "pairs": [],
+   "h": "8e5cc1bec39d",
+   "findings": [
+    {
+     "page": "guides/dungeons/excavation-site-wetlands/",
+     "status": "check",
+     "why": "post: no longer …",
+     "seen": "Redridge Mountains Alliance"
+    },
+    {
+     "page": "guides/dungeons/the-stockade/",
+     "status": "check",
+     "why": "post: no longer …",
+     "seen": "Redridge Mountains Alliance"
+    },
+    {
+     "page": "guides/leveling/",
+     "status": "check",
+     "why": "post: no longer …",
+     "seen": "Redridge Mountains fit"
+    },
+    {
+     "page": "guides/professions/",
+     "status": "check",
+     "why": "post: no longer …",
+     "seen": "Redridge Mountains"
+    },
+    {
+     "page": "guides/transport/",
+     "status": "check",
+     "why": "post: no longer …",
+     "seen": "Redridge Mountains) Crossroads (The Barrens), The Sepulcher (Silverpine Forest), Ratchet"
+    }
+   ],
+   "sources": [
+    "content/guides.py:673",
+    "content/guides.py:788",
+    "content/guides.py:789",
+    "content/guides.py:790",
+    "content/guides.py:791",
+    "content/guides.py:792",
+    "content/guides.py:793",
+    "content/guides.py:794",
+    "content/guides.py:1066",
+    "content/guides.py:1276"
+   ]
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Enchant Bracer",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 5,
+     "old": 2,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "66010000e191",
+   "findings": [
+    {
+     "page": "guides/spec-priest-shadow/",
+     "status": "outdated",
+     "why": "shows the old value 2",
+     "seen": "Enchant Bracer - Lesser Healing Power, +6 spell power Weapon at level 60 — +30 spell power, 2H +55 spell power Wowhead: "
+    },
+    {
+     "page": "guides/spec-warlock-affliction/",
+     "status": "outdated",
+     "why": "shows the old value 2",
+     "seen": "Enchant Bracer - Lesser Healing Power, +6 spell power Weapon at level 60 — +30 spell power, 2H +55 spell power Wowhead: "
+    },
+    {
+     "page": "guides/spec-warlock-demonology/",
+     "status": "outdated",
+     "why": "shows the old value 2",
+     "seen": "Enchant Bracer - Lesser Healing Power, +6 spell power Weapon at level 60 — +30 spell power, 2H +55 spell power Wowhead: "
+    },
+    {
+     "page": "guides/spec-warlock-destruction/",
+     "status": "outdated",
+     "why": "shows the old value 2",
+     "seen": "Enchant Bracer - Lesser Healing Power, +6 spell power Weapon at level 60 — +30 spell power, 2H +55 spell power Wowhead: "
+    },
+    {
+     "page": "guides/spec-druid-balance/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Enchant Bracer - Lesser Healing Power, +6 spell power Boots — Enchant Boots - Minor Speed, +8% run speed Weapon at level"
+    },
+    {
+     "page": "guides/spec-druid-restoration/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Enchant Bracer - Lesser Healing Power, +16 healing power Chest — Enchant Chest - Greater Intellect, +6 intellect Legs — "
+    },
+    {
+     "page": "guides/spec-mage-arcane/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Enchant Bracer - Lesser Healing Power, +6 spell power Boots — Enchant Boots - Minor Speed, +8% run speed Weapon at level"
+    },
+    {
+     "page": "guides/spec-mage-fire/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Enchant Bracer - Lesser Healing Power, +6 spell power Boots — Enchant Boots - Minor Speed, +8% run speed Weapon at level"
+    },
+    {
+     "page": "guides/spec-mage-frost/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Enchant Bracer - Lesser Healing Power, +6 spell power Boots — Enchant Boots - Minor Speed, +8% run speed Weapon at level"
+    },
+    {
+     "page": "guides/spec-priest-discipline/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Enchant Bracer - Lesser Healing Power, +16 healing power Chest — Enchant Chest - Greater Intellect, +6 intellect Legs — "
+    },
+    {
+     "page": "guides/spec-priest-holy/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Enchant Bracer - Lesser Healing Power, +16 healing power Chest — Enchant Chest - Greater Intellect, +6 intellect Legs — "
+    },
+    {
+     "page": "guides/spec-shaman-restoration/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Enchant Bracer - Lesser Healing Power, +16 healing power Chest — Enchant Chest - Greater Intellect, +6 intellect Legs — "
+    },
+    {
+     "page": "guides/spec-paladin-protection/",
+     "status": "ok",
+     "why": "already shows 5",
+     "seen": "Enchant Bracer - Stamina, +5 stamina Chest — Enchant Chest - Superior Stamina, +8 stamina Boots — Enchant Boots - Stamin"
+    },
+    {
+     "page": "guides/spec-paladin-retribution/",
+     "status": "ok",
+     "why": "already shows 5",
+     "seen": "Enchant Bracer - Strength, +5 strength Gloves — Enchant Gloves - Strength, +7 strength Neck — +5 strength Cloak — Enchan"
+    },
+    {
+     "page": "guides/spec-shaman-enhancement/",
+     "status": "ok",
+     "why": "already shows 5",
+     "seen": "Enchant Bracer - Strength, +5 strength Gloves — Enchant Gloves - Strength, +7 strength Neck — +5 strength Cloak — Enchan"
+    },
+    {
+     "page": "guides/spec-warrior-arms/",
+     "status": "ok",
+     "why": "already shows 5",
+     "seen": "Enchant Bracer - Strength, +5 strength Gloves — Enchant Gloves - Strength, +7 strength Neck — +5 strength Cloak — Enchan"
+    },
+    {
+     "page": "guides/spec-warrior-fury/",
+     "status": "ok",
+     "why": "already shows 5",
+     "seen": "Enchant Bracer - Strength, +5 strength Gloves — Enchant Gloves - Strength, +7 strength Neck — +5 strength Cloak — Enchan"
+    },
+    {
+     "page": "guides/spec-warrior-protection/",
+     "status": "ok",
+     "why": "already shows 5",
+     "seen": "Enchant Bracer - Stamina, +5 stamina Chest — Enchant Chest - Superior Stamina, +8 stamina Boots — Enchant Boots - Stamin"
+    }
+   ],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Alcaz Prison",
+   "kind": "changed",
+   "pairs": [],
+   "h": "597cc5a326a6",
+   "findings": [
+    {
+     "page": "guides/changes/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Alcaz Prison now drops loot"
+    },
+    {
+     "page": "guides/dungeons/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Alcaz Prison · Blackmaw Hold"
+    },
+    {
+     "page": "guides/dungeons/alcaz-prison/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Alcaz Prison"
+    }
+   ],
+   "sources": [
+    "content/guides.py:3016",
+    "content/dungeon_pages.py:1550",
+    "content/dungeon_pages.py:1551",
+    "content/dungeon_pages.py:1568",
+    "content/dungeon_pages.py:1569",
+    "content/dungeon_pages.py:1574"
+   ]
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Searing Gorge",
+   "kind": "changed",
+   "pairs": [],
+   "h": "d8be64c67ac9",
+   "findings": [
+    {
+     "page": "guides/leveling/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Searing Gorge, Blasted Lands, Azshara, from 48 Un’Goro Crater and Felwood"
+    }
+   ],
+   "sources": [
+    "content/guides.py:797",
+    "content/guides.py:798",
+    "content/guides.py:799",
+    "content/guides.py:817",
+    "content/guides.py:818",
+    "content/guides.py:819"
+   ]
+  }
+ ],
+ "detected_at": "2026-12-09T21:52:13Z"
+}
