@@ -3208,29 +3208,29 @@
  },
  {
   "id": "us-2403040-1",
-  "sha": "8cd4dcbf",
+  "sha": "d51859bb",
   "date": "2026-11-06",
   "at": "2026-11-06T02:34:10Z",
-  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-8-2026/2403040/1",
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-9-2026/2403040/1",
   "kind": "hotfixes",
   "beta": false,
-  "title_en": "WoW: Forever Hotfixes - December 8, 2026",
-  "n": 372,
-  "upd": "2026-12-09T01:11:50Z",
+  "title_en": "WoW: Forever Hotfixes - December 9, 2026",
+  "n": 381,
+  "upd": "2026-12-09T21:52:13Z",
   "t": {
    "ru": {
     "h": "Хотфиксы от 06.11",
     "src": "Blizzard, на английском",
     "upd": "обновлено 09.12",
     "sum": [
+     "Enchant Bracer: 2 → 5",
      "Могильное касание (Touch of the Grave): 5% → 4%",
      "Друид · Natural Reaction Dodge: 1% → 10%",
      "Друид · Thick Hide: 0,66 → 3",
      "Друид · Растерзать (Lacerate): 10% → 20%",
-     "Друид · Трепка (Maul): 1,75 → 1,2",
-     "Друид · Растерзать (Lacerate): 3,33 → 1,5"
+     "Друид · Трепка (Maul): 1,75 → 1,2"
     ],
-    "more": "Ещё изменений: 366",
+    "more": "Ещё изменений: 375",
     "site": "https://gabella.site/wow/guides/news/",
     "site_t": "Подробнее на сайте"
    },
@@ -3239,14 +3239,14 @@
     "src": "Blizzard",
     "upd": "updated Dec 9",
     "sum": [
+     "Enchant Bracer: 2 → 5",
      "Touch of the Grave: 5% → 4%",
      "Druid · Natural Reaction Dodge: 1% → 10%",
      "Druid · Thick Hide: 0.66 → 3",
      "Druid · Lacerate: 10% → 20%",
-     "Druid · Maul: 1.75 → 1.2",
-     "Druid · Lacerate: 3.33 → 1.5"
+     "Druid · Maul: 1.75 → 1.2"
     ],
-    "more": "366 more changes",
+    "more": "375 more changes",
     "site": "https://gabella.site/wow/en/guides/news/",
     "site_t": "More on the site"
    },
@@ -3255,14 +3255,14 @@
     "src": "Blizzard, англійською",
     "upd": "оновлено 09.12",
     "sum": [
+     "Enchant Bracer: 2 → 5",
      "Touch of the Grave: 5% → 4%",
      "Друїд · Natural Reaction Dodge: 1% → 10%",
      "Друїд · Thick Hide: 0,66 → 3",
      "Друїд · Lacerate: 10% → 20%",
-     "Друїд · Maul: 1,75 → 1,2",
-     "Друїд · Lacerate: 3,33 → 1,5"
+     "Друїд · Maul: 1,75 → 1,2"
     ],
-    "more": "Ще змін: 366",
+    "more": "Ще змін: 375",
     "site": "https://gabella.site/wow/uk/guides/news/",
     "site_t": "Детальніше на сайті"
    },
@@ -3271,14 +3271,14 @@
     "src": "Blizzard, auf Englisch",
     "upd": "aktualisiert am 09.12",
     "sum": [
+     "Enchant Bracer: 2 → 5",
      "Berührung des Grabes: 5% → 4%",
      "Druide · Natural Reaction Dodge: 1% → 10%",
      "Druide · Thick Hide: 0,66 → 3",
      "Druide · Aufschlitzen: 10% → 20%",
-     "Druide · Zermalmen: 1,75 → 1,2",
-     "Druide · Aufschlitzen: 3,33 → 1,5"
+     "Druide · Zermalmen: 1,75 → 1,2"
     ],
-    "more": "Weitere Änderungen: 366",
+    "more": "Weitere Änderungen: 375",
     "site": "https://gabella.site/wow/de/guides/news/",
     "site_t": "Mehr auf der Seite"
    },
@@ -3287,14 +3287,14 @@
     "src": "Blizzard, en anglais",
     "upd": "mis à jour le 09.12",
     "sum": [
+     "Enchant Bracer: 2 → 5",
      "Toucher du tombeau: 5% → 4%",
      "Druide · Natural Reaction Dodge: 1% → 10%",
      "Druide · Thick Hide: 0,66 → 3",
      "Druide · Lacérer: 10% → 20%",
-     "Druide · Mutiler: 1,75 → 1,2",
-     "Druide · Lacérer: 3,33 → 1,5"
+     "Druide · Mutiler: 1,75 → 1,2"
     ],
-    "more": "Autres changements : 366",
+    "more": "Autres changements : 375",
     "site": "https://gabella.site/wow/fr/guides/news/",
     "site_t": "Plus sur le site"
    },
@@ -3303,14 +3303,14 @@
     "src": "Blizzard, en inglés",
     "upd": "actualizado el 09.12",
     "sum": [
+     "Enchant Bracer: 2 → 5",
      "Toque de la tumba: 5% → 4%",
      "Druida · Natural Reaction Dodge: 1% → 10%",
      "Druida · Thick Hide: 0,66 → 3",
      "Druida · Lacerar: 10% → 20%",
-     "Druida · Machaque: 1,75 → 1,2",
-     "Druida · Lacerar: 3,33 → 1,5"
+     "Druida · Machaque: 1,75 → 1,2"
     ],
-    "more": "Más cambios: 366",
+    "more": "Más cambios: 375",
     "site": "https://gabella.site/wow/es/guides/news/",
     "site_t": "Más en la web"
    },
@@ -3319,14 +3319,14 @@
     "src": "Blizzard, em inglês",
     "upd": "atualizado em 09.12",
     "sum": [
+     "Enchant Bracer: 2 → 5",
      "Toque do Túmulo: 5% → 4%",
      "Druida · Natural Reaction Dodge: 1% → 10%",
      "Druida · Thick Hide: 0,66 → 3",
      "Druida · Lacerar: 10% → 20%",
-     "Druida · Malho: 1,75 → 1,2",
-     "Druida · Lacerar: 3,33 → 1,5"
+     "Druida · Malho: 1,75 → 1,2"
     ],
-    "more": "Mais mudanças: 366",
+    "more": "Mais mudanças: 375",
     "site": "https://gabella.site/wow/pt/guides/news/",
     "site_t": "Mais no site"
    },
@@ -3335,14 +3335,14 @@
     "src": "Blizzard, in inglese",
     "upd": "aggiornato il 09.12",
     "sum": [
+     "Enchant Bracer: 2 → 5",
      "Tocco Tombale: 5% → 4%",
      "Druido · Natural Reaction Dodge: 1% → 10%",
      "Druido · Thick Hide: 0,66 → 3",
      "Druido · Lacerazione: 10% → 20%",
-     "Druido · Maul: 1,75 → 1,2",
-     "Druido · Lacerazione: 3,33 → 1,5"
+     "Druido · Maul: 1,75 → 1,2"
     ],
-    "more": "Altre modifiche: 366",
+    "more": "Altre modifiche: 375",
     "site": "https://gabella.site/wow/it/guides/news/",
     "site_t": "Di più sul sito"
    },
@@ -3351,14 +3351,14 @@
     "src": "Blizzard, po angielsku",
     "upd": "zaktualizowano 09.12",
     "sum": [
+     "Enchant Bracer: 2 → 5",
      "Touch of the Grave: 5% → 4%",
      "Druid · Natural Reaction Dodge: 1% → 10%",
      "Druid · Thick Hide: 0,66 → 3",
      "Druid · Lacerate: 10% → 20%",
-     "Druid · Maul: 1,75 → 1,2",
-     "Druid · Lacerate: 3,33 → 1,5"
+     "Druid · Maul: 1,75 → 1,2"
     ],
-    "more": "Więcej zmian: 366",
+    "more": "Więcej zmian: 375",
     "site": "https://gabella.site/wow/pl/guides/news/",
     "site_t": "Więcej na stronie"
    }
