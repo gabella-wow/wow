@@ -1,5 +1,163 @@
 [
  {
+  "id": "art-24315281",
+  "sha": "0361efd4",
+  "date": "2026-12-08",
+  "at": "2026-12-08T01:19:19Z",
+  "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-7-2026",
+  "kind": "hotfixes",
+  "beta": false,
+  "title_en": "WoW: Forever Hotfixes - December 7, 2026",
+  "n": 328,
+  "upd": "2026-12-08T01:31:14Z",
+  "t": {
+   "ru": {
+    "h": "Хотфиксы от 08.12",
+    "src": "Blizzard, на английском",
+    "upd": "обновлено 08.12",
+    "sum": [
+     "Друид · Natural Reaction Dodge: 1% → 10%",
+     "Друид · Thick Hide: 0,66 → 3",
+     "Друид · Растерзать (Lacerate): 10% → 20%",
+     "Друид · Трепка (Maul): 1,75 → 1,2",
+     "Друид · Растерзать (Lacerate): 3,33 → 1,5",
+     "Друид · Растерзать (Lacerate): 3,33 → 2,3"
+    ],
+    "more": "Ещё изменений: 322",
+    "site": "https://gabella.site/wow/guides/news/",
+    "site_t": "Подробнее на сайте"
+   },
+   "en": {
+    "h": "Hotfixes of Dec 8",
+    "src": "Blizzard",
+    "upd": "updated Dec 8",
+    "sum": [
+     "Druid · Natural Reaction Dodge: 1% → 10%",
+     "Druid · Thick Hide: 0.66 → 3",
+     "Druid · Lacerate: 10% → 20%",
+     "Druid · Maul: 1.75 → 1.2",
+     "Druid · Lacerate: 3.33 → 1.5",
+     "Druid · Lacerate: 3.33 → 2.3"
+    ],
+    "more": "322 more changes",
+    "site": "https://gabella.site/wow/en/guides/news/",
+    "site_t": "More on the site"
+   },
+   "uk": {
+    "h": "Хотфікси від 08.12",
+    "src": "Blizzard, англійською",
+    "upd": "оновлено 08.12",
+    "sum": [
+     "Друїд · Natural Reaction Dodge: 1% → 10%",
+     "Друїд · Thick Hide: 0,66 → 3",
+     "Друїд · Lacerate: 10% → 20%",
+     "Друїд · Maul: 1,75 → 1,2",
+     "Друїд · Lacerate: 3,33 → 1,5",
+     "Друїд · Lacerate: 3,33 → 2,3"
+    ],
+    "more": "Ще змін: 322",
+    "site": "https://gabella.site/wow/uk/guides/news/",
+    "site_t": "Детальніше на сайті"
+   },
+   "de": {
+    "h": "Hotfixes vom 08.12",
+    "src": "Blizzard, auf Englisch",
+    "upd": "aktualisiert am 08.12",
+    "sum": [
+     "Druide · Natural Reaction Dodge: 1% → 10%",
+     "Druide · Thick Hide: 0,66 → 3",
+     "Druide · Aufschlitzen: 10% → 20%",
+     "Druide · Zermalmen: 1,75 → 1,2",
+     "Druide · Aufschlitzen: 3,33 → 1,5",
+     "Druide · Aufschlitzen: 3,33 → 2,3"
+    ],
+    "more": "Weitere Änderungen: 322",
+    "site": "https://gabella.site/wow/de/guides/news/",
+    "site_t": "Mehr auf der Seite"
+   },
+   "fr": {
+    "h": "Correctifs du 08.12",
+    "src": "Blizzard, en anglais",
+    "upd": "mis à jour le 08.12",
+    "sum": [
+     "Druide · Natural Reaction Dodge: 1% → 10%",
+     "Druide · Thick Hide: 0,66 → 3",
+     "Druide · Lacérer: 10% → 20%",
+     "Druide · Mutiler: 1,75 → 1,2",
+     "Druide · Lacérer: 3,33 → 1,5",
+     "Druide · Lacérer: 3,33 → 2,3"
+    ],
+    "more": "Autres changements : 322",
+    "site": "https://gabella.site/wow/fr/guides/news/",
+    "site_t": "Plus sur le site"
+   },
+   "es": {
+    "h": "Correcciones del 08.12",
+    "src": "Blizzard, en inglés",
+    "upd": "actualizado el 08.12",
+    "sum": [
+     "Druida · Natural Reaction Dodge: 1% → 10%",
+     "Druida · Thick Hide: 0,66 → 3",
+     "Druida · Lacerar: 10% → 20%",
+     "Druida · Machaque: 1,75 → 1,2",
+     "Druida · Lacerar: 3,33 → 1,5",
+     "Druida · Lacerar: 3,33 → 2,3"
+    ],
+    "more": "Más cambios: 322",
+    "site": "https://gabella.site/wow/es/guides/news/",
+    "site_t": "Más en la web"
+   },
+   "pt": {
+    "h": "Hotfixes de 08.12",
+    "src": "Blizzard, em inglês",
+    "upd": "atualizado em 08.12",
+    "sum": [
+     "Druida · Natural Reaction Dodge: 1% → 10%",
+     "Druida · Thick Hide: 0,66 → 3",
+     "Druida · Lacerar: 10% → 20%",
+     "Druida · Malho: 1,75 → 1,2",
+     "Druida · Lacerar: 3,33 → 1,5",
+     "Druida · Lacerar: 3,33 → 2,3"
+    ],
+    "more": "Mais mudanças: 322",
+    "site": "https://gabella.site/wow/pt/guides/news/",
+    "site_t": "Mais no site"
+   },
+   "it": {
+    "h": "Hotfix del 08.12",
+    "src": "Blizzard, in inglese",
+    "upd": "aggiornato il 08.12",
+    "sum": [
+     "Druido · Natural Reaction Dodge: 1% → 10%",
+     "Druido · Thick Hide: 0,66 → 3",
+     "Druido · Lacerazione: 10% → 20%",
+     "Druido · Maul: 1,75 → 1,2",
+     "Druido · Lacerazione: 3,33 → 1,5",
+     "Druido · Lacerazione: 3,33 → 2,3"
+    ],
+    "more": "Altre modifiche: 322",
+    "site": "https://gabella.site/wow/it/guides/news/",
+    "site_t": "Di più sul sito"
+   },
+   "pl": {
+    "h": "Hotfixy z 08.12",
+    "src": "Blizzard, po angielsku",
+    "upd": "zaktualizowano 08.12",
+    "sum": [
+     "Druid · Natural Reaction Dodge: 1% → 10%",
+     "Druid · Thick Hide: 0,66 → 3",
+     "Druid · Lacerate: 10% → 20%",
+     "Druid · Maul: 1,75 → 1,2",
+     "Druid · Lacerate: 3,33 → 1,5",
+     "Druid · Lacerate: 3,33 → 2,3"
+    ],
+    "more": "Więcej zmian: 322",
+    "site": "https://gabella.site/wow/pl/guides/news/",
+    "site_t": "Więcej na stronie"
+   }
+  }
+ },
+ {
   "id": "art-24315648",
   "sha": "8a62b673",
   "date": "2026-12-07",
@@ -774,164 +932,6 @@
     "en": 1,
     "src": "Blizzard, po angielsku",
     "sum": [],
-    "site": "https://gabella.site/wow/pl/guides/news/",
-    "site_t": "Więcej na stronie"
-   }
-  }
- },
- {
-  "id": "art-24315281",
-  "sha": "18174898",
-  "date": "2026-12-01",
-  "at": "2026-12-01T22:28:08Z",
-  "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-1-2026",
-  "kind": "hotfixes",
-  "beta": false,
-  "title_en": "WoW: Forever Hotfixes - December 1, 2026",
-  "n": 281,
-  "upd": "2026-12-02T04:11:30Z",
-  "t": {
-   "ru": {
-    "h": "Хотфиксы от 01.12",
-    "src": "Blizzard, на английском",
-    "upd": "обновлено 02.12",
-    "sum": [
-     "Stamina: 10 → 15",
-     "Stamina: 10 → 15",
-     "Друид · Improved Starfire: 5 pt → 2 pt",
-     "Жрец · Объятия вампира (Vampiric Embrace): 20% → 10%",
-     "Друид · Буйный рост (Wild Growth): 3,3% → 6,6%",
-     "Taran Icebreaker: 1 → 2"
-    ],
-    "more": "Ещё изменений: 275",
-    "site": "https://gabella.site/wow/guides/news/",
-    "site_t": "Подробнее на сайте"
-   },
-   "en": {
-    "h": "Hotfixes of Dec 1",
-    "src": "Blizzard",
-    "upd": "updated Dec 2",
-    "sum": [
-     "Stamina: 10 → 15",
-     "Stamina: 10 → 15",
-     "Druid · Improved Starfire: 5 pt → 2 pt",
-     "Priest · Vampiric Embrace: 20% → 10%",
-     "Druid · Wild Growth: 3.3% → 6.6%",
-     "Taran Icebreaker: 1 → 2"
-    ],
-    "more": "275 more changes",
-    "site": "https://gabella.site/wow/en/guides/news/",
-    "site_t": "More on the site"
-   },
-   "uk": {
-    "h": "Хотфікси від 01.12",
-    "src": "Blizzard, англійською",
-    "upd": "оновлено 02.12",
-    "sum": [
-     "Stamina: 10 → 15",
-     "Stamina: 10 → 15",
-     "Друїд · Improved Starfire: 5 pt → 2 pt",
-     "Жрець · Vampiric Embrace: 20% → 10%",
-     "Друїд · Wild Growth: 3,3% → 6,6%",
-     "Taran Icebreaker: 1 → 2"
-    ],
-    "more": "Ще змін: 275",
-    "site": "https://gabella.site/wow/uk/guides/news/",
-    "site_t": "Детальніше на сайті"
-   },
-   "de": {
-    "h": "Hotfixes vom 01.12",
-    "src": "Blizzard, auf Englisch",
-    "upd": "aktualisiert am 02.12",
-    "sum": [
-     "Stamina: 10 → 15",
-     "Stamina: 10 → 15",
-     "Druide · Improved Starfire: 5 pt → 2 pt",
-     "Priester · Vampirumarmung: 20% → 10%",
-     "Druide · Wildwuchs: 3,3% → 6,6%",
-     "Taran Icebreaker: 1 → 2"
-    ],
-    "more": "Weitere Änderungen: 275",
-    "site": "https://gabella.site/wow/de/guides/news/",
-    "site_t": "Mehr auf der Seite"
-   },
-   "fr": {
-    "h": "Correctifs du 01.12",
-    "src": "Blizzard, en anglais",
-    "upd": "mis à jour le 02.12",
-    "sum": [
-     "Stamina: 10 → 15",
-     "Stamina: 10 → 15",
-     "Druide · Improved Starfire: 5 pt → 2 pt",
-     "Prêtre · Etreinte vampirique: 20% → 10%",
-     "Druide · Croissance sauvage: 3,3% → 6,6%",
-     "Taran Icebreaker: 1 → 2"
-    ],
-    "more": "Autres changements : 275",
-    "site": "https://gabella.site/wow/fr/guides/news/",
-    "site_t": "Plus sur le site"
-   },
-   "es": {
-    "h": "Correcciones del 01.12",
-    "src": "Blizzard, en inglés",
-    "upd": "actualizado el 02.12",
-    "sum": [
-     "Stamina: 10 → 15",
-     "Stamina: 10 → 15",
-     "Druida · Improved Starfire: 5 pt → 2 pt",
-     "Sacerdote · Unirse a vampírica: 20% → 10%",
-     "Druida · Crecimiento salvaje: 3,3% → 6,6%",
-     "Taran Icebreaker: 1 → 2"
-    ],
-    "more": "Más cambios: 275",
-    "site": "https://gabella.site/wow/es/guides/news/",
-    "site_t": "Más en la web"
-   },
-   "pt": {
-    "h": "Hotfixes de 01.12",
-    "src": "Blizzard, em inglês",
-    "upd": "atualizado em 02.12",
-    "sum": [
-     "Stamina: 10 → 15",
-     "Stamina: 10 → 15",
-     "Druida · Improved Starfire: 5 pt → 2 pt",
-     "Sacerdote · Abraço Vampírico: 20% → 10%",
-     "Druida · Crescimento Silvestre: 3,3% → 6,6%",
-     "Taran Icebreaker: 1 → 2"
-    ],
-    "more": "Mais mudanças: 275",
-    "site": "https://gabella.site/wow/pt/guides/news/",
-    "site_t": "Mais no site"
-   },
-   "it": {
-    "h": "Hotfix del 01.12",
-    "src": "Blizzard, in inglese",
-    "upd": "aggiornato il 02.12",
-    "sum": [
-     "Stamina: 10 → 15",
-     "Stamina: 10 → 15",
-     "Druido · Improved Starfire: 5 pt → 2 pt",
-     "Sacerdote · Abbraccio Vampirico: 20% → 10%",
-     "Druido · Crescita Rigogliosa: 3,3% → 6,6%",
-     "Taran Icebreaker: 1 → 2"
-    ],
-    "more": "Altre modifiche: 275",
-    "site": "https://gabella.site/wow/it/guides/news/",
-    "site_t": "Di più sul sito"
-   },
-   "pl": {
-    "h": "Hotfixy z 01.12",
-    "src": "Blizzard, po angielsku",
-    "upd": "zaktualizowano 02.12",
-    "sum": [
-     "Stamina: 10 → 15",
-     "Stamina: 10 → 15",
-     "Druid · Improved Starfire: 5 pt → 2 pt",
-     "Priest · Vampiric Embrace: 20% → 10%",
-     "Druid · Wild Growth: 3,3% → 6,6%",
-     "Taran Icebreaker: 1 → 2"
-    ],
-    "more": "Więcej zmian: 275",
     "site": "https://gabella.site/wow/pl/guides/news/",
     "site_t": "Więcej na stronie"
    }
