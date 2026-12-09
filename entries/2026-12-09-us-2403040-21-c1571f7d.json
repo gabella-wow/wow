@@ -1,0 +1,1333 @@
+{
+ "event": "new",
+ "key": "us-2403040-21",
+ "source": "forum",
+ "region": "us",
+ "topic": 2403040,
+ "post": 21,
+ "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-8-2026/2403040/21",
+ "title": "WoW: Forever Hotfixes - December 8, 2026",
+ "author": "Kaivax",
+ "role": "Community Manager",
+ "created_at": "2026-12-09T01:09:16.081Z",
+ "updated_at": "2026-12-09T01:09:16.081Z",
+ "version": 1,
+ "category": 352,
+ "beta": false,
+ "sha": "c1571f7d6b7d69938e46304124d876b90fa6b7ef9bbdcfa461b6bc91a5897cdd",
+ "twin_of": null,
+ "also": [
+  "https://eu.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-8-2026/639885/20"
+ ],
+ "short_news": {
+  "date": "2026-12-09",
+  "at": "2026-12-09T01:09:16Z",
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-8-2026/2403040/21",
+  "title_en": "WoW: Forever Hotfixes - December 8, 2026",
+  "kind": "hotfixes",
+  "beta": false
+ },
+ "changes": [
+  {
+   "path": [
+    "Classes",
+    "Hunter"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Fixed an issue where Hunter pets were not gaining the correct amount of hit from their master. Hunter pets were gaining too much hit chance, and now they gain hit chance from the Hunter’s Ranged Hit Chance.",
+   "h": "ebd41256584a"
+  },
+  {
+   "path": [
+    "Classes",
+    "Hunter"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "abilities": [
+    "Summon Hawk"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Fixed an issue where Summon Hawk’s damage was previously reduced by too much.",
+   "h": "6ecbd273ccef"
+  },
+  {
+   "path": [
+    "Classes",
+    "Hunter"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "abilities": [
+    "All Pet Base Health"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "All Pet Base Health increased by 25%.",
+   "h": "fa002a0fbe43"
+  },
+  {
+   "path": [
+    "Classes",
+    "Hunter"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "abilities": [
+    "All Pet Health Scaling"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "All Pet Health Scaling increased by 25%.",
+   "h": "6d2e7d19fbcf"
+  },
+  {
+   "path": [
+    "Classes",
+    "Hunter"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Pet auto attack damage reduced by 20%. This is a fix to a bug that caused pets to unintentionally receive an increase to the damage they dealt.",
+   "h": "d0e4e88d65e8"
+  },
+  {
+   "path": [
+    "Classes",
+    "Hunter"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "abilities": [
+    "Mend Pet"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Mend Pet healing increased by 25%.",
+   "h": "26eaf438e1b3"
+  },
+  {
+   "path": [
+    "Classes",
+    "Paladin"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "paladin"
+   },
+   "abilities": [],
+   "kind": "fix",
+   "pairs": [],
+   "nums": [
+    40
+   ],
+   "text": "Fixed a bug where some Paladins could fail to correctly learn Apprentice riding when they obtained their level 40 mount. If your character is in a state where they don’t have Apprentice riding and you have completed the affiliated quests, attempting to mount your class mount will grant Apprentice riding and fix-up your character.",
+   "h": "7c3354130b7b"
+  },
+  {
+   "path": [
+    "Classes",
+    "Warlock"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "warlock"
+   },
+   "abilities": [],
+   "kind": "fix",
+   "pairs": [],
+   "nums": [
+    40
+   ],
+   "text": "Fixed a bug where some Warlocks could fail to correctly learn Apprentice riding when they obtained their level 40 mount. If your character is in a state where they don’t have Apprentice riding and you have completed the affiliated quests, attempting to mount your class mount will grant Apprentice riding and fix-up your character.",
+   "h": "ecbce9a93996"
+  },
+  {
+   "path": [
+    "Classes",
+    "Warlock"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "warlock"
+   },
+   "abilities": [
+    "All Pet Base Health"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "All Pet Base Health increased by 25%.",
+   "h": "fa002a0fbe43"
+  },
+  {
+   "path": [
+    "Classes",
+    "Warlock"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "warlock"
+   },
+   "abilities": [
+    "All Pet Health Scaling"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "All Pet Health Scaling increased by 25%.",
+   "h": "6d2e7d19fbcf"
+  },
+  {
+   "path": [
+    "Classes",
+    "Warlock"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "warlock"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Pet auto attack damage reduced by 20%. This is a fix to a bug that caused pets to unintentionally receive an increase to the damage they dealt.",
+   "h": "d0e4e88d65e8"
+  },
+  {
+   "path": [
+    "Classes",
+    "Warlock"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "warlock"
+   },
+   "abilities": [
+    "Health Funnel"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Health Funnel healing increased by 25%.",
+   "h": "ff25d232f67e"
+  },
+  {
+   "path": [
+    "Items and Spells"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Execute"
+   ],
+   "kind": "fix",
+   "pairs": [],
+   "nums": [],
+   "text": "Fixed a bug where Iceblade Hacker, Warblade of Caer Darrow, Dreadfrost Saber, and the Defias Enforcer’s Garb set bonus could be incorrectly activated by non-damaging attacks or could be incorrectly activated twice by Execute.",
+   "h": "77217ad8ea4e"
+  },
+  {
+   "path": [
+    "Items and Spells"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "The Revelation Enchant",
+    "Light’s Vigil",
+    "Holy Shock"
+   ],
+   "kind": "no_longer",
+   "pairs": [],
+   "nums": [],
+   "text": "The Revelation Enchant is no longer incorrectly consumed by the initial cast of Holy Shock and Light’s Vigil, preventing those spells from critically striking. Now it should cause both a Holy Shock on a Light’s Vigil target to critically strike and the Light’s Vigil to critically strike.",
+   "h": "91823f5e38f1"
+  },
+  {
+   "path": [
+    "Items and Spells"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Healthstone"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "All ranks of Healthstone healing increased by 25%.",
+   "h": "b0001deff794"
+  },
+  {
+   "path": [
+    "Items and Spells"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Whipper Root Tuber healing increased by 25%.",
+   "h": "4a1cd1897c44"
+  },
+  {
+   "path": [
+    "Items and Spells"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Enriched Manna Biscuit healing increased by 25%.",
+   "h": "4ca0d4d31bde"
+  },
+  {
+   "path": [
+    "Items and Spells"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Alterac Manna Biscuit healing increased by 25%.",
+   "h": "ddd155c455a5"
+  },
+  {
+   "path": [
+    "Items and Spells"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Lesser Arcanum of Constitution Health"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    50
+   ],
+   "text": "Lesser Arcanum of Constitution Health increased by 50%. Tooltip will be updated at a later date.",
+   "h": "3dc15a7fd3e1"
+  },
+  {
+   "path": [
+    "Items and Spells"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Ankh of Life healing increased by 25%.",
+   "h": "dbc782c4657f"
+  },
+  {
+   "path": [
+    "Items and Spells"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Major Recombobulator healing increased by 25%.",
+   "h": "8dfcc3974dd2"
+  },
+  {
+   "path": [
+    "Items and Spells"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Minor Recombobulator healing increased by 25%.",
+   "h": "d46bdd05a8af"
+  },
+  {
+   "path": [
+    "Items and Spells"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Orb of Noh’Orahil and Orb of Dar’Orahil healing increased by 25%.",
+   "h": "002999f15a88"
+  },
+  {
+   "path": [
+    "Items and Spells"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Arena Grand Master’s absorb increased by 25%.",
+   "h": "ac67c08e0659"
+  },
+  {
+   "path": [
+    "Items and Spells"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Mark of the Red Flight’s Fire"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Mark of the Red Flight’s Fire damage absorb increased by 25%.",
+   "h": "3042a54cbb8c"
+  },
+  {
+   "path": [
+    "Items and Spells"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "All versions of the Talisman of Arathor and Defiler’s Talisman absorb increased by 25%.",
+   "h": "adbd1aabcffb"
+  },
+  {
+   "path": [
+    "Items and Spells"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Gnomish"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Gnomish Harm Prevention Belt absorb increased by 25%.",
+   "h": "af19c74dfc74"
+  },
+  {
+   "path": [
+    "Items and Spells"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Blazing Emblem’s Fire"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Blazing Emblem’s Fire damage absorb increased by 25%.",
+   "h": "a65f91ded113"
+  },
+  {
+   "path": [
+    "Items and Spells"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Jang’thraze the Protector absorb proc increased by 25%.",
+   "h": "f041b5d8a973"
+  },
+  {
+   "path": [
+    "Items and Spells"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Tea with Sugar healing increased by 25%. Mana increase not increased. Tooltip will be updated at a later date.",
+   "h": "ce5ce51be37d"
+  },
+  {
+   "path": [
+    "Items and Spells"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Crystal Restore healing increased by 25%.",
+   "h": "36b450fc45b5"
+  },
+  {
+   "path": [
+    "Items and Spells"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Night Dragon’s Breath healing increased by 25%.",
+   "h": "7c58d97cf708"
+  },
+  {
+   "path": [
+    "Items and Spells"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Razorlash Root healing increased by 25%. Mana increase not increased. Tooltip will be updated at a later date.",
+   "h": "f2f9998e1040"
+  },
+  {
+   "path": [
+    "Items and Spells"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Restoring Balm healing increased by 25%.",
+   "h": "2f937f5b23a9"
+  },
+  {
+   "path": [
+    "Items and Spells"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Tessa’s Tonic healing increased by 25%. Mana increase not increased. Tooltip will be updated at a later date.",
+   "h": "2520e8aa092a"
+  },
+  {
+   "path": [
+    "Professions"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Craftsman’s Writs are now one-time completion quests (were daily).",
+   "h": "26aa32d89d57"
+  },
+  {
+   "path": [
+    "Professions"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Reputation gains from Craftsman’s Writs are being increased:",
+   "h": "1f2db98aec5c"
+  },
+  {
+   "path": [
+    "Professions"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 175,
+     "old": 75,
+     "unit": "",
+     "old_unit": ""
+    },
+    {
+     "new": 1,
+     "old": 50,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    1,
+    50,
+    75,
+    175
+   ],
+   "text": "Journeyman writs now give 175 reputation (was 75) and up to 1 gold (was 50 silver).",
+   "h": "d59812c08f9e"
+  },
+  {
+   "path": [
+    "Professions"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 225,
+     "old": 125,
+     "unit": "",
+     "old_unit": ""
+    },
+    {
+     "new": 50,
+     "old": 1,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    1,
+    2,
+    20,
+    50,
+    125,
+    225
+   ],
+   "text": "Expert writs now give 225 reputation (was 125) and up to 2 gold 50 silver (was 1 gold). Expert writs now require level 20.",
+   "h": "2c7bee424882"
+  },
+  {
+   "path": [
+    "Professions"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 300,
+     "old": 200,
+     "unit": "",
+     "old_unit": ""
+    },
+    {
+     "new": 6,
+     "old": 2,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    2,
+    6,
+    35,
+    200,
+    300
+   ],
+   "text": "Artisan writs now give 300 reputation (was 200) and up to 6 gold (was 2 gold). Artisan writs now require level 35.",
+   "h": "548677723312"
+  },
+  {
+   "path": [
+    "Professions"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Two new one-time quests are now available from Dokimi and Marcy Baker.",
+   "h": "1653368daf2a"
+  },
+  {
+   "path": [
+    "Professions"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "The destination for Craftsman’s Writs will now be marked on your map even if you do not yet have the requested item.",
+   "h": "41700a2ff337"
+  },
+  {
+   "path": [
+    "Professions"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "fix",
+   "pairs": [],
+   "nums": [],
+   "text": "Fixed a bug that caused the stocking of Wool Cloth, Silk Cloth, Mageweave Cloth, Runecloth, and Golden Power Cores to grant a lower tier turn-in crate than intended.",
+   "h": "15e8e79e55d5"
+  },
+  {
+   "path": [
+    "Professions",
+    "Engineering"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Schematic"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [],
+   "text": "Schematic: Gyrofreeze Ice Reflector can again be purchased from Xizzer Fizzbolt.",
+   "h": "90ef2f196982"
+  },
+  {
+   "path": [
+    "Professions",
+    "Engineering"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Leatherworking"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [],
+   "text": "Leatherworking",
+   "h": "ab3701b6d311"
+  },
+  {
+   "path": [
+    "Professions",
+    "Engineering"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Pattern"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [],
+   "text": "Pattern: Stormshroud Pants can again be purchased from Leonard Porter and Werg Thickblade.",
+   "h": "6f0a228f7db6"
+  },
+  {
+   "path": [
+    "Professions",
+    "Tailoring"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Mooncloth Boots",
+    "Tailoring"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    240
+   ],
+   "text": "Mooncloth Boots is now correctly learned upon completion of the quest “Sacred Cloth”. If you are missing this recipe, you can speak with Meilosh while above 240 Tailoring to learn it again.",
+   "h": "d715c2f9699b"
+  },
+  {
+   "path": [
+    "Quests"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "The document box obtained from the quest “More Valuable Than Gold” now binds on pickup.",
+   "h": "dd868efcf04e"
+  },
+  {
+   "path": [
+    "Quests"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Danitha Morr"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Danitha Morr will now more reliably offer you a replacement Symbol of Life should you misplace it at any point during the “A Lesson in Divinity” paladin questline in Bandarion Keep.",
+   "h": "a37a501abf6d"
+  },
+  {
+   "path": [
+    "Quests"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "no_longer",
+   "pairs": [],
+   "nums": [],
+   "text": "The Moonsilver Blade needed for the paladin quest “Old Fire-Eye” can no longer be sold to vendors. If you have misplaced your Moonsilver Blade, you may speak with Ott in Tarren Mill to purchase a replacement.",
+   "h": "bef4a328f86c"
+  },
+  {
+   "path": [
+    "Races"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Touch of the Grave"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 4,
+     "old": 5,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "nums": [
+    4,
+    5,
+    25
+   ],
+   "text": "Touch of the Grave now does 4% of the Undead’s maximum health as damage (was 5%) and now heals for 25% more (healing unchanged).",
+   "h": "5a829955272d"
+  }
+ ],
+ "new_lines": [
+  "ebd41256584a",
+  "6ecbd273ccef",
+  "a54d7f10dfcb",
+  "fa002a0fbe43",
+  "6d2e7d19fbcf",
+  "d0e4e88d65e8",
+  "26eaf438e1b3",
+  "7c3354130b7b",
+  "ecbce9a93996",
+  "a54d7f10dfcb",
+  "fa002a0fbe43",
+  "6d2e7d19fbcf",
+  "d0e4e88d65e8",
+  "ff25d232f67e",
+  "77217ad8ea4e",
+  "91823f5e38f1",
+  "dd2fa90d063c",
+  "b0001deff794",
+  "4a1cd1897c44",
+  "4ca0d4d31bde",
+  "ddd155c455a5",
+  "3dc15a7fd3e1",
+  "dbc782c4657f",
+  "8dfcc3974dd2",
+  "d46bdd05a8af",
+  "002999f15a88",
+  "ac67c08e0659",
+  "3042a54cbb8c",
+  "adbd1aabcffb",
+  "af19c74dfc74",
+  "a65f91ded113",
+  "f041b5d8a973",
+  "ce5ce51be37d",
+  "36b450fc45b5",
+  "7c58d97cf708",
+  "f2f9998e1040",
+  "2f937f5b23a9",
+  "2520e8aa092a",
+  "d9436efac5af",
+  "26aa32d89d57",
+  "1f2db98aec5c",
+  "d59812c08f9e",
+  "2c7bee424882",
+  "548677723312",
+  "1653368daf2a",
+  "272637efb1da",
+  "7cf82d2937ae",
+  "4c7229a4cea7",
+  "53ece9b1f12c",
+  "41700a2ff337",
+  "15e8e79e55d5",
+  "885cb285c0e2",
+  "90ef2f196982",
+  "ab3701b6d311",
+  "6f0a228f7db6",
+  "d715c2f9699b",
+  "dd868efcf04e",
+  "a37a501abf6d",
+  "bef4a328f86c",
+  "5a829955272d",
+  "90155f01c31f"
+ ],
+ "gone_lines": [],
+ "outdated": [],
+ "to_check": [
+  "classes/hunter/",
+  "classes/warlock/",
+  "guides/best-race/",
+  "guides/builds-hunter/",
+  "guides/changes/",
+  "guides/leveling-hunter/",
+  "guides/leveling-warlock/",
+  "guides/leveling/",
+  "guides/spec-hunter-beast-mastery/",
+  "guides/spec-hunter-marksmanship/",
+  "guides/spec-hunter-survival/",
+  "races/gnome/",
+  "races/undead/"
+ ],
+ "check": [
+  {
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "ability": "Summon Hawk",
+   "kind": "changed",
+   "pairs": [],
+   "h": "6ecbd273ccef",
+   "findings": [
+    {
+     "page": "classes/hunter/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Summon Hawk New"
+    },
+    {
+     "page": "guides/builds-hunter/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Summon Hawk unlocks at level 25 (20 with Legacy points): a hawk attacks your targets for 18 seconds, and two can be acti"
+    },
+    {
+     "page": "guides/leveling-hunter/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Summon Hawk talent"
+    },
+    {
+     "page": "guides/spec-hunter-beast-mastery/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Summon Hawk ×1. Order of points by level"
+    },
+    {
+     "page": "guides/spec-hunter-marksmanship/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Summon Hawk 1"
+    },
+    {
+     "page": "guides/spec-hunter-survival/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Summon Hawk 1"
+    }
+   ],
+   "sources": [
+    "content/class_guides.py:362",
+    "content/class_guides.py:393",
+    "content/class_guides.py:409",
+    "content/spec_builds.py:563",
+    "content/spec_builds.py:564",
+    "content/spec_builds.py:565",
+    "content/talents/hunter.json:253"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "ability": "All Pet Base Health",
+   "kind": "changed",
+   "pairs": [],
+   "h": "fa002a0fbe43",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "ability": "All Pet Health Scaling",
+   "kind": "changed",
+   "pairs": [],
+   "h": "6d2e7d19fbcf",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "hunter"
+   },
+   "ability": "Mend Pet",
+   "kind": "changed",
+   "pairs": [],
+   "h": "26eaf438e1b3",
+   "findings": [
+    {
+     "page": "guides/leveling-hunter/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Mend Pet, Wing Clip Heal the beast, get out of melee"
+    }
+   ],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "warlock"
+   },
+   "ability": "All Pet Base Health",
+   "kind": "changed",
+   "pairs": [],
+   "h": "fa002a0fbe43",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "warlock"
+   },
+   "ability": "All Pet Health Scaling",
+   "kind": "changed",
+   "pairs": [],
+   "h": "6d2e7d19fbcf",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "warlock"
+   },
+   "ability": "Health Funnel",
+   "kind": "changed",
+   "pairs": [],
+   "h": "ff25d232f67e",
+   "findings": [
+    {
+     "page": "guides/leveling-warlock/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Health Funnel Heal the demon"
+    }
+   ],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "The Revelation Enchant",
+   "kind": "no_longer",
+   "pairs": [],
+   "h": "91823f5e38f1",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Healthstone",
+   "kind": "changed",
+   "pairs": [],
+   "h": "b0001deff794",
+   "findings": [
+    {
+     "page": "classes/warlock/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Healthstone and Soulstone"
+    }
+   ],
+   "sources": [
+    "content/class_guides.py:1120",
+    "i18n/en.txt:888"
+   ]
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Lesser Arcanum of Constitution Health",
+   "kind": "changed",
+   "pairs": [],
+   "h": "3dc15a7fd3e1",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Mark of the Red Flight’s Fire",
+   "kind": "changed",
+   "pairs": [],
+   "h": "3042a54cbb8c",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Gnomish",
+   "kind": "changed",
+   "pairs": [],
+   "h": "af19c74dfc74",
+   "findings": [
+    {
+     "page": "races/gnome/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Gnomish"
+    }
+   ],
+   "sources": [
+    "i18n/en.txt:1014"
+   ]
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Blazing Emblem’s Fire",
+   "kind": "changed",
+   "pairs": [],
+   "h": "a65f91ded113",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Mooncloth Boots",
+   "kind": "changed",
+   "pairs": [],
+   "h": "d715c2f9699b",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Danitha Morr",
+   "kind": "changed",
+   "pairs": [],
+   "h": "a37a501abf6d",
+   "findings": [
+    {
+     "page": "guides/changes/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Danitha Morr Bandarion Keep"
+    },
+    {
+     "page": "guides/leveling/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Danitha Morr for Forsaken Paladins, Ursula Deline for Alliance Warlocks, Zevrost for Horde Warlocks"
+    }
+   ],
+   "sources": [
+    "content/guides.py:851",
+    "content/guides.py:852",
+    "content/guides.py:853"
+   ]
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Touch of the Grave",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 4,
+     "old": 5,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "h": "5a829955272d",
+   "findings": [
+    {
+     "page": "guides/best-race/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Touch of the Grave: chance to drain health"
+    },
+    {
+     "page": "races/undead/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Touch of the Grave Chance to drain health on attack"
+    }
+   ],
+   "sources": [
+    "i18n/en.txt:295",
+    "i18n/en.txt:1053"
+   ]
+  }
+ ],
+ "detected_at": "2026-12-09T01:11:50Z"
+}
