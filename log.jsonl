@@ -302,3 +302,4 @@
 {"at": "2026-12-09T21:52:13Z", "event": "new", "key": "eu-639885-21", "sha": "b298794ace861033", "url": "https://eu.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-9-2026/639885/21", "twin_of": "us-2403040-22", "outdated": 4}
 {"at": "2026-12-09T22:01:33Z", "event": "edit", "key": "art-24315281", "sha": "4049a9b375133cae", "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-9-2026", "twin_of": null, "outdated": 4}
 {"at": "2026-12-09T23:10:58Z", "event": "edit", "key": "art-24320506", "sha": "2234e558df9f1244", "url": "https://worldofwarcraft.blizzard.com/en-us/news/24320506/world-of-warcraft-forever-raids-now-live", "twin_of": null, "outdated": 0}
+{"at": "2026-12-10T04:01:41Z", "event": "edit", "key": "art-24315281", "sha": "5a8fd6ea0bb2f1e1", "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-9-2026", "twin_of": null, "outdated": 0}
