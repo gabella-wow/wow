@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-10T17:21:01Z",
+ "last_run": "2026-12-10T17:31:00Z",
  "posts": {
   "art-24301455": {
    "checked": "2026-10-29T20:21:03Z",
@@ -904,6 +904,16 @@
    "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315648/watch-the-wow-forever-short-story-the-road-to-eternity",
    "version": null
   },
+  "art-24315649": {
+   "checked": "2026-12-10T17:31:00Z",
+   "lines": [],
+   "seen": "2026-12-10T17:31:00Z",
+   "sha": "ec297e93023619038c2ab1f15271a505f37d4d74f32be49c3d7c785d4f0540e1",
+   "title": "Watch the WoW: Forever Podcast – Design Philosophy and More",
+   "updated_at": null,
+   "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315649/watch-the-wow-forever-podcast-design-philosophy-and-more",
+   "version": null
+  },
   "art-24315819": {
    "checked": "2026-11-18T21:41:04Z",
    "lines": [],
@@ -1293,7 +1303,7 @@
    "version": 1
   },
   "eu-631316-1": {
-   "checked": "2026-12-10T17:21:01Z",
+   "checked": "2026-12-10T17:31:00Z",
    "lines": [
     "b980faad67e4",
     "551f003b8fd3",
@@ -1431,7 +1441,7 @@
    "version": 5
   },
   "eu-631316-10": {
-   "checked": "2026-12-10T17:21:01Z",
+   "checked": "2026-12-10T17:31:00Z",
    "lines": [
     "65ad0c5dbf28",
     "ce9a126c7693",
@@ -1449,7 +1459,7 @@
    "version": 1
   },
   "eu-631316-4": {
-   "checked": "2026-12-10T17:21:01Z",
+   "checked": "2026-12-10T17:31:00Z",
    "lines": [
     "a9f91ef9a1d3",
     "3f0687de02e8",
@@ -1604,7 +1614,7 @@
    "version": 3
   },
   "eu-631316-5": {
-   "checked": "2026-12-10T17:21:01Z",
+   "checked": "2026-12-10T17:31:00Z",
    "lines": [
     "862affbc3ad5",
     "3e1771b3fd67",
@@ -1742,7 +1752,7 @@
    "version": 1
   },
   "eu-631316-6": {
-   "checked": "2026-12-10T17:21:01Z",
+   "checked": "2026-12-10T17:31:00Z",
    "lines": [
     "ba02c8dc2b40",
     "cdd748e437cc",
@@ -1980,7 +1990,7 @@
    "version": 2
   },
   "eu-631316-7": {
-   "checked": "2026-12-10T17:21:01Z",
+   "checked": "2026-12-10T17:31:00Z",
    "lines": [
     "c2f53382556d",
     "157b13cf95b2",
@@ -2008,7 +2018,7 @@
    "version": 4
   },
   "eu-631316-8": {
-   "checked": "2026-12-10T17:21:01Z",
+   "checked": "2026-12-10T17:31:00Z",
    "lines": [
     "180749eee47d",
     "57c724e3010c",
@@ -2025,7 +2035,7 @@
    "version": 2
   },
   "eu-631316-9": {
-   "checked": "2026-12-10T17:21:01Z",
+   "checked": "2026-12-10T17:31:00Z",
    "lines": [
     "eabd14472cc2",
     "e75ab1fa1bb9",
@@ -4249,7 +4259,7 @@
    "version": 3
   },
   "us-2360696-1": {
-   "checked": "2026-12-10T17:21:01Z",
+   "checked": "2026-12-10T17:31:00Z",
    "lines": [
     "b980faad67e4",
     "551f003b8fd3",
@@ -4387,7 +4397,7 @@
    "version": 5
   },
   "us-2360696-10": {
-   "checked": "2026-12-10T17:21:01Z",
+   "checked": "2026-12-10T17:31:00Z",
    "lines": [
     "65ad0c5dbf28",
     "ce9a126c7693",
@@ -4405,7 +4415,7 @@
    "version": 1
   },
   "us-2360696-4": {
-   "checked": "2026-12-10T17:21:01Z",
+   "checked": "2026-12-10T17:31:00Z",
    "lines": [
     "a9f91ef9a1d3",
     "3f0687de02e8",
@@ -4560,7 +4570,7 @@
    "version": 4
   },
   "us-2360696-5": {
-   "checked": "2026-12-10T17:21:01Z",
+   "checked": "2026-12-10T17:31:00Z",
    "lines": [
     "862affbc3ad5",
     "3e1771b3fd67",
@@ -4698,7 +4708,7 @@
    "version": 1
   },
   "us-2360696-6": {
-   "checked": "2026-12-10T17:21:01Z",
+   "checked": "2026-12-10T17:31:00Z",
    "lines": [
     "ba02c8dc2b40",
     "cdd748e437cc",
@@ -4936,7 +4946,7 @@
    "version": 2
   },
   "us-2360696-7": {
-   "checked": "2026-12-10T17:21:01Z",
+   "checked": "2026-12-10T17:31:00Z",
    "lines": [
     "c2f53382556d",
     "157b13cf95b2",
@@ -4964,7 +4974,7 @@
    "version": 4
   },
   "us-2360696-8": {
-   "checked": "2026-12-10T17:21:01Z",
+   "checked": "2026-12-10T17:31:00Z",
    "lines": [
     "180749eee47d",
     "57c724e3010c",
@@ -4981,7 +4991,7 @@
    "version": 2
   },
   "us-2360696-9": {
-   "checked": "2026-12-10T17:21:01Z",
+   "checked": "2026-12-10T17:31:00Z",
    "lines": [
     "eabd14472cc2",
     "e75ab1fa1bb9",
@@ -7324,7 +7334,7 @@
    "version": 1
   },
   "us-2438971-1": {
-   "checked": "2026-12-10T17:21:01Z",
+   "checked": "2026-12-10T17:31:00Z",
    "lines": [
     "ced87bbd6adb",
     "4194029238d5",
@@ -7397,6 +7407,7 @@
   "art-24315643": "43803f81",
   "art-24315647": "b463e20d",
   "art-24315648": "8a62b673",
+  "art-24315649": "ec297e93",
   "art-24315820": "93eb6a45",
   "art-24315821": "1e888382",
   "art-24316094": "8e0d688b",
@@ -7512,6 +7523,10 @@
    "fails": 0,
    "ok": "2026-12-10T13:11:00Z"
   },
+  "articles:24315649": {
+   "fails": 0,
+   "ok": "2026-12-10T17:31:00Z"
+  },
   "articles:24315819": {
    "fails": 0,
    "ok": "2026-11-18T21:41:04Z"
@@ -7580,31 +7595,31 @@
    "err": "TimeoutError: The read operation timed out",
    "err_at": "2026-12-08T19:11:24Z",
    "fails": 0,
-   "ok": "2026-12-10T17:21:00Z"
+   "ok": "2026-12-10T17:31:00Z"
   },
   "eu:c/wow-forever-beta-discussion/362": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-10T07:40:59Z",
    "fails": 0,
-   "ok": "2026-12-10T17:20:57Z"
+   "ok": "2026-12-10T17:30:56Z"
   },
   "eu:c/wow-forever-beta-discussion/362/new": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-07T09:11:02Z",
    "fails": 0,
-   "ok": "2026-12-10T17:20:58Z"
+   "ok": "2026-12-10T17:30:57Z"
   },
   "eu:c/wow-forever/359": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-07T11:11:04Z",
    "fails": 0,
-   "ok": "2026-12-10T17:20:55Z"
+   "ok": "2026-12-10T17:30:53Z"
   },
   "eu:c/wow-forever/359/new": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-10T07:40:56Z",
    "fails": 0,
-   "ok": "2026-12-10T17:20:56Z"
+   "ok": "2026-12-10T17:30:54Z"
   },
   "eu:t/628701": {
    "fails": 0,
@@ -7662,7 +7677,7 @@
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-10T07:01:06Z",
    "fails": 0,
-   "ok": "2026-12-10T17:20:59Z"
+   "ok": "2026-12-10T17:30:59Z"
   },
   "eu:t/631603": {
    "fails": 0,
@@ -9600,25 +9615,25 @@
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-09T08:41:04Z",
    "fails": 0,
-   "ok": "2026-12-10T17:20:50Z"
+   "ok": "2026-12-10T17:30:49Z"
   },
   "us:c/wow-forever-beta-discussion/349/new": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-08T11:20:56Z",
    "fails": 0,
-   "ok": "2026-12-10T17:20:51Z"
+   "ok": "2026-12-10T17:30:50Z"
   },
   "us:c/wow-forever/346": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-09T08:41:00Z",
    "fails": 0,
-   "ok": "2026-12-10T17:20:48Z"
+   "ok": "2026-12-10T17:30:48Z"
   },
   "us:c/wow-forever/346/new": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-09T08:41:02Z",
    "fails": 0,
-   "ok": "2026-12-10T17:20:49Z"
+   "ok": "2026-12-10T17:30:49Z"
   },
   "us:t/2352595": {
    "fails": 0,
@@ -9684,7 +9699,7 @@
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-02T09:21:03Z",
    "fails": 0,
-   "ok": "2026-12-10T17:20:52Z"
+   "ok": "2026-12-10T17:30:50Z"
   },
   "us:t/2361993": {
    "fails": 0,
@@ -9754,7 +9769,7 @@
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-02T10:00:56Z",
    "fails": 0,
-   "ok": "2026-12-10T17:20:52Z"
+   "ok": "2026-12-10T17:30:51Z"
   },
   "us:t/2381433": {
    "fails": 0,
@@ -11052,11 +11067,11 @@
   },
   "us:t/2438971": {
    "fails": 0,
-   "ok": "2026-12-10T17:20:53Z"
+   "ok": "2026-12-10T17:30:52Z"
   },
   "us:t/2438971/posts": {
    "fails": 0,
-   "ok": "2026-12-10T17:20:54Z"
+   "ok": "2026-12-10T17:30:52Z"
   },
   "us:t/2439601": {
    "fails": 0,
@@ -11747,7 +11762,7 @@
   "us-2437810": "2026-12-03T19:08:04.207Z|9",
   "us-2438171": "2026-12-04T05:40:47.271Z|43",
   "us-2438969": "2026-12-09T00:09:09.025Z|60",
-  "us-2438971": "2026-12-10T17:18:42.576Z|1677",
+  "us-2438971": "2026-12-10T17:26:32.170Z|1679",
   "us-2439601": "2026-12-07T09:56:39.389Z|12",
   "us-2440192": "2026-12-05T17:57:00.458Z|17",
   "us-2440370": "2026-12-06T21:00:44.948Z|94",
