@@ -1,0 +1,1992 @@
+{
+ "event": "new",
+ "key": "us-2446356-1",
+ "source": "forum",
+ "region": "us",
+ "topic": 2446356,
+ "post": 1,
+ "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-adjustments-%E2%80%93-december-10/2446356/1",
+ "title": "WoW Forever Raid Adjustments – December 10",
+ "author": "Kaivax",
+ "role": "Community Manager",
+ "created_at": "2026-12-10T23:20:04.173Z",
+ "updated_at": "2026-12-10T23:20:46.997Z",
+ "version": 1,
+ "category": 347,
+ "beta": false,
+ "sha": "7f95cfd77483b365ebaffa73f141d15a4a8c0154b481d6ee56313f112b1aed65",
+ "twin_of": null,
+ "also": [],
+ "short_news": {
+  "date": "2026-12-10",
+  "at": "2026-12-10T23:20:04Z",
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-adjustments-%E2%80%93-december-10/2446356/1",
+  "title_en": "WoW Forever Raid Adjustments – December 10",
+  "kind": "post",
+  "beta": false
+ },
+ "changes": [
+  {
+   "path": [],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "All enemies’ melee damage reduced by 25%.",
+   "h": "dc5e30c53a8d"
+  },
+  {
+   "path": [],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Deepfrost Webspinner’s Poison Spray"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    12
+   ],
+   "text": "Deepfrost Webspinner’s Poison Spray damage reduced by 12%.",
+   "h": "cc37ef4d5ea3"
+  },
+  {
+   "path": [],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Charge"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Deepfrost Matriarch’s Poison Charge periodic damage now ticks less frequently.",
+   "h": "c1956fdeec7a"
+  },
+  {
+   "path": [],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Deepscar Wendigo’s Frost Breath"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Deepscar Wendigo’s Frost Breath damage reduced by 10%.",
+   "h": "88dc94300576"
+  },
+  {
+   "path": [],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Deepscar Brute’s War Stomp",
+    "Execute",
+    "Cleave"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 3,
+     "old": 5,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    3,
+    5,
+    30,
+    40
+   ],
+   "text": "Deepscar Brute’s War Stomp damage reduced by 30%, Cleave damage reduced by 40%, Cleave now chains to 3 targets (was 5), and Execute damage reduced by 30%.",
+   "h": "7ed151585808"
+  },
+  {
+   "path": [],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Deepscar Hunter's Rend Flesh"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Deepscar Hunter's Rend Flesh damage reduced by 10%.",
+   "h": "57d2fda9ab5d"
+  },
+  {
+   "path": [
+    "Chillhowl"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Health"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Health reduced by 20%.",
+   "h": "2c926f841433"
+  },
+  {
+   "path": [
+    "Chillhowl"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Blizzard"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Blizzard damage reduced by 10%.",
+   "h": "0c4c882b53ac"
+  },
+  {
+   "path": [
+    "Chillhowl"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "fix",
+   "pairs": [],
+   "nums": [],
+   "text": "Fixed an issue that was causing Stalagmite Upheaval hitting a player twice from a single cast.",
+   "h": "34f68eaf4e5d"
+  },
+  {
+   "path": [
+    "Khalith the Dreadspinner"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Broodweaver Arrax health reduced by 10%.",
+   "h": "33628594fa6a"
+  },
+  {
+   "path": [
+    "Khalith the Dreadspinner"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Khalith the Dreadspinner health reduced by 10%.",
+   "h": "8b304bea6577"
+  },
+  {
+   "path": [
+    "Khalith the Dreadspinner"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Ruinous Blight initial hit damage reduced by 10%. Damage over time remains unchanged.",
+   "h": "4ebcef84fd4b"
+  },
+  {
+   "path": [
+    "Amethrax"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Geode Pulse"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Geode Pulse damage reduced by 10%.",
+   "h": "f73316549b20"
+  },
+  {
+   "path": [
+    "Elder Tangleclaw"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "All four totems (Earth, Fire, Wind, Water) health reduced by 20%.",
+   "h": "51262856ad81"
+  },
+  {
+   "path": [
+    "Elder Tangleclaw"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Elder Tangleclaw health reduced by 20%.",
+   "h": "4b187957a8df"
+  },
+  {
+   "path": [
+    "Elder Tangleclaw"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Crushing Waters health reduced by 20%.",
+   "h": "49296a93e283"
+  },
+  {
+   "path": [
+    "Well of Sorrow"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Health"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Health reduced by 20%.",
+   "h": "2c926f841433"
+  },
+  {
+   "path": [
+    "Well of Sorrow"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Power Overwhelming"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Power Overwhelming damage reduced by 20% per stack.",
+   "h": "1109b887c3bf"
+  },
+  {
+   "path": [
+    "Well of Sorrow"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Corrupted Tears health reduced by 20%.",
+   "h": "ccfc4058c46e"
+  },
+  {
+   "path": [
+    "Hyjal Summit"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "All enemies’ melee damage reduced by 25%.",
+   "h": "dc5e30c53a8d"
+  },
+  {
+   "path": [
+    "Hyjal Summit"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Snow Giant Frostbolt Volley"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 10,
+     "old": 15,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    10,
+    15,
+    20
+   ],
+   "text": "Snow Giant Frostbolt Volley now impacts 10 targets (was 15) and damage increased by 20%.",
+   "h": "7175ea975880"
+  },
+  {
+   "path": [
+    "Hyjal Summit"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Frostbolt"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [],
+   "text": "Snow Giant Frostbolt Volley casts less frequently.",
+   "h": "cc8192c1b302"
+  },
+  {
+   "path": [
+    "Hyjal Summit"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Snow Giant Frost Nova"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    50
+   ],
+   "text": "Snow Giant Frost Nova damage reduced by 50%.",
+   "h": "6cc6b059a955"
+  },
+  {
+   "path": [
+    "Hyjal Summit",
+    "Bandalar"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Bandalar health reduced by 20%.",
+   "h": "5d983d5eb60b"
+  },
+  {
+   "path": [
+    "Hyjal Summit",
+    "Bandalar"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Treants’ health reduced by 20%.",
+   "h": "a445840972e5"
+  },
+  {
+   "path": [
+    "Hyjal Summit",
+    "Bandalar"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Thorns"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    15
+   ],
+   "text": "Thorns aura damage reduced by 15%.",
+   "h": "85d3d38a7828"
+  },
+  {
+   "path": [
+    "Hyjal Summit",
+    "Time-Lost Battalion"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Chaotic Attack"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Chaotic Attack damage reduced by 10%.",
+   "h": "b55feb326811"
+  },
+  {
+   "path": [
+    "Hyjal Summit",
+    "Time-Lost Battalion"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Phasic Rend"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Phasic Rend damage reduced by 10%.",
+   "h": "7a978421ac5d"
+  },
+  {
+   "path": [
+    "Hyjal Summit",
+    "Old Gloomlurker"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Mist-Forgotten Horrors health reduced by 25%.",
+   "h": "8537a1d0cbea"
+  },
+  {
+   "path": [
+    "Hyjal Summit",
+    "Old Gloomlurker"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Gruesome Wail"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Gruesome Wail damage reduced by 10%.",
+   "h": "f39078fdbaf5"
+  },
+  {
+   "path": [
+    "Hyjal Summit",
+    "Elder Minderel"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Ala'ro's health reduced by 10%.",
+   "h": "603c8169209c"
+  },
+  {
+   "path": [
+    "Hyjal Summit",
+    "Elder Minderel"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Elder Minderel's health reduced by 10%.",
+   "h": "eba74cf47160"
+  },
+  {
+   "path": [
+    "Hyjal Summit",
+    "Elder Minderel"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Moonfire"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Moonfire direct damage reduced by 10%.",
+   "h": "a91a530186af"
+  },
+  {
+   "path": [
+    "Hyjal Summit",
+    "Elder Minderel"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Moonfire"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Moonfire periodic damage reduced by 10%.",
+   "h": "3282b06489d4"
+  },
+  {
+   "path": [
+    "Hyjal Summit",
+    "Ancient of Decay"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Health"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Health reduced by 20%.",
+   "h": "2c926f841433"
+  },
+  {
+   "path": [
+    "Hyjal Summit",
+    "Ancient of Decay"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Mycosis"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Mycosis damage reduced by 20%.",
+   "h": "591d4c57c384"
+  },
+  {
+   "path": [
+    "Hyjal Summit",
+    "Gharalis"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10,
+    20
+   ],
+   "text": "Boiling Scream initial damage reduced by 10% and periodic damage reduced by 20%.",
+   "h": "943168cf2133"
+  },
+  {
+   "path": [
+    "Hyjal Summit",
+    "Anara Chillwind"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Health"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Health reduced by 20%.",
+   "h": "2c926f841433"
+  },
+  {
+   "path": [
+    "Hyjal Summit",
+    "The Wild King"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Dreamfall"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Dreamfall damage reduced by 10%.",
+   "h": "91b0c5a42f2b"
+  },
+  {
+   "path": [
+    "Hyjal Summit",
+    "The Wild King"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "fix",
+   "pairs": [],
+   "nums": [],
+   "text": "Fixed an issue that sometimes prevented the Wild King from casting Dreamfall or Convoke the Spirits.",
+   "h": "094dbf570bf3"
+  },
+  {
+   "path": [
+    "Hyjal Summit"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Hyjal Summit"
+   ],
+   "kind": "fix",
+   "pairs": [],
+   "nums": [],
+   "text": "We have a known issue affecting those who complete Hyjal Summit. The quest “The Wild King Must Die” is currently offering no rewards. We will get this bug fixed as quickly as possible next week. For players who complete the quest before it’s fixed, we’ll grant the rewards in a subsequent hotfix.",
+   "h": "9dfe7563d2ac"
+  }
+ ],
+ "new_lines": [
+  "dc5e30c53a8d",
+  "cc37ef4d5ea3",
+  "c1956fdeec7a",
+  "88dc94300576",
+  "7ed151585808",
+  "57d2fda9ab5d",
+  "2c926f841433",
+  "0c4c882b53ac",
+  "34f68eaf4e5d",
+  "33628594fa6a",
+  "8b304bea6577",
+  "4ebcef84fd4b",
+  "f73316549b20",
+  "51262856ad81",
+  "4b187957a8df",
+  "49296a93e283",
+  "2c926f841433",
+  "1109b887c3bf",
+  "ccfc4058c46e",
+  "dc5e30c53a8d",
+  "7175ea975880",
+  "cc8192c1b302",
+  "6cc6b059a955",
+  "5d983d5eb60b",
+  "a445840972e5",
+  "85d3d38a7828",
+  "b55feb326811",
+  "7a978421ac5d",
+  "8537a1d0cbea",
+  "f39078fdbaf5",
+  "603c8169209c",
+  "eba74cf47160",
+  "a91a530186af",
+  "3282b06489d4",
+  "2c926f841433",
+  "591d4c57c384",
+  "943168cf2133",
+  "2c926f841433",
+  "91b0c5a42f2b",
+  "094dbf570bf3",
+  "9dfe7563d2ac",
+  "d1e2fe2ab2b0",
+  "4ddb84f830af",
+  "1737a60da702"
+ ],
+ "gone_lines": [],
+ "outdated": [],
+ "to_check": [
+  "assets/hero/en.json",
+  "classes/druid/",
+  "classes/hunter/",
+  "classes/mage/",
+  "classes/paladin/",
+  "classes/priest/",
+  "classes/rogue/",
+  "classes/shaman/",
+  "classes/warlock/",
+  "classes/warrior/",
+  "guides/addons/",
+  "guides/builds-druid/",
+  "guides/builds-mage/",
+  "guides/builds-warrior/",
+  "guides/changes/",
+  "guides/dungeons/",
+  "guides/dungeons/alcaz-prison/",
+  "guides/dungeons/blackfathom-deeps/",
+  "guides/dungeons/blackmaw-hold/",
+  "guides/dungeons/excavation-site-wetlands/",
+  "guides/dungeons/hall-of-thanes/",
+  "guides/dungeons/ragefire-chasm/",
+  "guides/dungeons/ruins-of-lordaeron/",
+  "guides/dungeons/shadowfang-keep/",
+  "guides/dungeons/the-deadmines/",
+  "guides/dungeons/the-stockade/",
+  "guides/dungeons/wailing-caverns/",
+  "guides/faq/",
+  "guides/launch-checklist/",
+  "guides/launch-day/",
+  "guides/legacy/",
+  "guides/leveling-druid/",
+  "guides/leveling-hunter/",
+  "guides/leveling-mage/",
+  "guides/leveling-rogue/",
+  "guides/leveling-warlock/",
+  "guides/leveling-warrior/",
+  "guides/leveling/",
+  "guides/name-reservation/",
+  "guides/professions/",
+  "guides/pvp/",
+  "guides/raids/",
+  "guides/server-status/",
+  "guides/spec-druid-balance/",
+  "guides/spec-druid-restoration/",
+  "guides/spec-mage-arcane/",
+  "guides/spec-mage-fire/",
+  "guides/spec-mage-frost/",
+  "guides/spec-warrior-fury/",
+  "guides/spec-warrior-protection/",
+  "guides/tier-list/",
+  "guides/transport/",
+  "privacy/",
+  "races/dwarf/",
+  "races/gnome/",
+  "races/human/",
+  "races/night-elf/",
+  "races/orc/",
+  "races/skyborne-alliance/",
+  "races/skyborne-horde/",
+  "races/tauren/",
+  "races/troll/",
+  "races/undead/",
+  "tools/"
+ ],
+ "check": [
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Deepfrost Webspinner’s Poison Spray",
+   "kind": "changed",
+   "pairs": [],
+   "h": "cc37ef4d5ea3",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Charge",
+   "kind": "changed",
+   "pairs": [],
+   "h": "c1956fdeec7a",
+   "findings": [
+    {
+     "page": "classes/warrior/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Charge without a stance change"
+    },
+    {
+     "page": "guides/builds-warrior/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Charge works in Defensive Stance, so you keep your Rage between pulls"
+    },
+    {
+     "page": "guides/dungeons/alcaz-prison/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Charge at players more than 8 yards away"
+    },
+    {
+     "page": "guides/leveling-hunter/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Charge builds threat quickly)"
+    },
+    {
+     "page": "guides/leveling-warrior/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Charge, Rend Open a fight with Rage, and a bleed"
+    },
+    {
+     "page": "guides/spec-warrior-protection/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Charge works in Defensive Stance, so you keep your Rage between pulls"
+    }
+   ],
+   "sources": [
+    "content/spec_builds.py:262",
+    "content/class_guides.py:413",
+    "content/dungeon_pages.py:1456",
+    "content/dungeon_pages.py:1457",
+    "content/dungeon_pages.py:1458",
+    "i18n/en.txt:602"
+   ]
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Deepscar Wendigo’s Frost Breath",
+   "kind": "changed",
+   "pairs": [],
+   "h": "88dc94300576",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Deepscar Brute’s War Stomp",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 3,
+     "old": 5,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "7ed151585808",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Deepscar Hunter's Rend Flesh",
+   "kind": "changed",
+   "pairs": [],
+   "h": "57d2fda9ab5d",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Health",
+   "kind": "changed",
+   "pairs": [],
+   "h": "2c926f841433",
+   "findings": [
+    {
+     "page": "guides/leveling-warlock/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Health into mana"
+    },
+    {
+     "page": "races/skyborne-alliance/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Health and mana regeneration +50% for 15 sec"
+    },
+    {
+     "page": "races/troll/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Health regenerates in combat too"
+    }
+   ],
+   "sources": [
+    "i18n/en.txt:272",
+    "i18n/en.txt:315",
+    "i18n/en.txt:1194"
+   ]
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Blizzard",
+   "kind": "changed",
+   "pairs": [],
+   "h": "0c4c882b53ac",
+   "findings": [
+    {
+     "page": "assets/hero/en.json",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard has not announced the Forever reset time"
+    },
+    {
+     "page": "classes/druid/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard may still change the numbers before release"
+    },
+    {
+     "page": "classes/hunter/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard may still change the numbers before release"
+    },
+    {
+     "page": "classes/mage/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard may still change the numbers before release"
+    },
+    {
+     "page": "classes/paladin/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard may still change the numbers before release"
+    },
+    {
+     "page": "classes/priest/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard may still change the numbers before release"
+    },
+    {
+     "page": "classes/rogue/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard may still change the numbers before release"
+    },
+    {
+     "page": "classes/shaman/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard may still change the numbers before release"
+    },
+    {
+     "page": "classes/warlock/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard may still change the numbers before release"
+    },
+    {
+     "page": "classes/warrior/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard may still change the numbers before release"
+    },
+    {
+     "page": "guides/addons/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard, it is the Mainline architecture and nearly the entire API of version 12.1.5, with the same restrictions as i"
+    },
+    {
+     "page": "guides/builds-mage/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard"
+    },
+    {
+     "page": "guides/builds-warrior/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard removed it from Fury on Oct 2, and it is missing from the Icy Veins and Wowhead calculators too"
+    },
+    {
+     "page": "guides/changes/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard hotfixes from Nov 5 to Nov 25 by topic"
+    },
+    {
+     "page": "guides/dungeons/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard has not published hard level limits"
+    },
+    {
+     "page": "guides/dungeons/alcaz-prison/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard hotfix of Nov 9, Zarla Ober now drops loot"
+    },
+    {
+     "page": "guides/dungeons/blackfathom-deeps/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard has not published a range"
+    },
+    {
+     "page": "guides/dungeons/blackmaw-hold/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard raid overview"
+    },
+    {
+     "page": "guides/dungeons/excavation-site-wetlands/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard 26–31 (beta notes, Oct 1)"
+    },
+    {
+     "page": "guides/dungeons/hall-of-thanes/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard has not published a range"
+    },
+    {
+     "page": "guides/dungeons/ragefire-chasm/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard has not published a range"
+    },
+    {
+     "page": "guides/dungeons/ruins-of-lordaeron/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard has not published a range"
+    },
+    {
+     "page": "guides/dungeons/shadowfang-keep/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard has not published a range"
+    },
+    {
+     "page": "guides/dungeons/the-deadmines/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard has not published a range"
+    },
+    {
+     "page": "guides/dungeons/the-stockade/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard has not published a range"
+    },
+    {
+     "page": "guides/dungeons/wailing-caverns/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard has not published a range"
+    },
+    {
+     "page": "guides/faq/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard added RP-PvP for launch on Oct 22, and you could pick it as early as name reservation"
+    },
+    {
+     "page": "guides/launch-checklist/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard has not named the release folder"
+    },
+    {
+     "page": "guides/launch-day/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard reports outages"
+    },
+    {
+     "page": "guides/legacy/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard"
+    },
+    {
+     "page": "guides/leveling-mage/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard, Mana Shield, a teleport to a capital city Retreat, mana, area damage"
+    },
+    {
+     "page": "guides/leveling-rogue/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard has not confirmed either version"
+    },
+    {
+     "page": "guides/leveling/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard may shift levels by release"
+    },
+    {
+     "page": "guides/name-reservation/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard"
+    },
+    {
+     "page": "guides/professions/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard hotfixes: since Nov 6 the Tanning Rack requires skill 125 (was 140), since Nov 10 the Coarse Grinding Stone g"
+    },
+    {
+     "page": "guides/pvp/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard has officially announced: rewards for ranks 1–14, Honor gear sets, the new Darkspear Islands battleground"
+    },
+    {
+     "page": "guides/raids/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard has not announced the opening hour"
+    },
+    {
+     "page": "guides/server-status/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard has said about them"
+    },
+    {
+     "page": "guides/spec-mage-arcane/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard and Arcane Explosion easily pull threat off the tank: start after them"
+    },
+    {
+     "page": "guides/spec-mage-fire/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard and Arcane Explosion easily pull threat off the tank: start after them"
+    },
+    {
+     "page": "guides/spec-mage-frost/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard and Arcane Explosion easily pull threat off the tank: start after them"
+    },
+    {
+     "page": "guides/spec-warrior-fury/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard removed it from Fury on Oct 2, and it is missing from the Icy Veins and Wowhead calculators too"
+    },
+    {
+     "page": "guides/tier-list/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard hotfixes, Nov 10–25. Paladin: Exorcism can crit, Oath of Light lasts 60 minutes"
+    },
+    {
+     "page": "guides/transport/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard nor the big guide sites have published a Forever list, so below are the Classic points in the leveling zones,"
+    },
+    {
+     "page": "privacy/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard · Telegram · Resend · Cloudflare Turnstile"
+    },
+    {
+     "page": "races/dwarf/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard may still change the numbers before release"
+    },
+    {
+     "page": "races/gnome/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard may still change the numbers before release"
+    },
+    {
+     "page": "races/human/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard may still change the numbers before release"
+    },
+    {
+     "page": "races/night-elf/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard may still change the numbers before release"
+    },
+    {
+     "page": "races/orc/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard may still change the numbers before release"
+    },
+    {
+     "page": "races/skyborne-alliance/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard may still change the numbers before release"
+    },
+    {
+     "page": "races/skyborne-horde/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard may still change the numbers before release"
+    },
+    {
+     "page": "races/tauren/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard may still change the numbers before release"
+    },
+    {
+     "page": "races/troll/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard may still change the numbers before release"
+    },
+    {
+     "page": "races/undead/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard may still change the numbers before release"
+    },
+    {
+     "page": "tools/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard: rulesets instead of realms, Blizzard forums: stress test regions, Warcraft Tavern: VPN in the beta, Xbox Pla"
+    }
+   ],
+   "sources": [
+    "content/spec_builds.py:63",
+    "content/spec_builds.py:327",
+    "content/spec_builds.py:328",
+    "content/spec_builds.py:329",
+    "content/spec_builds.py:377",
+    "content/spec_builds.py:506",
+    "content/class_guides.py:23",
+    "content/class_guides.py:632",
+    "content/class_guides.py:977",
+    "content/class_guides.py:992",
+    "content/dungeon_pages.py:48",
+    "content/dungeon_pages.py:49",
+    "content/dungeon_pages.py:50",
+    "content/dungeon_pages.py:51",
+    "content/dungeon_pages.py:52",
+    "content/dungeon_pages.py:53",
+    "content/dungeon_pages.py:92",
+    "content/dungeon_pages.py:93",
+    "content/dungeon_pages.py:94",
+    "content/dungeon_pages.py:227",
+    "content/dungeon_pages.py:228",
+    "content/dungeon_pages.py:229",
+    "content/dungeon_pages.py:371",
+    "content/dungeon_pages.py:373",
+    "content/dungeon_pages.py:389",
+    "content/dungeon_pages.py:390",
+    "content/dungeon_pages.py:391",
+    "content/dungeon_pages.py:511",
+    "content/dungeon_pages.py:512",
+    "content/dungeon_pages.py:513",
+    "content/dungeon_pages.py:675",
+    "content/dungeon_pages.py:676",
+    "content/dungeon_pages.py:677",
+    "content/dungeon_pages.py:837",
+    "content/dungeon_pages.py:838",
+    "content/dungeon_pages.py:839",
+    "content/dungeon_pages.py:988",
+    "content/dungeon_pages.py:989",
+    "content/dungeon_pages.py:990",
+    "content/dungeon_pages.py:1162",
+    "content/dungeon_pages.py:1163",
+    "content/dungeon_pages.py:1164",
+    "content/dungeon_pages.py:1394",
+    "content/dungeon_pages.py:1395",
+    "content/dungeon_pages.py:1396",
+    "content/dungeon_pages.py:1427",
+    "content/dungeon_pages.py:1428",
+    "content/dungeon_pages.py:1429",
+    "content/dungeon_pages.py:1430",
+    "content/dungeon_pages.py:1431",
+    "content/dungeon_pages.py:1432",
+    "content/dungeon_pages.py:1472",
+    "content/dungeon_pages.py:1473",
+    "content/dungeon_pages.py:1474",
+    "content/dungeon_pages.py:1478",
+    "content/dungeon_pages.py:1479",
+    "content/dungeon_pages.py:1480",
+    "content/dungeon_pages.py:1481",
+    "content/dungeon_pages.py:1482",
+    "content/dungeon_pages.py:1483",
+    "content/dungeon_pages.py:1601",
+    "content/dungeon_pages.py:1602",
+    "content/dungeon_pages.py:1603",
+    "content/hero.py:107",
+    "content/hero.py:168",
+    "content/hero.py:170",
+    "content/hero.py:171",
+    "content/guides.py:31",
+    "content/guides.py:34",
+    "content/guides.py:183",
+    "content/guides.py:185",
+    "content/guides.py:357",
+    "content/guides.py:487",
+    "content/guides.py:488",
+    "content/guides.py:490",
+    "content/guides.py:491",
+    "content/guides.py:492",
+    "content/guides.py:493",
+    "content/guides.py:494",
+    "content/guides.py:495",
+    "content/guides.py:496",
+    "content/guides.py:497",
+    "content/guides.py:498",
+    "content/guides.py:499",
+    "content/guides.py:500",
+    "content/guides.py:501",
+    "content/guides.py:579",
+    "content/guides.py:580",
+    "content/guides.py:779",
+    "content/guides.py:780",
+    "content/guides.py:781",
+    "content/guides.py:871",
+    "content/guides.py:872",
+    "content/guides.py:873",
+    "content/guides.py:1128",
+    "content/guides.py:1130",
+    "content/guides.py:1270",
+    "content/guides.py:1271",
+    "content/guides.py:1272",
+    "content/guides.py:1288",
+    "content/guides.py:1345",
+    "content/guides.py:1346",
+    "content/guides.py:1347",
+    "content/guides.py:1353",
+    "content/guides.py:1354",
+    "content/guides.py:1355",
+    "content/guides.py:1369",
+    "content/guides.py:1370",
+    "content/guides.py:1371",
+    "content/guides.py:1377",
+    "content/guides.py:1379",
+    "content/guides.py:1384",
+    "content/guides.py:1404",
+    "content/guides.py:1405",
+    "content/guides.py:1406",
+    "content/guides.py:1417",
+    "content/guides.py:1418",
+    "content/guides.py:1419",
+    "content/guides.py:1457",
+    "content/guides.py:1458",
+    "content/guides.py:1459",
+    "content/guides.py:1460",
+    "content/guides.py:1461",
+    "content/guides.py:1462",
+    "content/guides.py:1585",
+    "content/guides.py:1626",
+    "content/guides.py:1962",
+    "content/guides.py:1989",
+    "content/guides.py:1990",
+    "content/guides.py:1991",
+    "content/guides.py:2007",
+    "content/guides.py:2008",
+    "content/guides.py:2009",
+    "content/guides.py:2015",
+    "content/guides.py:2016",
+    "content/guides.py:2017",
+    "content/guides.py:2028",
+    "content/guides.py:2029",
+    "content/guides.py:2030",
+    "content/guides.py:2061",
+    "content/guides.py:2063",
+    "content/guides.py:2072",
+    "content/guides.py:2073",
+    "content/guides.py:2074",
+    "content/guides.py:2084",
+    "content/guides.py:2086",
+    "content/guides.py:2089",
+    "content/guides.py:2090",
+    "content/guides.py:2091",
+    "content/guides.py:2121",
+    "content/guides.py:2123",
+    "content/guides.py:2129",
+    "content/guides.py:2130",
+    "content/guides.py:2192",
+    "content/guides.py:2197",
+    "content/guides.py:2198",
+    "content/guides.py:2199",
+    "content/guides.py:2200",
+    "content/guides.py:2201",
+    "content/guides.py:2202",
+    "content/guides.py:2203",
+    "content/guides.py:2302",
+    "content/guides.py:2306",
+    "content/guides.py:2313",
+    "content/guides.py:2316",
+    "content/guides.py:2323",
+    "content/guides.py:2326",
+    "content/guides.py:2360",
+    "content/guides.py:2390",
+    "content/guides.py:2480",
+    "content/guides.py:2558",
+    "content/guides.py:2657",
+    "content/guides.py:2659",
+    "content/guides.py:2702",
+    "content/guides.py:2703",
+    "content/guides.py:2704",
+    "content/guides.py:2707",
+    "content/guides.py:2718",
+    "content/guides.py:2777",
+    "content/guides.py:2778",
+    "content/guides.py:2779",
+    "content/guides.py:2813",
+    "content/guides.py:2814",
+    "content/guides.py:2815",
+    "content/guides.py:2846",
+    "content/guides.py:2848",
+    "content/guides.py:2879",
+    "content/guides.py:2880",
+    "content/guides.py:2881",
+    "content/guides.py:2884",
+    "content/guides.py:2886",
+    "content/guides.py:2888",
+    "content/guides.py:2890",
+    "content/guides.py:2922",
+    "content/guides.py:2923",
+    "content/guides.py:2924",
+    "content/guides.py:2952",
+    "content/guides.py:2953",
+    "content/guides.py:2954",
+    "content/guides.py:2956",
+    "content/guides.py:2957",
+    "content/guides.py:2958",
+    "content/guides.py:2968",
+    "content/guides.py:2979",
+    "content/guides.py:2980",
+    "content/guides.py:2981",
+    "content/guides.py:2982",
+    "content/guides.py:2998",
+    "content/guides.py:2999",
+    "content/guides.py:3000",
+    "content/guides.py:3034",
+    "content/guides.py:3043",
+    "content/guides.py:3072",
+    "content/guides.py:3078",
+    "content/guides.py:3089",
+    "content/guides.py:3090",
+    "content/guides.py:3091",
+    "content/guides.py:3116",
+    "content/guides.py:3117",
+    "content/guides.py:3118",
+    "content/guides.py:3145",
+    "content/guides.py:3146",
+    "content/guides.py:3147",
+    "content/guides.py:3206",
+    "content/guides.py:3208",
+    "content/guides.py:3211",
+    "content/guides.py:3212",
+    "content/guides.py:3213",
+    "content/guides.py:3241",
+    "content/guides.py:3242",
+    "content/guides.py:3243",
+    "content/guides.py:3245",
+    "content/guides.py:3251",
+    "content/guides.py:3252",
+    "content/guides.py:3253",
+    "content/guides.py:3260",
+    "content/guides.py:3261",
+    "content/guides.py:3262",
+    "content/guides.py:3266",
+    "content/guides.py:3268",
+    "content/guides.py:3289",
+    "content/guides.py:3325",
+    "content/guides.py:3363",
+    "content/guides.py:3364",
+    "content/guides.py:3365",
+    "content/guides.py:3395",
+    "content/guides.py:3396",
+    "content/guides.py:3397",
+    "index.src.html:269",
+    "index.src.html:1339",
+    "index.src.html:1342",
+    "index.src.html:1594",
+    "guide.src.html:329",
+    "race.src.html:141",
+    "class.src.html:234",
+    "tools.src.html:366",
+    "tools.src.html:380",
+    "tools.src.html:946",
+    "tools.src.html:953",
+    "tools.src.html:966",
+    "i18n/en.txt:139",
+    "i18n/en.txt:272",
+    "i18n/en.txt:375",
+    "i18n/en.txt:451",
+    "i18n/en.txt:568",
+    "i18n/en.txt:608",
+    "i18n/en.txt:1159",
+    "i18n/en.txt:1197"
+   ]
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Geode Pulse",
+   "kind": "changed",
+   "pairs": [],
+   "h": "f73316549b20",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Health",
+   "kind": "changed",
+   "pairs": [],
+   "h": "2c926f841433",
+   "findings": [
+    {
+     "page": "guides/leveling-warlock/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Health into mana"
+    },
+    {
+     "page": "races/skyborne-alliance/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Health and mana regeneration +50% for 15 sec"
+    },
+    {
+     "page": "races/troll/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Health regenerates in combat too"
+    }
+   ],
+   "sources": [
+    "i18n/en.txt:272",
+    "i18n/en.txt:315",
+    "i18n/en.txt:1194"
+   ]
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Power Overwhelming",
+   "kind": "changed",
+   "pairs": [],
+   "h": "1109b887c3bf",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Snow Giant Frostbolt Volley",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 10,
+     "old": 15,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "7175ea975880",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Snow Giant Frost Nova",
+   "kind": "changed",
+   "pairs": [],
+   "h": "6cc6b059a955",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Thorns",
+   "kind": "changed",
+   "pairs": [],
+   "h": "85d3d38a7828",
+   "findings": [
+    {
+     "page": "guides/builds-druid/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Thorns on the tank"
+    },
+    {
+     "page": "guides/dungeons/wailing-caverns/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Thorns Aura, which returns damage to melee attackers"
+    },
+    {
+     "page": "guides/leveling-druid/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Thorns Damage to those who hit you"
+    },
+    {
+     "page": "guides/raids/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Thorns"
+    },
+    {
+     "page": "guides/spec-druid-restoration/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Thorns on the tank"
+    }
+   ],
+   "sources": [
+    "content/class_guides.py:1252",
+    "content/class_guides.py:1261",
+    "content/class_guides.py:1267",
+    "content/dungeon_pages.py:721",
+    "content/dungeon_pages.py:722",
+    "content/dungeon_pages.py:723",
+    "content/dungeon_pages.py:726",
+    "content/dungeon_pages.py:727"
+   ]
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Chaotic Attack",
+   "kind": "changed",
+   "pairs": [],
+   "h": "b55feb326811",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Phasic Rend",
+   "kind": "changed",
+   "pairs": [],
+   "h": "7a978421ac5d",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Gruesome Wail",
+   "kind": "changed",
+   "pairs": [],
+   "h": "f39078fdbaf5",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Moonfire",
+   "kind": "changed",
+   "pairs": [],
+   "h": "a91a530186af",
+   "findings": [
+    {
+     "page": "guides/builds-druid/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Moonfire and Insect Swarm"
+    },
+    {
+     "page": "guides/dungeons/blackmaw-hold/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Moonfire, a very heavy hit plus a dangerous magic effect that deals damage over 12 seconds (Method)"
+    },
+    {
+     "page": "guides/leveling-druid/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Moonfire, Rejuvenation Instant damage and healing"
+    },
+    {
+     "page": "guides/spec-druid-balance/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Moonfire and Insect Swarm"
+    },
+    {
+     "page": "guides/spec-druid-restoration/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Moonfire (Icy Veins)"
+    }
+   ],
+   "sources": [
+    "content/spec_builds.py:1356",
+    "content/spec_builds.py:1357",
+    "content/spec_builds.py:1363",
+    "content/spec_builds.py:1376",
+    "content/spec_builds.py:1454",
+    "content/spec_builds.py:1455",
+    "content/class_guides.py:1254",
+    "content/class_guides.py:1261",
+    "content/dungeon_pages.py:1619",
+    "content/dungeon_pages.py:1620",
+    "content/dungeon_pages.py:1621"
+   ]
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Moonfire",
+   "kind": "changed",
+   "pairs": [],
+   "h": "3282b06489d4",
+   "findings": [
+    {
+     "page": "guides/builds-druid/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Moonfire and Insect Swarm"
+    },
+    {
+     "page": "guides/dungeons/blackmaw-hold/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Moonfire, a very heavy hit plus a dangerous magic effect that deals damage over 12 seconds (Method)"
+    },
+    {
+     "page": "guides/leveling-druid/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Moonfire, Rejuvenation Instant damage and healing"
+    },
+    {
+     "page": "guides/spec-druid-balance/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Moonfire and Insect Swarm"
+    },
+    {
+     "page": "guides/spec-druid-restoration/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Moonfire (Icy Veins)"
+    }
+   ],
+   "sources": [
+    "content/spec_builds.py:1356",
+    "content/spec_builds.py:1357",
+    "content/spec_builds.py:1363",
+    "content/spec_builds.py:1376",
+    "content/spec_builds.py:1454",
+    "content/spec_builds.py:1455",
+    "content/class_guides.py:1254",
+    "content/class_guides.py:1261",
+    "content/dungeon_pages.py:1619",
+    "content/dungeon_pages.py:1620",
+    "content/dungeon_pages.py:1621"
+   ]
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Health",
+   "kind": "changed",
+   "pairs": [],
+   "h": "2c926f841433",
+   "findings": [
+    {
+     "page": "guides/leveling-warlock/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Health into mana"
+    },
+    {
+     "page": "races/skyborne-alliance/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Health and mana regeneration +50% for 15 sec"
+    },
+    {
+     "page": "races/troll/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Health regenerates in combat too"
+    }
+   ],
+   "sources": [
+    "i18n/en.txt:272",
+    "i18n/en.txt:315",
+    "i18n/en.txt:1194"
+   ]
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Mycosis",
+   "kind": "changed",
+   "pairs": [],
+   "h": "591d4c57c384",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Health",
+   "kind": "changed",
+   "pairs": [],
+   "h": "2c926f841433",
+   "findings": [
+    {
+     "page": "guides/leveling-warlock/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Health into mana"
+    },
+    {
+     "page": "races/skyborne-alliance/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Health and mana regeneration +50% for 15 sec"
+    },
+    {
+     "page": "races/troll/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Health regenerates in combat too"
+    }
+   ],
+   "sources": [
+    "i18n/en.txt:272",
+    "i18n/en.txt:315",
+    "i18n/en.txt:1194"
+   ]
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Dreamfall",
+   "kind": "changed",
+   "pairs": [],
+   "h": "91b0c5a42f2b",
+   "findings": [],
+   "sources": []
+  }
+ ],
+ "detected_at": "2026-12-10T23:21:08Z"
+}
