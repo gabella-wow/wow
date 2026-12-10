@@ -1,6 +1,11 @@
 [
  {
   "date": "2026-12-10",
+  "title": "WoW: Forever Podcast Episode 10: Design Philosophy",
+  "url": "https://www.wowhead.com/news=384182/wow-forever-podcast-episode-10-design-philosophy"
+ },
+ {
+  "date": "2026-12-10",
   "title": "Josh \"Aggrend\" Greenfield Responds to WoW: Forever's Raid Difficulty",
   "url": "https://www.wowhead.com/news=384181/josh-aggrend-greenfield-responds-to-wow-forevers-raid-difficulty"
  },
@@ -143,10 +148,5 @@
   "date": "2026-12-04",
   "title": "Hunter Nerfs and Blackmaw Hold Purge Change - WoW: Forever Hotfixes for December 4th",
   "url": "https://www.wowhead.com/news=384110/hunter-nerfs-and-blackmaw-hold-purge-change-wow-forever-hotfixes-for-december"
- },
- {
-  "date": "2026-12-04",
-  "title": "Blizzard Fixed Game Time Purchasing Issue",
-  "url": "https://www.wowhead.com/news=384109/blizzard-fixed-game-time-purchasing-issue"
  }
 ]
