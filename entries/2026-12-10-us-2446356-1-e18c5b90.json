@@ -1,0 +1,886 @@
+{
+ "event": "edit",
+ "key": "us-2446356-1",
+ "source": "forum",
+ "region": "us",
+ "topic": 2446356,
+ "post": 1,
+ "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-adjustments-%E2%80%93-december-10/2446356/1",
+ "title": "WoW Forever Raid Adjustments – December 10",
+ "author": "Kaivax",
+ "role": "Community Manager",
+ "created_at": "2026-12-10T23:20:04.173Z",
+ "updated_at": "2026-12-10T23:29:00.610Z",
+ "version": 2,
+ "category": 347,
+ "beta": false,
+ "sha": "e18c5b903a9b734785c325b7795e0989a24fb19df88c8ac870e055fbef8223ae",
+ "twin_of": null,
+ "also": [
+  "https://eu.forums.blizzard.com/en/wow/t/wow-forever-raid-adjustments-%E2%80%93-10-december/649917/1"
+ ],
+ "short_news": {
+  "date": "2026-12-10",
+  "at": "2026-12-10T23:20:04Z",
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-adjustments-%E2%80%93-december-10/2446356/1",
+  "title_en": "WoW Forever Raid Adjustments – December 10",
+  "kind": "post",
+  "beta": false
+ },
+ "changes": [
+  {
+   "path": [],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "All enemies’ melee damage reduced by 25%.",
+   "h": "dc5e30c53a8d"
+  },
+  {
+   "path": [],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Deepfrost Webspinner’s Poison Spray"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    12
+   ],
+   "text": "Deepfrost Webspinner’s Poison Spray damage reduced by 12%.",
+   "h": "cc37ef4d5ea3"
+  },
+  {
+   "path": [],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Charge"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Deepfrost Matriarch’s Poison Charge periodic damage now ticks less frequently.",
+   "h": "c1956fdeec7a"
+  },
+  {
+   "path": [],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Deepscar Wendigo’s Frost Breath"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Deepscar Wendigo’s Frost Breath damage reduced by 10%.",
+   "h": "88dc94300576"
+  },
+  {
+   "path": [],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Deepscar Brute’s War Stomp",
+    "Execute",
+    "Cleave"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 3,
+     "old": 5,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    3,
+    5,
+    30,
+    40
+   ],
+   "text": "Deepscar Brute’s War Stomp damage reduced by 30%, Cleave damage reduced by 40%, Cleave now chains to 3 targets (was 5), and Execute damage reduced by 30%.",
+   "h": "7ed151585808"
+  },
+  {
+   "path": [],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Deepscar Hunter's Rend Flesh"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Deepscar Hunter's Rend Flesh damage reduced by 10%.",
+   "h": "57d2fda9ab5d"
+  },
+  {
+   "path": [
+    "Chillhowl"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Health"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Health reduced by 20%.",
+   "h": "2c926f841433"
+  },
+  {
+   "path": [
+    "Chillhowl"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Blizzard"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Blizzard damage reduced by 10%.",
+   "h": "0c4c882b53ac"
+  },
+  {
+   "path": [
+    "Chillhowl"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "fix",
+   "pairs": [],
+   "nums": [],
+   "text": "Fixed an issue that was causing Stalagmite Upheaval hitting a player twice from a single cast.",
+   "h": "34f68eaf4e5d"
+  },
+  {
+   "path": [
+    "Khalith the Dreadspinner"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Broodweaver Arrax health reduced by 10%.",
+   "h": "33628594fa6a"
+  },
+  {
+   "path": [
+    "Khalith the Dreadspinner"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Khalith the Dreadspinner health reduced by 10%.",
+   "h": "8b304bea6577"
+  },
+  {
+   "path": [
+    "Khalith the Dreadspinner"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Ruinous Blight initial hit damage reduced by 10%. Damage over time remains unchanged.",
+   "h": "4ebcef84fd4b"
+  },
+  {
+   "path": [
+    "Amethrax"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Geode Pulse"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Geode Pulse damage reduced by 10%.",
+   "h": "f73316549b20"
+  },
+  {
+   "path": [
+    "Elder Tangleclaw"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "All four totems (Earth, Fire, Wind, Water) health reduced by 20%.",
+   "h": "51262856ad81"
+  },
+  {
+   "path": [
+    "Elder Tangleclaw"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Elder Tangleclaw health reduced by 20%.",
+   "h": "4b187957a8df"
+  },
+  {
+   "path": [
+    "Elder Tangleclaw"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Crushing Waters health reduced by 20%.",
+   "h": "49296a93e283"
+  },
+  {
+   "path": [
+    "Well of Sorrow"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Health"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Health reduced by 20%.",
+   "h": "2c926f841433"
+  },
+  {
+   "path": [
+    "Well of Sorrow"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Power Overwhelming"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Power Overwhelming damage reduced by 20% per stack.",
+   "h": "1109b887c3bf"
+  },
+  {
+   "path": [
+    "Well of Sorrow"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Corrupted Tears health reduced by 20%.",
+   "h": "ccfc4058c46e"
+  },
+  {
+   "path": [
+    "Hyjal Summit"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "All enemies’ melee damage reduced by 25%.",
+   "h": "dc5e30c53a8d"
+  },
+  {
+   "path": [
+    "Hyjal Summit"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Snow Giant Frostbolt Volley"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 10,
+     "old": 15,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    10,
+    15,
+    20
+   ],
+   "text": "Snow Giant Frostbolt Volley now impacts 10 targets (was 15) and damage increased by 20%.",
+   "h": "7175ea975880"
+  },
+  {
+   "path": [
+    "Hyjal Summit"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Frostbolt"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [],
+   "text": "Snow Giant Frostbolt Volley casts less frequently.",
+   "h": "cc8192c1b302"
+  },
+  {
+   "path": [
+    "Hyjal Summit"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Snow Giant Frost Nova"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    50
+   ],
+   "text": "Snow Giant Frost Nova damage reduced by 50%.",
+   "h": "6cc6b059a955"
+  },
+  {
+   "path": [
+    "Hyjal Summit",
+    "Bandalar"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Bandalar health reduced by 20%.",
+   "h": "5d983d5eb60b"
+  },
+  {
+   "path": [
+    "Hyjal Summit",
+    "Bandalar"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Treants’ health reduced by 20%.",
+   "h": "a445840972e5"
+  },
+  {
+   "path": [
+    "Hyjal Summit",
+    "Bandalar"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Thorns"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    15
+   ],
+   "text": "Thorns aura damage reduced by 15%.",
+   "h": "85d3d38a7828"
+  },
+  {
+   "path": [
+    "Hyjal Summit",
+    "Time-Lost Battalion"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Chaotic Attack"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Chaotic Attack damage reduced by 10%.",
+   "h": "b55feb326811"
+  },
+  {
+   "path": [
+    "Hyjal Summit",
+    "Time-Lost Battalion"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Phasic Rend"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Phasic Rend damage reduced by 10%.",
+   "h": "7a978421ac5d"
+  },
+  {
+   "path": [
+    "Hyjal Summit",
+    "Old Gloomlurker"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Mist-Forgotten Horrors health reduced by 25%.",
+   "h": "8537a1d0cbea"
+  },
+  {
+   "path": [
+    "Hyjal Summit",
+    "Old Gloomlurker"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Gruesome Wail"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Gruesome Wail damage reduced by 10%.",
+   "h": "f39078fdbaf5"
+  },
+  {
+   "path": [
+    "Hyjal Summit",
+    "Elder Minderel"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Ala'ro's health reduced by 10%.",
+   "h": "603c8169209c"
+  },
+  {
+   "path": [
+    "Hyjal Summit",
+    "Elder Minderel"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Elder Minderel's health reduced by 10%.",
+   "h": "eba74cf47160"
+  },
+  {
+   "path": [
+    "Hyjal Summit",
+    "Elder Minderel"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Moonfire"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Moonfire direct damage reduced by 10%.",
+   "h": "a91a530186af"
+  },
+  {
+   "path": [
+    "Hyjal Summit",
+    "Elder Minderel"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Moonfire"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Moonfire periodic damage reduced by 10%.",
+   "h": "3282b06489d4"
+  },
+  {
+   "path": [
+    "Hyjal Summit",
+    "Ancient of Decay"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Health"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Health reduced by 20%.",
+   "h": "2c926f841433"
+  },
+  {
+   "path": [
+    "Hyjal Summit",
+    "Ancient of Decay"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Mycosis"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Mycosis damage reduced by 20%.",
+   "h": "591d4c57c384"
+  },
+  {
+   "path": [
+    "Hyjal Summit",
+    "Gharalis"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10,
+    20
+   ],
+   "text": "Boiling Scream initial damage reduced by 10% and periodic damage reduced by 20%.",
+   "h": "943168cf2133"
+  },
+  {
+   "path": [
+    "Hyjal Summit",
+    "Anara Chillwind"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Health"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Health reduced by 20%.",
+   "h": "2c926f841433"
+  },
+  {
+   "path": [
+    "Hyjal Summit",
+    "Anara Chillwind"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Lunar Cascade"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Lunar Cascade damage reduced by 20%.",
+   "h": "e1e529fc9065"
+  },
+  {
+   "path": [
+    "Hyjal Summit",
+    "Anara Chillwind"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    0.5
+   ],
+   "text": "Starfall impact time increased by 0.5 seconds.",
+   "h": "27cbcd29bb74"
+  },
+  {
+   "path": [
+    "Hyjal Summit",
+    "Anara Chillwind"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Starfall"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Starfall now has a spell visual indicating its impact location.",
+   "h": "8dacbc450338"
+  },
+  {
+   "path": [
+    "Hyjal Summit",
+    "Anara Chillwind"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Starfall"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Starfall now grabs the targets location when the cast completes and not slightly after.",
+   "h": "353c62ba8371"
+  },
+  {
+   "path": [
+    "Hyjal Summit",
+    "Anara Chillwind"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Singularity periodic damage reduced by 20%.",
+   "h": "45877f7a9fee"
+  },
+  {
+   "path": [
+    "Hyjal Summit",
+    "The Wild King"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Dreamfall"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Dreamfall damage reduced by 10%.",
+   "h": "91b0c5a42f2b"
+  },
+  {
+   "path": [
+    "Hyjal Summit",
+    "The Wild King"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "fix",
+   "pairs": [],
+   "nums": [],
+   "text": "Fixed an issue that sometimes prevented the Wild King from casting Dreamfall or Convoke the Spirits.",
+   "h": "094dbf570bf3"
+  },
+  {
+   "path": [
+    "Hyjal Summit"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Hyjal Summit"
+   ],
+   "kind": "fix",
+   "pairs": [],
+   "nums": [],
+   "text": "We have a known issue affecting those who complete Hyjal Summit. The quest “The Wild King Must Die” is currently offering no rewards. We will get this bug fixed as quickly as possible next week. For players who complete the quest before it’s fixed, we’ll grant the rewards in a subsequent hotfix.",
+   "h": "9dfe7563d2ac"
+  }
+ ],
+ "new_lines": [
+  "e1e529fc9065",
+  "27cbcd29bb74",
+  "8dacbc450338",
+  "353c62ba8371",
+  "45877f7a9fee"
+ ],
+ "gone_lines": [],
+ "outdated": [],
+ "to_check": [],
+ "check": [
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Lunar Cascade",
+   "kind": "changed",
+   "pairs": [],
+   "h": "e1e529fc9065",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Starfall",
+   "kind": "changed",
+   "pairs": [],
+   "h": "8dacbc450338",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Starfall",
+   "kind": "changed",
+   "pairs": [],
+   "h": "353c62ba8371",
+   "findings": [],
+   "sources": []
+  }
+ ],
+ "detected_at": "2026-12-10T23:31:08Z"
+}
