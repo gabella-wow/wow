@@ -1,24 +1,26 @@
 [
  {
   "id": "us-2446356-1",
-  "sha": "7f95cfd7",
+  "sha": "e18c5b90",
   "date": "2026-12-10",
   "at": "2026-12-10T23:20:04Z",
   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-adjustments-%E2%80%93-december-10/2446356/1",
   "kind": "post",
   "beta": false,
   "title_en": "WoW Forever Raid Adjustments – December 10",
-  "n": 37,
+  "n": 42,
+  "upd": "2026-12-10T23:31:08Z",
   "t": {
    "ru": {
     "h": "WoW Forever Raid Adjustments – December 10",
     "en": 1,
     "src": "Blizzard, на английском",
+    "upd": "обновлено 10.12",
     "sum": [
      "Deepscar Brute’s War Stomp: 5 → 3",
      "Snow Giant Frostbolt Volley: 15 → 10"
     ],
-    "more": "Ещё изменений: 35",
+    "more": "Ещё изменений: 40",
     "site": "https://gabella.site/wow/guides/news/",
     "site_t": "Подробнее на сайте"
    },
@@ -26,11 +28,12 @@
     "h": "WoW Forever Raid Adjustments – December 10",
     "en": 1,
     "src": "Blizzard",
+    "upd": "updated Dec 10",
     "sum": [
      "Deepscar Brute’s War Stomp: 5 → 3",
      "Snow Giant Frostbolt Volley: 15 → 10"
     ],
-    "more": "35 more changes",
+    "more": "40 more changes",
     "site": "https://gabella.site/wow/en/guides/news/",
     "site_t": "More on the site"
    },
@@ -38,11 +41,12 @@
     "h": "WoW Forever Raid Adjustments – December 10",
     "en": 1,
     "src": "Blizzard, англійською",
+    "upd": "оновлено 10.12",
     "sum": [
      "Deepscar Brute’s War Stomp: 5 → 3",
      "Snow Giant Frostbolt Volley: 15 → 10"
     ],
-    "more": "Ще змін: 35",
+    "more": "Ще змін: 40",
     "site": "https://gabella.site/wow/uk/guides/news/",
     "site_t": "Детальніше на сайті"
    },
@@ -50,11 +54,12 @@
     "h": "WoW Forever Raid Adjustments – December 10",
     "en": 1,
     "src": "Blizzard, auf Englisch",
+    "upd": "aktualisiert am 10.12",
     "sum": [
      "Deepscar Brute’s War Stomp: 5 → 3",
      "Snow Giant Frostbolt Volley: 15 → 10"
     ],
-    "more": "Weitere Änderungen: 35",
+    "more": "Weitere Änderungen: 40",
     "site": "https://gabella.site/wow/de/guides/news/",
     "site_t": "Mehr auf der Seite"
    },
@@ -62,11 +67,12 @@
     "h": "WoW Forever Raid Adjustments – December 10",
     "en": 1,
     "src": "Blizzard, en anglais",
+    "upd": "mis à jour le 10.12",
     "sum": [
      "Deepscar Brute’s War Stomp: 5 → 3",
      "Snow Giant Frostbolt Volley: 15 → 10"
     ],
-    "more": "Autres changements : 35",
+    "more": "Autres changements : 40",
     "site": "https://gabella.site/wow/fr/guides/news/",
     "site_t": "Plus sur le site"
    },
@@ -74,11 +80,12 @@
     "h": "WoW Forever Raid Adjustments – December 10",
     "en": 1,
     "src": "Blizzard, en inglés",
+    "upd": "actualizado el 10.12",
     "sum": [
      "Deepscar Brute’s War Stomp: 5 → 3",
      "Snow Giant Frostbolt Volley: 15 → 10"
     ],
-    "more": "Más cambios: 35",
+    "more": "Más cambios: 40",
     "site": "https://gabella.site/wow/es/guides/news/",
     "site_t": "Más en la web"
    },
@@ -86,11 +93,12 @@
     "h": "WoW Forever Raid Adjustments – December 10",
     "en": 1,
     "src": "Blizzard, em inglês",
+    "upd": "atualizado em 10.12",
     "sum": [
      "Deepscar Brute’s War Stomp: 5 → 3",
      "Snow Giant Frostbolt Volley: 15 → 10"
     ],
-    "more": "Mais mudanças: 35",
+    "more": "Mais mudanças: 40",
     "site": "https://gabella.site/wow/pt/guides/news/",
     "site_t": "Mais no site"
    },
@@ -98,11 +106,12 @@
     "h": "WoW Forever Raid Adjustments – December 10",
     "en": 1,
     "src": "Blizzard, in inglese",
+    "upd": "aggiornato il 10.12",
     "sum": [
      "Deepscar Brute’s War Stomp: 5 → 3",
      "Snow Giant Frostbolt Volley: 15 → 10"
     ],
-    "more": "Altre modifiche: 35",
+    "more": "Altre modifiche: 40",
     "site": "https://gabella.site/wow/it/guides/news/",
     "site_t": "Di più sul sito"
    },
@@ -110,11 +119,12 @@
     "h": "WoW Forever Raid Adjustments – December 10",
     "en": 1,
     "src": "Blizzard, po angielsku",
+    "upd": "zaktualizowano 10.12",
     "sum": [
      "Deepscar Brute’s War Stomp: 5 → 3",
      "Snow Giant Frostbolt Volley: 15 → 10"
     ],
-    "more": "Więcej zmian: 35",
+    "more": "Więcej zmian: 40",
     "site": "https://gabella.site/wow/pl/guides/news/",
     "site_t": "Więcej na stronie"
    }
