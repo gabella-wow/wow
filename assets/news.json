@@ -1,5 +1,10 @@
 [
  {
+  "date": "2026-12-10",
+  "title": "Find a Crafter with Wowhead's New Tool",
+  "url": "https://www.wowhead.com/news=384160/find-a-crafter-with-wowheads-new-tool"
+ },
+ {
   "date": "2026-12-09",
   "title": "Emergency Realm Maintenance Tonight for WoW: Forever",
   "url": "https://www.wowhead.com/news=384176/emergency-realm-maintenance-tonight-for-wow-forever"
@@ -143,10 +148,5 @@
   "date": "2026-12-04",
   "title": "Rogue Buffs and Tank Threat Changes - Upcoming Class Tuning Before WoW: Forever Raid Launch",
   "url": "https://www.wowhead.com/news=384100/rogues-buffs-and-tank-threat-changes-upcoming-class-tuning-before-wow-forever"
- },
- {
-  "date": "2026-12-04",
-  "title": "Hunter Nerfed in WoW: Forever Hotfixes",
-  "url": "https://www.wowhead.com/news=384099/hunter-nerfed-in-wow-forever-hotfixes"
  }
 ]
