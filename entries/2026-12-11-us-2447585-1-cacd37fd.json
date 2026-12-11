@@ -1,0 +1,1451 @@
+{
+ "event": "new",
+ "key": "us-2447585-1",
+ "source": "forum",
+ "region": "us",
+ "topic": 2447585,
+ "post": 1,
+ "url": "https://us.forums.blizzard.com/en/wow/t/adjustments-to-consumables-are-now-live-december-11/2447585/1",
+ "title": "Adjustments to Consumables are Now Live - December 11",
+ "author": "Kaivax",
+ "role": "Community Manager",
+ "created_at": "2026-12-11T22:06:43.435Z",
+ "updated_at": "2026-12-11T22:09:00.719Z",
+ "version": 1,
+ "category": 347,
+ "beta": false,
+ "sha": "cacd37fd67f3f563ae7f35db2fdd3b67eca6b5ff69e71aabaa854a5b88ffd824",
+ "twin_of": null,
+ "also": [
+  "https://eu.forums.blizzard.com/en/wow/t/adjustments-to-consumables-are-now-live-11-december/650246/1"
+ ],
+ "short_news": {
+  "date": "2026-12-11",
+  "at": "2026-12-11T22:06:43Z",
+  "url": "https://us.forums.blizzard.com/en/wow/t/adjustments-to-consumables-are-now-live-december-11/2447585/1",
+  "title_en": "Adjustments to Consumables are Now Live - December 11",
+  "kind": "post",
+  "beta": false
+ },
+ "changes": [
+  {
+   "path": [
+    "Professions",
+    "Alchemy"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    1,
+    30
+   ],
+   "text": "All stat-increase Elixirs with a 30 minute duration have had their duration increased to 1 hour. Elixirs that previously lasted 1 hour and all short-duration utility/novelty potions remain unchanged.",
+   "h": "78bb3bfe301b"
+  },
+  {
+   "path": [
+    "Professions",
+    "Alchemy"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 30,
+     "old": 20,
+     "unit": "min",
+     "old_unit": "min"
+    }
+   ],
+   "nums": [
+    20,
+    30
+   ],
+   "text": "Winterfall Firewater and Distilled Firewater now last 30 minutes (was 20 minutes).",
+   "h": "1d51ad6893de"
+  },
+  {
+   "path": [
+    "Professions",
+    "Alchemy"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Flask of the Titans"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 20,
+     "old": 30,
+     "unit": "",
+     "old_unit": ""
+    },
+    {
+     "new": 6,
+     "old": 10,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    6,
+    10,
+    20,
+    30
+   ],
+   "text": "Flask of the Titans now requires 20 Gromsblood (was 30) and 6 Stonescale Oil (was 10).",
+   "h": "b3072481d83b"
+  },
+  {
+   "path": [
+    "Professions",
+    "Alchemy"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Flask of Distilled Wisdom"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 20,
+     "old": 30,
+     "unit": "",
+     "old_unit": ""
+    },
+    {
+     "new": 6,
+     "old": 10,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    6,
+    10,
+    20,
+    30
+   ],
+   "text": "Flask of Distilled Wisdom now requires 20 Dreamfoil (was 30) and 6 Icecap (was 10).",
+   "h": "8b8f2b850851"
+  },
+  {
+   "path": [
+    "Professions",
+    "Alchemy"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Flask of Supreme Power"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 20,
+     "old": 30,
+     "unit": "",
+     "old_unit": ""
+    },
+    {
+     "new": 6,
+     "old": 10,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    6,
+    10,
+    20,
+    30
+   ],
+   "text": "Flask of Supreme Power now requires 20 Dreamfoil (was 30) and 6 Mountain Silversage (was 10).",
+   "h": "1b9b5a302526"
+  },
+  {
+   "path": [
+    "Professions",
+    "Alchemy"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Flask of Chromatic Resistance"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 20,
+     "old": 30,
+     "unit": "",
+     "old_unit": ""
+    },
+    {
+     "new": 6,
+     "old": 10,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    6,
+    10,
+    20,
+    30
+   ],
+   "text": "Flask of Chromatic Resistance now requires 20 Icecap (was 30) and 6 Mountain Silversage (was 10).",
+   "h": "27f9d305e9ab"
+  },
+  {
+   "path": [
+    "Professions",
+    "Alchemy"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Greater Mageblood Elixir"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 2,
+     "old": 3,
+     "unit": "",
+     "old_unit": ""
+    },
+    {
+     "new": 1,
+     "old": 2,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    1,
+    2,
+    3
+   ],
+   "text": "Greater Mageblood Elixir now requires 2 Blindweed (was 3) and 1 Arthas’ Tears (was 2).",
+   "h": "d18371c6b308"
+  },
+  {
+   "path": [
+    "Professions",
+    "Alchemy"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Elixir of the Phalanx"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 2,
+     "old": 4,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    2,
+    4
+   ],
+   "text": "Elixir of the Phalanx now requires 2 Sungrass (was 4).",
+   "h": "ff0c5f3b83fc"
+  },
+  {
+   "path": [
+    "Professions",
+    "Alchemy"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Elixir of Ferocity"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 2,
+     "old": 3,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    2,
+    3
+   ],
+   "text": "Elixir of Ferocity now requires 2 Gromsblood (was 3).",
+   "h": "04210919db11"
+  },
+  {
+   "path": [
+    "Professions",
+    "Alchemy"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Elixir of Cunning"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 1,
+     "old": 2,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    1,
+    2
+   ],
+   "text": "Elixir of Cunning now requires 1 Gromsblood (was 2).",
+   "h": "d075e1dc6995"
+  },
+  {
+   "path": [
+    "Professions",
+    "Alchemy"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Elixir of the Grizzly"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 2,
+     "old": 3,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    2,
+    3
+   ],
+   "text": "Elixir of the Grizzly now requires 2 Gromsblood (was 3).",
+   "h": "1073a80713c5"
+  },
+  {
+   "path": [
+    "Professions",
+    "Alchemy"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Elixir of the Whale"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 2,
+     "old": 3,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    2,
+    3
+   ],
+   "text": "Elixir of the Whale now requires 2 Dreamfoil (was 3).",
+   "h": "350a0b04bb7d"
+  },
+  {
+   "path": [
+    "Professions",
+    "Alchemy"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Elixir of Sages"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 3,
+     "old": 4,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    3,
+    4
+   ],
+   "text": "Elixir of Sages now requires 3 Dreamfoil (was 4) and a Crystal Vial (was Imbued Vial).",
+   "h": "ee265db523dd"
+  },
+  {
+   "path": [
+    "Professions",
+    "Alchemy"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Elixir of the Owl"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 3,
+     "old": 4,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    3,
+    4
+   ],
+   "text": "Elixir of the Owl now requires 3 Dreamfoil (was 4) and a Crystal Vial (was Imbued Vial).",
+   "h": "631f08fd6d8f"
+  },
+  {
+   "path": [
+    "Professions",
+    "Alchemy"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Elixir of Shadow Power"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 2,
+     "old": 3,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    2,
+    3
+   ],
+   "text": "Elixir of Shadow Power now requires 2 Ghost Mushroom (was 3).",
+   "h": "d86947c8244c"
+  },
+  {
+   "path": [
+    "Professions",
+    "Alchemy"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Greater Arcane Elixir"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 2,
+     "old": 3,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    2,
+    3
+   ],
+   "text": "Greater Arcane Elixir now requires 2 Dreamfoil (was 3).",
+   "h": "a97d646a7a65"
+  },
+  {
+   "path": [
+    "Professions",
+    "Alchemy"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Elixir of Nature Power"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 3,
+     "old": 4,
+     "unit": "",
+     "old_unit": ""
+    },
+    {
+     "new": 1,
+     "old": 2,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": "Elixir of Nature Power now requires 3 Golden Sansam (was 4) and 1 Sungrass (was 2).",
+   "h": "5aee4ccae425"
+  },
+  {
+   "path": [
+    "Professions",
+    "Alchemy"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Elixir of Wicked Regeneration"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 1,
+     "old": 2,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    1,
+    2
+   ],
+   "text": "Elixir of Wicked Regeneration now requires 1 Dreamfoil (was 2).",
+   "h": "cb41aa55d7ae"
+  },
+  {
+   "path": [
+    "Professions",
+    "Alchemy"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Elixir of Greater Spirit"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 2,
+     "old": 3,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    2,
+    3
+   ],
+   "text": "Elixir of Greater Spirit now requires 2 Arthas’ Tears (was 3).",
+   "h": "ed6e81b4b6a8"
+  },
+  {
+   "path": [
+    "Professions",
+    "Alchemy"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Greater Cleric’s Elixir"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 2,
+     "old": 3,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    2,
+    3
+   ],
+   "text": "Greater Cleric’s Elixir now requires 2 Arthas’ Tears (was 3).",
+   "h": "c4bd5ecce9ee"
+  },
+  {
+   "path": [
+    "Professions",
+    "Alchemy"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Elixir of Greater Fortitude"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 3,
+     "old": 4,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    3,
+    4
+   ],
+   "text": "Elixir of Greater Fortitude now requires 3 Sungrass (was 4).",
+   "h": "ca436ee75926"
+  },
+  {
+   "path": [
+    "Professions",
+    "Alchemy"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Distilled Firewater"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 1,
+     "old": 2,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    1,
+    2
+   ],
+   "text": "Distilled Firewater now requires 1 Gromsblood (was 2).",
+   "h": "adbf48aafdbe"
+  },
+  {
+   "path": [
+    "Professions",
+    "Alchemy"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Major Mana Potion"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 2,
+     "old": 3,
+     "unit": "",
+     "old_unit": ""
+    },
+    {
+     "new": 1,
+     "old": 2,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    1,
+    2,
+    3
+   ],
+   "text": "Major Mana Potion now requires 2 Dreamfoil (was 3) and 1 Icecap (was 2).",
+   "h": "fbf6b91a977a"
+  },
+  {
+   "path": [
+    "Professions",
+    "Alchemy"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Superior Mana Potion"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 1,
+     "old": 2,
+     "unit": "",
+     "old_unit": ""
+    },
+    {
+     "new": 1,
+     "old": 2,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    1,
+    2
+   ],
+   "text": "Superior Mana Potion now requires 1 Sungrass (was 2) and 1 Blindweed (was 2).",
+   "h": "dcecd7f16885"
+  },
+  {
+   "path": [
+    "Professions",
+    "Alchemy"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Mighty Rage Potion"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 2,
+     "old": 3,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    2,
+    3
+   ],
+   "text": "Mighty Rage Potion now requires 2 Gromsblood (was 3).",
+   "h": "69fc8cbcfe29"
+  },
+  {
+   "path": [
+    "Professions",
+    "Alchemy"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Major Mender’s Potion"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 2,
+     "old": 3,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    2,
+    3
+   ],
+   "text": "Major Mender’s Potion now requires 2 Dreamfoil (was 3) and a Crystal Vial (was Imbued Vial).",
+   "h": "21d01cb65e4b"
+  },
+  {
+   "path": [
+    "Professions",
+    "Alchemy"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Major Frenzy Potion"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 2,
+     "old": 3,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    2,
+    3
+   ],
+   "text": "Major Frenzy Potion now requires 2 Plaguebloom (was 3) and a Crystal Vial (was Imbued Vial).",
+   "h": "8868436ba2ae"
+  },
+  {
+   "path": [
+    "Professions",
+    "Alchemy"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Major Spellblasting Potion"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Major Spellblasting Potion now requires a Crystal Vial (was Imbued Vial).",
+   "h": "0047278153f8"
+  },
+  {
+   "path": [
+    "Rewards",
+    "Damaged Undermine Supply Crate"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Now provides significantly increased yields across the crate’s material pool, with stronger weighting toward high-demand raiding herbs.",
+   "h": "2f44a79763f3"
+  },
+  {
+   "path": [
+    "Rewards",
+    "Damaged Undermine Supply Crate"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Now"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Now has a substantially increased chance to contain a rare bonus material in each crate.",
+   "h": "9a6411dba9a8"
+  },
+  {
+   "path": [
+    "Rewards",
+    "Damaged Undermine Supply Crate"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Now contains Dark Rune and Death Lotus and an increased yield of existing rare drops.",
+   "h": "00cf5418de51"
+  },
+  {
+   "path": [
+    "Rewards",
+    "Damaged Undermine Supply Crate"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "no_longer",
+   "pairs": [],
+   "nums": [],
+   "text": "No longer rewards Raw Winter Squid, Stonescale Eel, Devilsaur Leather, or Huge Emerald.",
+   "h": "1cce95bb54be"
+  }
+ ],
+ "new_lines": [
+  "78bb3bfe301b",
+  "1d51ad6893de",
+  "b3072481d83b",
+  "8b8f2b850851",
+  "1b9b5a302526",
+  "27f9d305e9ab",
+  "d18371c6b308",
+  "ff0c5f3b83fc",
+  "04210919db11",
+  "d075e1dc6995",
+  "1073a80713c5",
+  "350a0b04bb7d",
+  "ee265db523dd",
+  "631f08fd6d8f",
+  "d86947c8244c",
+  "a97d646a7a65",
+  "5aee4ccae425",
+  "cb41aa55d7ae",
+  "ed6e81b4b6a8",
+  "c4bd5ecce9ee",
+  "ca436ee75926",
+  "adbf48aafdbe",
+  "fbf6b91a977a",
+  "dcecd7f16885",
+  "69fc8cbcfe29",
+  "21d01cb65e4b",
+  "8868436ba2ae",
+  "0047278153f8",
+  "2f44a79763f3",
+  "9a6411dba9a8",
+  "00cf5418de51",
+  "1cce95bb54be",
+  "5dccaae4256f",
+  "83eef1b622f1"
+ ],
+ "gone_lines": [],
+ "outdated": [],
+ "to_check": [],
+ "check": [
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Flask of the Titans",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 20,
+     "old": 30,
+     "unit": "",
+     "old_unit": ""
+    },
+    {
+     "new": 6,
+     "old": 10,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "b3072481d83b",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Flask of Distilled Wisdom",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 20,
+     "old": 30,
+     "unit": "",
+     "old_unit": ""
+    },
+    {
+     "new": 6,
+     "old": 10,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "8b8f2b850851",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Flask of Supreme Power",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 20,
+     "old": 30,
+     "unit": "",
+     "old_unit": ""
+    },
+    {
+     "new": 6,
+     "old": 10,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "1b9b5a302526",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Flask of Chromatic Resistance",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 20,
+     "old": 30,
+     "unit": "",
+     "old_unit": ""
+    },
+    {
+     "new": 6,
+     "old": 10,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "27f9d305e9ab",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Greater Mageblood Elixir",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 2,
+     "old": 3,
+     "unit": "",
+     "old_unit": ""
+    },
+    {
+     "new": 1,
+     "old": 2,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "d18371c6b308",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Elixir of the Phalanx",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 2,
+     "old": 4,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "ff0c5f3b83fc",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Elixir of Ferocity",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 2,
+     "old": 3,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "04210919db11",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Elixir of Cunning",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 1,
+     "old": 2,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "d075e1dc6995",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Elixir of the Grizzly",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 2,
+     "old": 3,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "1073a80713c5",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Elixir of the Whale",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 2,
+     "old": 3,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "350a0b04bb7d",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Elixir of Sages",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 3,
+     "old": 4,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "ee265db523dd",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Elixir of the Owl",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 3,
+     "old": 4,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "631f08fd6d8f",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Elixir of Shadow Power",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 2,
+     "old": 3,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "d86947c8244c",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Greater Arcane Elixir",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 2,
+     "old": 3,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "a97d646a7a65",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Elixir of Nature Power",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 3,
+     "old": 4,
+     "unit": "",
+     "old_unit": ""
+    },
+    {
+     "new": 1,
+     "old": 2,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "5aee4ccae425",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Elixir of Wicked Regeneration",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 1,
+     "old": 2,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "cb41aa55d7ae",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Elixir of Greater Spirit",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 2,
+     "old": 3,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "ed6e81b4b6a8",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Greater Cleric’s Elixir",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 2,
+     "old": 3,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "c4bd5ecce9ee",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Elixir of Greater Fortitude",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 3,
+     "old": 4,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "ca436ee75926",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Distilled Firewater",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 1,
+     "old": 2,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "adbf48aafdbe",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Major Mana Potion",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 2,
+     "old": 3,
+     "unit": "",
+     "old_unit": ""
+    },
+    {
+     "new": 1,
+     "old": 2,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "fbf6b91a977a",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Superior Mana Potion",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 1,
+     "old": 2,
+     "unit": "",
+     "old_unit": ""
+    },
+    {
+     "new": 1,
+     "old": 2,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "dcecd7f16885",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Mighty Rage Potion",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 2,
+     "old": 3,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "69fc8cbcfe29",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Major Mender’s Potion",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 2,
+     "old": 3,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "21d01cb65e4b",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Major Frenzy Potion",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 2,
+     "old": 3,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "8868436ba2ae",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Major Spellblasting Potion",
+   "kind": "changed",
+   "pairs": [],
+   "h": "0047278153f8",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Now",
+   "kind": "changed",
+   "pairs": [],
+   "h": "9a6411dba9a8",
+   "findings": [],
+   "sources": []
+  }
+ ],
+ "detected_at": "2026-12-11T22:11:06Z"
+}

@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-11T22:01:00Z",
+ "last_run": "2026-12-11T22:11:03Z",
  "posts": {
   "art-24301455": {
    "checked": "2026-10-29T20:21:03Z",
@@ -1380,7 +1380,7 @@
    "version": 1
   },
   "eu-631316-1": {
-   "checked": "2026-12-11T22:01:00Z",
+   "checked": "2026-12-11T22:11:03Z",
    "lines": [
     "b980faad67e4",
     "551f003b8fd3",
@@ -1518,7 +1518,7 @@
    "version": 5
   },
   "eu-631316-10": {
-   "checked": "2026-12-11T22:01:00Z",
+   "checked": "2026-12-11T22:11:03Z",
    "lines": [
     "65ad0c5dbf28",
     "ce9a126c7693",
@@ -1536,7 +1536,7 @@
    "version": 1
   },
   "eu-631316-4": {
-   "checked": "2026-12-11T22:01:00Z",
+   "checked": "2026-12-11T22:11:03Z",
    "lines": [
     "a9f91ef9a1d3",
     "3f0687de02e8",
@@ -1691,7 +1691,7 @@
    "version": 3
   },
   "eu-631316-5": {
-   "checked": "2026-12-11T22:01:00Z",
+   "checked": "2026-12-11T22:11:03Z",
    "lines": [
     "862affbc3ad5",
     "3e1771b3fd67",
@@ -1829,7 +1829,7 @@
    "version": 1
   },
   "eu-631316-6": {
-   "checked": "2026-12-11T22:01:00Z",
+   "checked": "2026-12-11T22:11:03Z",
    "lines": [
     "ba02c8dc2b40",
     "cdd748e437cc",
@@ -2067,7 +2067,7 @@
    "version": 2
   },
   "eu-631316-7": {
-   "checked": "2026-12-11T22:01:00Z",
+   "checked": "2026-12-11T22:11:03Z",
    "lines": [
     "c2f53382556d",
     "157b13cf95b2",
@@ -2095,7 +2095,7 @@
    "version": 4
   },
   "eu-631316-8": {
-   "checked": "2026-12-11T22:01:00Z",
+   "checked": "2026-12-11T22:11:03Z",
    "lines": [
     "180749eee47d",
     "57c724e3010c",
@@ -2112,7 +2112,7 @@
    "version": 2
   },
   "eu-631316-9": {
-   "checked": "2026-12-11T22:01:00Z",
+   "checked": "2026-12-11T22:11:03Z",
    "lines": [
     "eabd14472cc2",
     "e75ab1fa1bb9",
@@ -4381,6 +4381,49 @@
    "url": "https://eu.forums.blizzard.com/en/wow/t/wow-forever-raid-adjustments-%E2%80%93-10-december/649917/1",
    "version": 2
   },
+  "eu-650246-1": {
+   "checked": "2026-12-11T22:11:03Z",
+   "lines": [
+    "78bb3bfe301b",
+    "1d51ad6893de",
+    "b3072481d83b",
+    "8b8f2b850851",
+    "1b9b5a302526",
+    "27f9d305e9ab",
+    "d18371c6b308",
+    "ff0c5f3b83fc",
+    "04210919db11",
+    "d075e1dc6995",
+    "1073a80713c5",
+    "350a0b04bb7d",
+    "ee265db523dd",
+    "631f08fd6d8f",
+    "d86947c8244c",
+    "a97d646a7a65",
+    "5aee4ccae425",
+    "cb41aa55d7ae",
+    "ed6e81b4b6a8",
+    "c4bd5ecce9ee",
+    "ca436ee75926",
+    "adbf48aafdbe",
+    "fbf6b91a977a",
+    "dcecd7f16885",
+    "69fc8cbcfe29",
+    "21d01cb65e4b",
+    "8868436ba2ae",
+    "0047278153f8",
+    "2f44a79763f3",
+    "9a6411dba9a8",
+    "00cf5418de51",
+    "1cce95bb54be"
+   ],
+   "seen": "2026-12-11T22:11:03Z",
+   "sha": "cacd37fd67f3f563ae7f35db2fdd3b67eca6b5ff69e71aabaa854a5b88ffd824",
+   "title": "Adjustments to Consumables are Now Live - 11 December",
+   "updated_at": "2026-12-11T22:09:07.924Z",
+   "url": "https://eu.forums.blizzard.com/en/wow/t/adjustments-to-consumables-are-now-live-11-december/650246/1",
+   "version": 1
+  },
   "us-2352595-1": {
    "checked": "2026-10-29T06:20:58Z",
    "lines": [],
@@ -4532,7 +4575,7 @@
    "version": 3
   },
   "us-2360696-1": {
-   "checked": "2026-12-11T22:01:00Z",
+   "checked": "2026-12-11T22:11:03Z",
    "lines": [
     "b980faad67e4",
     "551f003b8fd3",
@@ -4670,7 +4713,7 @@
    "version": 5
   },
   "us-2360696-10": {
-   "checked": "2026-12-11T22:01:00Z",
+   "checked": "2026-12-11T22:11:03Z",
    "lines": [
     "65ad0c5dbf28",
     "ce9a126c7693",
@@ -4688,7 +4731,7 @@
    "version": 1
   },
   "us-2360696-4": {
-   "checked": "2026-12-11T22:01:00Z",
+   "checked": "2026-12-11T22:11:03Z",
    "lines": [
     "a9f91ef9a1d3",
     "3f0687de02e8",
@@ -4843,7 +4886,7 @@
    "version": 4
   },
   "us-2360696-5": {
-   "checked": "2026-12-11T22:01:00Z",
+   "checked": "2026-12-11T22:11:03Z",
    "lines": [
     "862affbc3ad5",
     "3e1771b3fd67",
@@ -4981,7 +5024,7 @@
    "version": 1
   },
   "us-2360696-6": {
-   "checked": "2026-12-11T22:01:00Z",
+   "checked": "2026-12-11T22:11:03Z",
    "lines": [
     "ba02c8dc2b40",
     "cdd748e437cc",
@@ -5219,7 +5262,7 @@
    "version": 2
   },
   "us-2360696-7": {
-   "checked": "2026-12-11T22:01:00Z",
+   "checked": "2026-12-11T22:11:03Z",
    "lines": [
     "c2f53382556d",
     "157b13cf95b2",
@@ -5247,7 +5290,7 @@
    "version": 4
   },
   "us-2360696-8": {
-   "checked": "2026-12-11T22:01:00Z",
+   "checked": "2026-12-11T22:11:03Z",
    "lines": [
     "180749eee47d",
     "57c724e3010c",
@@ -5264,7 +5307,7 @@
    "version": 2
   },
   "us-2360696-9": {
-   "checked": "2026-12-11T22:01:00Z",
+   "checked": "2026-12-11T22:11:03Z",
    "lines": [
     "eabd14472cc2",
     "e75ab1fa1bb9",
@@ -7739,6 +7782,49 @@
    "updated_at": "2026-12-10T23:29:00.610Z",
    "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-adjustments-%E2%80%93-december-10/2446356/1",
    "version": 2
+  },
+  "us-2447585-1": {
+   "checked": "2026-12-11T22:11:03Z",
+   "lines": [
+    "78bb3bfe301b",
+    "1d51ad6893de",
+    "b3072481d83b",
+    "8b8f2b850851",
+    "1b9b5a302526",
+    "27f9d305e9ab",
+    "d18371c6b308",
+    "ff0c5f3b83fc",
+    "04210919db11",
+    "d075e1dc6995",
+    "1073a80713c5",
+    "350a0b04bb7d",
+    "ee265db523dd",
+    "631f08fd6d8f",
+    "d86947c8244c",
+    "a97d646a7a65",
+    "5aee4ccae425",
+    "cb41aa55d7ae",
+    "ed6e81b4b6a8",
+    "c4bd5ecce9ee",
+    "ca436ee75926",
+    "adbf48aafdbe",
+    "fbf6b91a977a",
+    "dcecd7f16885",
+    "69fc8cbcfe29",
+    "21d01cb65e4b",
+    "8868436ba2ae",
+    "0047278153f8",
+    "2f44a79763f3",
+    "9a6411dba9a8",
+    "00cf5418de51",
+    "1cce95bb54be"
+   ],
+   "seen": "2026-12-11T22:11:03Z",
+   "sha": "cacd37fd67f3f563ae7f35db2fdd3b67eca6b5ff69e71aabaa854a5b88ffd824",
+   "title": "Adjustments to Consumables are Now Live - December 11",
+   "updated_at": "2026-12-11T22:09:00.719Z",
+   "url": "https://us.forums.blizzard.com/en/wow/t/adjustments-to-consumables-are-now-live-december-11/2447585/1",
+   "version": 1
   }
  },
  "published": {
@@ -7794,7 +7880,8 @@
   "us-2438971-1": "84c5a687",
   "us-2439601-1": "b739466b",
   "us-2446059-1": "e3b0c442",
-  "us-2446356-1": "e18c5b90"
+  "us-2446356-1": "e18c5b90",
+  "us-2447585-1": "cacd37fd"
  },
  "requests": 14,
  "sources": {
@@ -7942,31 +8029,31 @@
    "err": "TimeoutError: The read operation timed out",
    "err_at": "2026-12-08T19:11:24Z",
    "fails": 0,
-   "ok": "2026-12-11T22:01:00Z"
+   "ok": "2026-12-11T22:11:02Z"
   },
   "eu:c/wow-forever-beta-discussion/362": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-10T07:40:59Z",
    "fails": 0,
-   "ok": "2026-12-11T22:00:54Z"
+   "ok": "2026-12-11T22:11:00Z"
   },
   "eu:c/wow-forever-beta-discussion/362/new": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-07T09:11:02Z",
    "fails": 0,
-   "ok": "2026-12-11T22:00:55Z"
+   "ok": "2026-12-11T22:11:01Z"
   },
   "eu:c/wow-forever/359": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-07T11:11:04Z",
    "fails": 0,
-   "ok": "2026-12-11T22:00:52Z"
+   "ok": "2026-12-11T22:10:58Z"
   },
   "eu:c/wow-forever/359/new": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-10T07:40:56Z",
    "fails": 0,
-   "ok": "2026-12-11T22:00:53Z"
+   "ok": "2026-12-11T22:10:59Z"
   },
   "eu:t/628701": {
    "fails": 0,
@@ -8024,7 +8111,7 @@
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-10T07:01:06Z",
    "fails": 0,
-   "ok": "2026-12-11T22:00:57Z"
+   "ok": "2026-12-11T22:11:01Z"
   },
   "eu:t/631603": {
    "fails": 0,
@@ -9978,29 +10065,33 @@
    "fails": 0,
    "ok": "2026-12-11T22:00:59Z"
   },
+  "eu:t/650246": {
+   "fails": 0,
+   "ok": "2026-12-11T22:11:02Z"
+  },
   "us:c/wow-forever-beta-discussion/349": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-09T08:41:04Z",
    "fails": 0,
-   "ok": "2026-12-11T22:00:48Z"
+   "ok": "2026-12-11T22:10:54Z"
   },
   "us:c/wow-forever-beta-discussion/349/new": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-08T11:20:56Z",
    "fails": 0,
-   "ok": "2026-12-11T22:00:49Z"
+   "ok": "2026-12-11T22:10:55Z"
   },
   "us:c/wow-forever/346": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-09T08:41:00Z",
    "fails": 0,
-   "ok": "2026-12-11T22:00:47Z"
+   "ok": "2026-12-11T22:10:52Z"
   },
   "us:c/wow-forever/346/new": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-09T08:41:02Z",
    "fails": 0,
-   "ok": "2026-12-11T22:00:47Z"
+   "ok": "2026-12-11T22:10:52Z"
   },
   "us:t/2352595": {
    "fails": 0,
@@ -10066,7 +10157,7 @@
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-02T09:21:03Z",
    "fails": 0,
-   "ok": "2026-12-11T22:00:50Z"
+   "ok": "2026-12-11T22:10:55Z"
   },
   "us:t/2361993": {
    "fails": 0,
@@ -10136,7 +10227,7 @@
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-02T10:00:56Z",
    "fails": 0,
-   "ok": "2026-12-11T22:00:50Z"
+   "ok": "2026-12-11T22:10:56Z"
   },
   "us:t/2381433": {
    "fails": 0,
@@ -11527,6 +11618,10 @@
   "us:t/2446356/posts": {
    "fails": 0,
    "ok": "2026-12-11T21:00:55Z"
+  },
+  "us:t/2447585": {
+   "fails": 0,
+   "ok": "2026-12-11T22:10:57Z"
   }
  },
  "topics": {
@@ -11941,6 +12036,7 @@
   "eu-649877": "2026-12-10T21:49:33.050Z|5",
   "eu-649889": "2026-12-10T21:12:28.318Z|7",
   "eu-649917": "2026-12-11T21:52:28.825Z|192",
+  "eu-650246": "2026-12-11T22:07:06.930Z|1",
   "us-2352595": "2026-10-29T06:19:20.777Z|92",
   "us-2352687": "2026-10-08T21:38:40.335Z|7",
   "us-2354050": "2026-11-02T18:17:46.443Z|730",
@@ -12176,6 +12272,7 @@
   "us-2444945": "2026-12-11T02:15:35.795Z|25",
   "us-2446059": "2026-12-11T21:50:17.314Z|72",
   "us-2446092": "2026-12-10T23:07:32.079Z|217",
-  "us-2446356": "2026-12-11T20:55:19.490Z|508"
+  "us-2446356": "2026-12-11T20:55:19.490Z|508",
+  "us-2447585": "2026-12-11T22:10:45.507Z|11"
  }
 }
