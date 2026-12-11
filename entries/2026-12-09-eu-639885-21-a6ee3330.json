@@ -1,0 +1,245 @@
+{
+ "event": "edit",
+ "key": "eu-639885-21",
+ "source": "forum",
+ "region": "eu",
+ "topic": 639885,
+ "post": 21,
+ "url": "https://eu.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-10-2026/639885/21",
+ "title": "WoW: Forever Hotfixes - December 10, 2026",
+ "author": "Kaivax",
+ "role": "Community Manager",
+ "created_at": "2026-12-09T21:49:59.818Z",
+ "updated_at": "2026-12-09T22:40:03.200Z",
+ "version": 2,
+ "category": 360,
+ "beta": false,
+ "sha": "a6ee3330e09129194766f0d76a553ed699e1b498bd79f4d0ca697c93e80613a7",
+ "twin_of": "art-24315281",
+ "also": [],
+ "short_news": {
+  "date": "2026-12-09",
+  "at": "2026-12-09T21:49:59Z",
+  "url": "https://eu.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-10-2026/639885/21",
+  "title_en": "WoW: Forever Hotfixes - December 10, 2026",
+  "kind": "hotfixes",
+  "beta": false
+ },
+ "changes": [
+  {
+   "path": [
+    "Dungeons",
+    "Stratholme"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Premium Grimm Tobacco should now consistently spawn Ezra Grimm.",
+   "h": "eb3e9ea55791"
+  },
+  {
+   "path": [
+    "Dungeons",
+    "Stratholme"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    40
+   ],
+   "text": "Grand Crusader Dathrohan should now always transform when his health reaches 40%.",
+   "h": "602af9e4c429"
+  },
+  {
+   "path": [
+    "Items and Spells"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Thunder Bluff",
+    "Darnassus",
+    "Undercity",
+    "Ironforge",
+    "Orgrimmar"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "The Warchief’s Blessing, Might of Stormwind, and Rallying Cry of the Dragonslayer world buffs now affect players in all capital cities (Orgrimmar, Undercity, Thunder Bluff, Stormwind, Ironforge, and Darnassus).",
+   "h": "a7de67e09cf8"
+  },
+  {
+   "path": [
+    "Items and Spells"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Redridge Mountains",
+    "Elwynn Forest",
+    "The Barrens",
+    "Westfall",
+    "Durotar"
+   ],
+   "kind": "no_longer",
+   "pairs": [],
+   "nums": [],
+   "text": "Warchief’s Blessing and Might of Stormwind no longer affect players in Durotar, The Barrens, Elwynn Forest, Westfall, or Redridge Mountains.",
+   "h": "8e5cc1bec39d"
+  },
+  {
+   "path": [
+    "Items and Spells",
+    "Warchief’s Blessing and Might of Stormwind no longer affect "
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Orgrimmar"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [],
+   "text": "Developers’ notes: These adjustments stem from our goal of protecting and nurturing social experiences, leaning in on the shared moment of celebrating in capital cities where players naturally gather before heading off to their next adventure. We also want all of the cities to be relevant places for obtaining these powerful benefits - not just Stormwind and Orgrimmar. We also recognize that having the Warchief’s Blessing and Might of Stormwind go to the low-level human and orc zones in a realmless world meant that low-level characters were perpetually powered up in a way that trivialized the early leveling experience and could create pressure to level only in those zones. A new character can still travel to their nearby capital city to obtain this buff.",
+   "h": "08e12fb29a05"
+  },
+  {
+   "path": [
+    "Items and Spells"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Darkmoon Faire Decks are now operational.",
+   "h": "92618d748fba"
+  },
+  {
+   "path": [
+    "Professions",
+    "Enchanting"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Enchant Bracer",
+    "Deflection"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 5,
+     "old": 2,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    2,
+    5
+   ],
+   "text": "Enchant Bracer - Lesser Deflection and Enchant Necklace - Deflection now grant their stated +5 Defense (was incorrectly +2).",
+   "h": "66010000e191"
+  },
+  {
+   "path": [
+    "Quests"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Alcaz Prison"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "“The Man in the Iron Chains\" can now be handed in to Mason Connery at the entrance to Alcaz Prison after being freed from his cell near the final boss of the dungeon.",
+   "h": "597cc5a326a6"
+  },
+  {
+   "path": [
+    "Quests"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Paladin players may now purchase “The Bloody Missive” quest starter item from Bartender Lillian at the Theramore Inn if they fail to loot the item or lose the item after completing the quest “Elrick, Paladin of the Silver Hand”.",
+   "h": "eaf502fc31d2"
+  },
+  {
+   "path": [
+    "Quests"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Searing Gorge"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Searing Gorge - Significantly reduced the time it takes for players to be eligible to loot the Twilight Artifact for the quest “Release Them”.",
+   "h": "5b24369635de"
+  }
+ ],
+ "new_lines": [
+  "5b24369635de"
+ ],
+ "gone_lines": [
+  "d8be64c67ac9"
+ ],
+ "outdated": [],
+ "to_check": [
+  "guides/leveling/"
+ ],
+ "check": [
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Searing Gorge",
+   "kind": "changed",
+   "pairs": [],
+   "h": "5b24369635de",
+   "findings": [
+    {
+     "page": "guides/leveling/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Searing Gorge, Blasted Lands, Azshara, from 48 Un’Goro Crater and Felwood"
+    }
+   ],
+   "sources": [
+    "content/guides.py:797",
+    "content/guides.py:798",
+    "content/guides.py:799",
+    "content/guides.py:817",
+    "content/guides.py:818",
+    "content/guides.py:819"
+   ]
+  }
+ ],
+ "detected_at": "2026-12-11T02:22:29Z"
+}
