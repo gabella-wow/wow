@@ -1,0 +1,259 @@
+{
+ "event": "new",
+ "key": "art-24319212",
+ "source": "article",
+ "region": "us",
+ "topic": null,
+ "post": null,
+ "url": "https://worldofwarcraft.blizzard.com/en-us/news/24319212/wow-forever-raids-are-now-live-forever-podcast-midnight-season-3-delves-and-more-in-wow-weekly",
+ "title": "WoW: Forever Raids Are Now Live, Forever Podcast, Midnight Season 3 Delves, and More in WoW Weekly",
+ "author": "Blizzard Entertainment",
+ "role": "Blizzard News",
+ "created_at": "2026-12-11T18:00:00.000Z",
+ "updated_at": null,
+ "version": null,
+ "category": null,
+ "beta": false,
+ "sha": "79a62d037aa06cc370c2d950b85c1a1cb13780e8f128666efa7ff6f8b1df6e9c",
+ "twin_of": null,
+ "also": [],
+ "short_news": {
+  "date": "2026-12-11",
+  "at": "2026-12-11T18:00:00Z",
+  "url": "https://worldofwarcraft.blizzard.com/en-us/news/24319212/wow-forever-raids-are-now-live-forever-podcast-midnight-season-3-delves-and-more-in-wow-weekly",
+  "title_en": "WoW: Forever Raids Are Now Live, Forever Podcast, Midnight Season 3 Delves, and More in WoW Weekly",
+  "kind": "article",
+  "beta": false
+ },
+ "changes": [
+  {
+   "path": [
+    "World of Warcraft: Forever Raids Now Live!"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "World of Warcraft",
+    "Azeroth"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [],
+   "text": "World of Warcraft: Forever invites adventurers to journey deeper into Azeroth, where familiar places hold new challenges and stories waiting to be discovered.",
+   "h": "b4fe423fcf51"
+  },
+  {
+   "path": [
+    "World of Warcraft: Forever Raids Now Live!"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Onyxia’s Lair"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [
+    60
+   ],
+   "text": "Put your preparation, teamwork, and class mastery to the test, and learn where to find each level 60 raid, how many players you’ll need, and how to earn the Drakefire Amulet required to enter Onyxia’s Lair.",
+   "h": "23af71106407"
+  },
+  {
+   "path": [
+    "Watch the WoW: Forever Podcast – Design Philosophy and More"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Join WoW"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [],
+   "text": "Join WoW: Forever Podcast host Countdown To Classic along with Senior Game Designer Josh Greenfield, Lead Software Engineer Nora Mills, and Principal Game Designer Kris Zierhut as they tap into design philosophy and more.",
+   "h": "56f40b7409de"
+  },
+  {
+   "path": [
+    "Watch the WoW: Forever Podcast – Design Philosophy and More"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Watch"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Watch now and be sure to tune in again in January for the next episode of the WoW: Forever Podcast",
+   "h": "93da1ac9e458"
+  },
+  {
+   "path": [
+    "Watch the WoW: Forever Short Story, “The Road to Eternity”"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Mount Hyjal"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [],
+   "text": "Amid the majestic Mount Hyjal, charismatic leader Blackthorne rallies his followers with promises of destiny, freedom, and eternal life. As their faith in his vision grows, so do questions about the true cost of power—and what it really takes to become the Wild King.",
+   "h": "c723296c5cef"
+  },
+  {
+   "path": [
+    "Take up Astalor’s Challenge in Midnight Season 3 Delves"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Astalor’s Challenge"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Astalor’s Challenge is ready for you to test now on the Public Test Realm (PTR).",
+   "h": "d1e6798550f1"
+  },
+  {
+   "path": [
+    "Get the World of Warcraft® Celebration Bundle Through January 5"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Azeroth"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [],
+   "text": "Dress the part of an explorer with the Renowned Explorer’s Tabard, Rucksack, and Attire. Make your next journey through Azeroth even more memorable by taking the scenic route atop the Explorer’s Dunetrekker or Explorer’s Jungle Hopper, with Rikki and the Jade Tiger joining you for the ride.",
+   "h": "794ef22dcdf0"
+  }
+ ],
+ "new_lines": [
+  "b4fe423fcf51",
+  "23af71106407",
+  "8ba01d5d5c1c",
+  "56f40b7409de",
+  "93da1ac9e458",
+  "c723296c5cef",
+  "8430d0fe44f2",
+  "3b93e175febf",
+  "d1e6798550f1",
+  "8ba01d5d5c1c",
+  "794ef22dcdf0",
+  "66a0e42ed82a",
+  "c5c81b0da1ec",
+  "0a020b38a319",
+  "512a4286dee6"
+ ],
+ "gone_lines": [],
+ "outdated": [],
+ "to_check": [
+  "guides/dungeons/blackfathom-deeps/",
+  "guides/dungeons/excavation-site-wetlands/",
+  "guides/dungeons/the-stockade/",
+  "guides/spec-mage-arcane/",
+  "guides/spec-mage-fire/",
+  "guides/spec-mage-frost/",
+  "guides/spec-warlock-affliction/",
+  "guides/spec-warlock-demonology/",
+  "guides/spec-warlock-destruction/"
+ ],
+ "check": [
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Watch",
+   "kind": "changed",
+   "pairs": [],
+   "h": "93da1ac9e458",
+   "findings": [
+    {
+     "page": "guides/dungeons/blackfathom-deeps/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Watch the breath bar"
+    },
+    {
+     "page": "guides/dungeons/excavation-site-wetlands/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Watch your threat"
+    },
+    {
+     "page": "guides/dungeons/the-stockade/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Watch your threat"
+    },
+    {
+     "page": "guides/spec-mage-arcane/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Watch Master's Cloak23 armor, +7 stamina — Quest: Morbent FelAlliance"
+    },
+    {
+     "page": "guides/spec-mage-fire/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Watch Master's Cloak23 armor, +7 stamina — Quest: Morbent FelAlliance"
+    },
+    {
+     "page": "guides/spec-mage-frost/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Watch Master's Cloak23 armor, +7 stamina — Quest: Morbent FelAlliance"
+    },
+    {
+     "page": "guides/spec-warlock-affliction/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Watch Master's Cloak23 armor, +7 stamina — Quest: Morbent FelAlliance"
+    },
+    {
+     "page": "guides/spec-warlock-demonology/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Watch Master's Cloak23 armor, +7 stamina — Quest: Morbent FelAlliance"
+    },
+    {
+     "page": "guides/spec-warlock-destruction/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Watch Master's Cloak23 armor, +7 stamina — Quest: Morbent FelAlliance"
+    }
+   ],
+   "sources": [
+    "content/dungeon_pages.py:1068",
+    "content/dungeon_pages.py:1216",
+    "content/dungeon_pages.py:1347"
+   ]
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Astalor’s Challenge",
+   "kind": "changed",
+   "pairs": [],
+   "h": "d1e6798550f1",
+   "findings": [],
+   "sources": []
+  }
+ ],
+ "detected_at": "2026-12-11T18:01:02Z"
+}
