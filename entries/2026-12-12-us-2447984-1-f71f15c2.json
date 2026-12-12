@@ -1,0 +1,988 @@
+{
+ "event": "new",
+ "key": "us-2447984-1",
+ "source": "forum",
+ "region": "us",
+ "topic": 2447984,
+ "post": 1,
+ "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984/1",
+ "title": "WoW Forever Class Tuning Incoming - December 15",
+ "author": "Kaivax",
+ "role": "Community Manager",
+ "created_at": "2026-12-12T05:55:21.882Z",
+ "updated_at": "2026-12-12T05:55:21.882Z",
+ "version": 1,
+ "category": 347,
+ "beta": false,
+ "sha": "f71f15c22b7309d9f760a5f8473283a14401bd1e907a7b79d814ebbb8fcdb2cd",
+ "twin_of": null,
+ "also": [
+  "https://eu.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-16-december/650314/1"
+ ],
+ "short_news": {
+  "date": "2026-12-12",
+  "at": "2026-12-12T05:55:21Z",
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984/1",
+  "title_en": "WoW Forever Class Tuning Incoming - December 15",
+  "kind": "post",
+  "beta": false
+ },
+ "changes": [
+  {
+   "path": [
+    "Classes",
+    "Paladin"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "paladin"
+   },
+   "abilities": [
+    "Holy Shock"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    100
+   ],
+   "text": "Holy Shock base healing (before spell power) increased by 100%.",
+   "h": "fcbc773abbb0"
+  },
+  {
+   "path": [
+    "Classes",
+    "Paladin"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "paladin"
+   },
+   "abilities": [
+    "Oath of Light",
+    "Flash of Light",
+    "Holy Shock"
+   ],
+   "kind": "no_longer",
+   "pairs": [
+    {
+     "new": 600,
+     "old": 345,
+     "unit": "",
+     "old_unit": ""
+    },
+    {
+     "new": 350,
+     "old": 175,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    74,
+    100,
+    175,
+    345,
+    350,
+    600
+   ],
+   "text": "Oath of Light bonus to Holy Shock increased by 74%, making the bonus at max level 600 (was 345). Bonus to Flash of Light increased by 100%, making the bonus at max level 350 (was 175). Oath of Light no longer has a Mana cost.",
+   "h": "b7f6a3b0c50d"
+  },
+  {
+   "path": [
+    "Classes",
+    "Paladin"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "paladin"
+   },
+   "abilities": [
+    "Infusion of Light",
+    "Holy Light"
+   ],
+   "kind": "no_longer",
+   "pairs": [],
+   "nums": [
+    1,
+    15
+   ],
+   "text": "Infusion of Light no longer has charges and now reduces the cast time of Holy Light by 1 second for the full 15 seconds.",
+   "h": "cf930c4d8879"
+  },
+  {
+   "path": [
+    "Classes",
+    "Paladin"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "paladin"
+   },
+   "abilities": [
+    "Illumination",
+    "Flash of Light",
+    "Light’s Vigil",
+    "Holy Light",
+    "Holy Shock"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    50,
+    70
+   ],
+   "text": "Illumination now refunds 70% of the base mana cost of Flash of Light, Holy Light, Light’s Vigil, or Holy Shock (was a 50% mana refund).",
+   "h": "f3bd2db27f8e"
+  },
+  {
+   "path": [
+    "Classes",
+    "Paladin"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "paladin"
+   },
+   "abilities": [
+    "Light’s Vigil"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Light’s Vigil (all ranks) mana cost reduced by 20%.",
+   "h": "9a895301d16e"
+  },
+  {
+   "path": [
+    "Classes",
+    "Priest"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "priest"
+   },
+   "abilities": [
+    "Power Word: Shield",
+    "Soul Warding"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 60,
+     "old": 15,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "nums": [
+    15,
+    60
+   ],
+   "text": "Soul Warding mana discount to Power Word: Shield increased to 60% (was 15%).",
+   "h": "b171b2c25ad6"
+  },
+  {
+   "path": [
+    "Classes",
+    "Priest"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "priest"
+   },
+   "abilities": [
+    "Penance"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    100
+   ],
+   "text": "Penance base healing increased by 100%.",
+   "h": "a788dbc3af8f"
+  },
+  {
+   "path": [
+    "Classes",
+    "Priest"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "priest"
+   },
+   "abilities": [
+    "Power Infusion"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Power Infusion now also always applies its effect to the Priest as well as the Priest’s target.",
+   "h": "c18b16087638"
+  },
+  {
+   "path": [
+    "Classes",
+    "Priest"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "priest"
+   },
+   "abilities": [
+    "Power Word",
+    "Power Infusion"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Power Word: Shield now receives the benefits of Power Infusion.",
+   "h": "3ff922c268e4"
+  },
+  {
+   "path": [
+    "Classes",
+    "Shaman"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "shaman"
+   },
+   "abilities": [
+    "Riptide"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 8,
+     "old": 12,
+     "unit": "s",
+     "old_unit": "s"
+    },
+    {
+     "new": 20,
+     "old": 10,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "nums": [
+    8,
+    10,
+    12,
+    20
+   ],
+   "text": "Riptide cooldown reduced to 8 seconds (was 12), and its benefit from spell power increased to 20% per tick (was 10%).",
+   "h": "2e57ead180bf"
+  },
+  {
+   "path": [
+    "Classes",
+    "Shaman"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "shaman"
+   },
+   "abilities": [
+    "Riptide",
+    "Chain Heal"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 50,
+     "old": 25,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "nums": [
+    25,
+    50
+   ],
+   "text": "Riptide now has an initial tick on application, and its bonus to Chain Heal is increased to 50% (was 25%).",
+   "h": "ba096a28390a"
+  },
+  {
+   "path": [
+    "Classes",
+    "Shaman"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "shaman"
+   },
+   "abilities": [
+    "Purification",
+    "Healing Wave",
+    "Chain Heal"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5
+   ],
+   "text": "Purification now also reduces the cast time of Healing Wave and Chain Heal by 0.1/0.2/0.3/0.4/0.5 seconds.",
+   "h": "a542ea9373b5"
+  },
+  {
+   "path": [
+    "Classes",
+    "Shaman"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "shaman"
+   },
+   "abilities": [
+    "Tidal Focus"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 10,
+     "old": 1,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "nums": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    10
+   ],
+   "text": "Tidal Focus mana reduction to healing spells is now 2/4/6/8/10% (was 1/2/3/4/5%).",
+   "h": "3dd0ea440c98"
+  },
+  {
+   "path": [
+    "Classes",
+    "Shaman"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "shaman"
+   },
+   "abilities": [
+    "Mana Tide Totem"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Mana Tide Totem mana granted increased by 25%.",
+   "h": "dfe896d44d77"
+  }
+ ],
+ "new_lines": [
+  "fcbc773abbb0",
+  "b7f6a3b0c50d",
+  "cf930c4d8879",
+  "f3bd2db27f8e",
+  "9a895301d16e",
+  "b171b2c25ad6",
+  "a788dbc3af8f",
+  "c18b16087638",
+  "3ff922c268e4",
+  "2e57ead180bf",
+  "ba096a28390a",
+  "a542ea9373b5",
+  "3dd0ea440c98",
+  "dfe896d44d77",
+  "bc58719c2d2d"
+ ],
+ "gone_lines": [],
+ "outdated": [
+  "classes/shaman/"
+ ],
+ "to_check": [
+  "assets/hero/en.json",
+  "classes/paladin/",
+  "classes/priest/",
+  "classes/shaman/",
+  "guides/best-race/",
+  "guides/builds-paladin/",
+  "guides/builds-priest/",
+  "guides/builds-shaman/",
+  "guides/changes/",
+  "guides/leveling-paladin/",
+  "guides/leveling-priest/",
+  "guides/leveling-shaman/",
+  "guides/spec-paladin-holy/",
+  "guides/spec-paladin-protection/",
+  "guides/spec-paladin-retribution/",
+  "guides/spec-priest-discipline/",
+  "guides/spec-priest-holy/",
+  "guides/spec-priest-shadow/",
+  "guides/spec-shaman-elemental/",
+  "guides/spec-shaman-enhancement/",
+  "guides/spec-shaman-restoration/",
+  "guides/tier-list/"
+ ],
+ "check": [
+  {
+   "subject": {
+    "type": "class",
+    "id": "paladin"
+   },
+   "ability": "Holy Shock",
+   "kind": "changed",
+   "pairs": [],
+   "h": "fcbc773abbb0",
+   "findings": [
+    {
+     "page": "classes/paladin/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Holy Shock, Flash of Light and Holy Light instead of spamming one spell"
+    },
+    {
+     "page": "guides/builds-paladin/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Holy Shock is instant"
+    },
+    {
+     "page": "guides/leveling-paladin/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Holy Shock With spell power gear Opens up only with the Holy Shock talent"
+    },
+    {
+     "page": "guides/spec-paladin-holy/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Holy Shock ×1 · Divine Intellect ×5 · Illumination ×5 · Healing Light ×3 · Reverence ×3. Order of points by level"
+    },
+    {
+     "page": "guides/spec-paladin-protection/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Holy Shock With spell power gear Opens up only with the Holy Shock talent"
+    },
+    {
+     "page": "guides/spec-paladin-retribution/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Holy Shock With spell power gear Opens up only with the Holy Shock talent"
+    }
+   ],
+   "sources": [
+    "content/class_guides.py:245",
+    "content/class_guides.py:339",
+    "content/spec_builds.py:141",
+    "content/spec_builds.py:142",
+    "content/spec_builds.py:150",
+    "content/spec_builds.py:154",
+    "content/spec_builds.py:155",
+    "i18n/en.txt:643",
+    "content/talents/paladin.json:202"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "paladin"
+   },
+   "ability": "Oath of Light",
+   "kind": "no_longer",
+   "pairs": [
+    {
+     "new": 600,
+     "old": 345,
+     "unit": "",
+     "old_unit": ""
+    },
+    {
+     "new": 350,
+     "old": 175,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "b7f6a3b0c50d",
+   "findings": [
+    {
+     "page": "classes/paladin/",
+     "status": "check",
+     "why": "post: no longer …",
+     "seen": "Oath of Light lasts 60 minutes"
+    },
+    {
+     "page": "guides/builds-paladin/",
+     "status": "check",
+     "why": "post: no longer …",
+     "seen": "Oath of Light lasts 60 minutes"
+    },
+    {
+     "page": "guides/changes/",
+     "status": "check",
+     "why": "post: no longer …",
+     "seen": "Oath of Light lasts 60 minutes"
+    },
+    {
+     "page": "guides/tier-list/",
+     "status": "check",
+     "why": "post: no longer …",
+     "seen": "Oath of Light lasts 60 minutes"
+    }
+   ],
+   "sources": [
+    "content/classes.py:95",
+    "content/guides.py:3035",
+    "content/spec_builds.py:64",
+    "i18n/en.txt:1245"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "paladin"
+   },
+   "ability": "Infusion of Light",
+   "kind": "no_longer",
+   "pairs": [],
+   "h": "cf930c4d8879",
+   "findings": [
+    {
+     "page": "guides/builds-paladin/",
+     "status": "check",
+     "why": "post: no longer …",
+     "seen": "Infusion of Light: Flash of Light and Holy Shock crits speed up the next Holy Light"
+    },
+    {
+     "page": "guides/spec-paladin-holy/",
+     "status": "check",
+     "why": "post: no longer …",
+     "seen": "Infusion of Light: Flash of Light and Holy Shock crits speed up the next Holy Light"
+    }
+   ],
+   "sources": [
+    "content/spec_builds.py:153",
+    "content/spec_builds.py:154",
+    "content/spec_builds.py:155",
+    "content/talents/paladin.json:142"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "paladin"
+   },
+   "ability": "Illumination",
+   "kind": "changed",
+   "pairs": [],
+   "h": "f3bd2db27f8e",
+   "findings": [
+    {
+     "page": "guides/builds-paladin/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Illumination 5 Mana from critical heals"
+    },
+    {
+     "page": "guides/spec-paladin-holy/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Illumination ×5 · Healing Light ×3 · Reverence ×3. Order of points by level"
+    }
+   ],
+   "sources": [
+    "content/spec_builds.py:148",
+    "content/talents/paladin.json:157"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "paladin"
+   },
+   "ability": "Light’s Vigil",
+   "kind": "changed",
+   "pairs": [],
+   "h": "9a895301d16e",
+   "findings": [
+    {
+     "page": "guides/builds-paladin/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Light’s Vigil, is a level 40 talent"
+    },
+    {
+     "page": "guides/spec-paladin-holy/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Light’s Vigil, is a level 40 talent"
+    }
+   ],
+   "sources": [
+    "content/spec_builds.py:140",
+    "content/spec_builds.py:141",
+    "content/spec_builds.py:142",
+    "content/talents/paladin.json:247"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "priest"
+   },
+   "ability": "Power Word: Shield",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 60,
+     "old": 15,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "h": "b171b2c25ad6",
+   "findings": [
+    {
+     "page": "assets/hero/en.json",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Power Word: Shield"
+    },
+    {
+     "page": "classes/priest/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Power Word: Shield Absorbs damage"
+    },
+    {
+     "page": "guides/best-race/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Power Word: Shield"
+    },
+    {
+     "page": "guides/builds-priest/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Power Word: Shield on the tank"
+    },
+    {
+     "page": "guides/leveling-priest/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Power Word: Shield A shield against damage and spell pushback"
+    },
+    {
+     "page": "guides/spec-priest-discipline/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Power Word: Shield on the tank"
+    },
+    {
+     "page": "guides/spec-priest-shadow/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Power Word: Shield"
+    }
+   ],
+   "sources": [
+    "content/class_guides.py:717",
+    "content/hero.py:64",
+    "content/hero.py:65",
+    "content/guides.py:1651",
+    "content/spec_builds.py:969"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "priest"
+   },
+   "ability": "Penance",
+   "kind": "changed",
+   "pairs": [],
+   "h": "a788dbc3af8f",
+   "findings": [
+    {
+     "page": "guides/builds-priest/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Penance"
+    },
+    {
+     "page": "guides/leveling-priest/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Penance from 30 Less damage"
+    },
+    {
+     "page": "guides/spec-priest-discipline/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Penance"
+    },
+    {
+     "page": "guides/spec-priest-holy/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Penance from 30 Less damage"
+    },
+    {
+     "page": "guides/spec-priest-shadow/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Penance from 30 Less damage"
+    },
+    {
+     "page": "guides/tier-list/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Penance and shields: the best healer of the beta according to two sources"
+    }
+   ],
+   "sources": [
+    "content/class_guides.py:667",
+    "content/guides.py:1912",
+    "content/spec_builds.py:882",
+    "content/spec_builds.py:883",
+    "content/spec_builds.py:887",
+    "content/spec_builds.py:892",
+    "content/spec_builds.py:893",
+    "content/spec_builds.py:989",
+    "content/talents/priest.json:218"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "priest"
+   },
+   "ability": "Power Infusion",
+   "kind": "changed",
+   "pairs": [],
+   "h": "c18b16087638",
+   "findings": [
+    {
+     "page": "classes/priest/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Power Infusion A strong buff on an ally, groups value it"
+    }
+   ],
+   "sources": [
+    "i18n/en.txt:783",
+    "content/talents/priest.json:260"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "priest"
+   },
+   "ability": "Power Word",
+   "kind": "changed",
+   "pairs": [],
+   "h": "3ff922c268e4",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "shaman"
+   },
+   "ability": "Riptide",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 8,
+     "old": 12,
+     "unit": "s",
+     "old_unit": "s"
+    },
+    {
+     "new": 20,
+     "old": 10,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "h": "2e57ead180bf",
+   "findings": [
+    {
+     "page": "classes/shaman/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Riptide New capstone: instant heal, +25% to Chain Heal"
+    },
+    {
+     "page": "guides/tier-list/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Riptide"
+    }
+   ],
+   "sources": [
+    "content/talents/shaman.json:747"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "shaman"
+   },
+   "ability": "Riptide",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 50,
+     "old": 25,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "h": "ba096a28390a",
+   "findings": [
+    {
+     "page": "classes/shaman/",
+     "status": "outdated",
+     "why": "shows the old value 25%",
+     "seen": "Riptide New capstone: instant heal, +25% to Chain Heal"
+    },
+    {
+     "page": "guides/tier-list/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Riptide"
+    }
+   ],
+   "sources": [
+    "content/talents/shaman.json:747"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "shaman"
+   },
+   "ability": "Purification",
+   "kind": "changed",
+   "pairs": [],
+   "h": "a542ea9373b5",
+   "findings": [
+    {
+     "page": "guides/builds-shaman/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Purification"
+    },
+    {
+     "page": "guides/spec-shaman-restoration/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Purification"
+    }
+   ],
+   "sources": [
+    "content/spec_builds.py:1129",
+    "content/spec_builds.py:1130",
+    "content/spec_builds.py:1131",
+    "content/talents/shaman.json:732"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "shaman"
+   },
+   "ability": "Tidal Focus",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 10,
+     "old": 1,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "h": "3dd0ea440c98",
+   "findings": [
+    {
+     "page": "guides/leveling-shaman/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Tidal Focus 5"
+    },
+    {
+     "page": "guides/spec-shaman-elemental/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Tidal Focus 5"
+    },
+    {
+     "page": "guides/spec-shaman-enhancement/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Tidal Focus 5"
+    },
+    {
+     "page": "guides/spec-shaman-restoration/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Tidal Focus 5"
+    }
+   ],
+   "sources": [
+    "content/class_guides.py:819",
+    "content/talents/shaman.json:541"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "shaman"
+   },
+   "ability": "Mana Tide Totem",
+   "kind": "changed",
+   "pairs": [],
+   "h": "dfe896d44d77",
+   "findings": [
+    {
+     "page": "classes/shaman/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Mana Tide Totem Moved to the middle of the tree"
+    },
+    {
+     "page": "guides/builds-shaman/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Mana Tide Totem"
+    },
+    {
+     "page": "guides/spec-shaman-restoration/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Mana Tide Totem"
+    }
+   ],
+   "sources": [
+    "content/spec_builds.py:1114",
+    "content/spec_builds.py:1115",
+    "content/spec_builds.py:1125",
+    "content/talents/shaman.json:687"
+   ]
+  }
+ ],
+ "detected_at": "2026-12-12T06:01:04Z"
+}

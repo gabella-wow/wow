@@ -1,0 +1,590 @@
+{
+ "event": "new",
+ "key": "eu-650314-2",
+ "source": "forum",
+ "region": "eu",
+ "topic": 650314,
+ "post": 2,
+ "url": "https://eu.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-16-december/650314/2",
+ "title": "WoW Forever Class Tuning Incoming - 16 December",
+ "author": "Kaivax",
+ "role": "Community Manager",
+ "created_at": "2026-12-12T05:57:56.775Z",
+ "updated_at": "2026-12-12T05:57:56.775Z",
+ "version": 1,
+ "category": 360,
+ "beta": false,
+ "sha": "b0b957d574defbe8c0bbc4a3b51d8870d437c5a3a9d6fb1de72837b5acc12567",
+ "twin_of": "us-2447984-2",
+ "also": [],
+ "short_news": {
+  "date": "2026-12-12",
+  "at": "2026-12-12T05:57:56Z",
+  "url": "https://eu.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-16-december/650314/2",
+  "title_en": "WoW Forever Class Tuning Incoming - 16 December",
+  "kind": "post",
+  "beta": false
+ },
+ "changes": [
+  {
+   "path": [
+    "Classes",
+    "Warrior",
+    "Arms"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "warrior",
+    "spec": "arms"
+   },
+   "abilities": [
+    "Spearing Strike"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    15
+   ],
+   "text": "Spearing Strike now generates 15 Rage (was a 15 Rage cost).",
+   "h": "634fd2011b51"
+  },
+  {
+   "path": [
+    "Classes",
+    "Warrior",
+    "Arms"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "warrior",
+    "spec": "arms"
+   },
+   "abilities": [
+    "Spearing Strike"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    15
+   ],
+   "text": "Spearing Strike now generates 15 Rage (was a 15 Rage cost).",
+   "h": "634fd2011b51"
+  },
+  {
+   "path": [
+    "Classes",
+    "Warrior",
+    "Arms"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "warrior",
+    "spec": "arms"
+   },
+   "abilities": [
+    "Spearing Strike",
+    "Power Word: Shield",
+    "Templar’s Bulwark",
+    "Ice Barrier",
+    "Mana Shield"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Spearing Strike now also deals its increased damage against targets that have an active Physical damage Absorb (e.g. Ice Barrier, Mana Shield, Power Word: Shield, or Templar’s Bulwark).",
+   "h": "97863f994802"
+  },
+  {
+   "path": [
+    "Classes",
+    "Warrior",
+    "Arms"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "warrior",
+    "spec": "arms"
+   },
+   "abilities": [
+    "Mortal Strike"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 150,
+     "old": 100,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "nums": [
+    100,
+    150
+   ],
+   "text": "Mortal Strike now deals 150% Weapon damage (Was 100%).",
+   "h": "0e83f1b885ce"
+  },
+  {
+   "path": [
+    "Classes",
+    "Warrior",
+    "Fury"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "warrior",
+    "spec": "fury"
+   },
+   "abilities": [
+    "Enrage"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    2,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20,
+    25,
+    30,
+    100
+   ],
+   "text": "Enrage now provides a 30% chance to deal 2/4/6/8/10% increased Physical damage after being the victim of any damaging attack and a 100% chance to deal 5/10/15/20/25% increased Physical damage after being the victim of a Critical Strike. Lasts 12 seconds.",
+   "h": "d91032d8ba18"
+  },
+  {
+   "path": [
+    "Classes",
+    "Warrior",
+    "Fury"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "warrior",
+    "spec": "fury"
+   },
+   "abilities": [
+    "Enrage"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [
+    3,
+    10,
+    25
+   ],
+   "text": "Developers’ notes: Enrage from being critically struck is only overwritten by the weaker Enrage if the remaining duration is less than 3 seconds. This is to prevent a situation where a Warrior gets a 25% increase and then immediately overwrites it with a 10% increase.",
+   "h": "94096ac91d05"
+  },
+  {
+   "path": [
+    "Classes",
+    "Warrior",
+    "Protection"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "warrior",
+    "spec": "protection"
+   },
+   "abilities": [
+    "Iron",
+    "Fear"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 15,
+     "old": 5,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "nums": [
+    3,
+    5,
+    6,
+    9,
+    10,
+    12,
+    15
+   ],
+   "text": "Iron Will changed to a 3-point talent granting 5/10/15% duration reduction to Fear and Stun effects (was a 5-point talent granting 3/6/9/12/15% duration reduction).",
+   "h": "6dfa8e7f4d4f"
+  }
+ ],
+ "new_lines": [
+  "634fd2011b51",
+  "634fd2011b51",
+  "97863f994802",
+  "0e83f1b885ce",
+  "d91032d8ba18",
+  "94096ac91d05",
+  "6dfa8e7f4d4f",
+  "bc58719c2d2d"
+ ],
+ "gone_lines": [],
+ "outdated": [],
+ "to_check": [
+  "classes/warrior/",
+  "guides/builds-druid/",
+  "guides/builds-warrior/",
+  "guides/dungeons/alcaz-prison/",
+  "guides/dungeons/excavation-site-wetlands/",
+  "guides/dungeons/hall-of-thanes/",
+  "guides/dungeons/the-stockade/",
+  "guides/leveling-warrior/",
+  "guides/leveling/",
+  "guides/spec-druid-feral/",
+  "guides/spec-warrior-arms/",
+  "guides/spec-warrior-fury/",
+  "guides/spec-warrior-protection/"
+ ],
+ "check": [
+  {
+   "subject": {
+    "type": "class",
+    "id": "warrior",
+    "spec": "arms"
+   },
+   "ability": "Spearing Strike",
+   "kind": "changed",
+   "pairs": [],
+   "h": "634fd2011b51",
+   "findings": [
+    {
+     "page": "guides/builds-warrior/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Spearing Strike"
+    },
+    {
+     "page": "guides/spec-warrior-arms/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Spearing Strike"
+    }
+   ],
+   "sources": [
+    "content/spec_builds.py:333",
+    "content/spec_builds.py:334",
+    "content/spec_builds.py:335",
+    "content/spec_builds.py:366",
+    "content/spec_builds.py:367",
+    "content/spec_builds.py:368",
+    "content/talents/warrior.json:135"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "warrior",
+    "spec": "arms"
+   },
+   "ability": "Spearing Strike",
+   "kind": "changed",
+   "pairs": [],
+   "h": "634fd2011b51",
+   "findings": [
+    {
+     "page": "guides/builds-warrior/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Spearing Strike"
+    },
+    {
+     "page": "guides/spec-warrior-arms/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Spearing Strike"
+    }
+   ],
+   "sources": [
+    "content/spec_builds.py:333",
+    "content/spec_builds.py:334",
+    "content/spec_builds.py:335",
+    "content/spec_builds.py:366",
+    "content/spec_builds.py:367",
+    "content/spec_builds.py:368",
+    "content/talents/warrior.json:135"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "warrior",
+    "spec": "arms"
+   },
+   "ability": "Spearing Strike",
+   "kind": "changed",
+   "pairs": [],
+   "h": "97863f994802",
+   "findings": [
+    {
+     "page": "guides/builds-warrior/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Spearing Strike"
+    },
+    {
+     "page": "guides/spec-warrior-arms/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Spearing Strike"
+    }
+   ],
+   "sources": [
+    "content/spec_builds.py:333",
+    "content/spec_builds.py:334",
+    "content/spec_builds.py:335",
+    "content/spec_builds.py:366",
+    "content/spec_builds.py:367",
+    "content/spec_builds.py:368",
+    "content/talents/warrior.json:135"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "warrior",
+    "spec": "arms"
+   },
+   "ability": "Mortal Strike",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 150,
+     "old": 100,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "h": "0e83f1b885ce",
+   "findings": [
+    {
+     "page": "classes/warrior/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Mortal Strike Main strike that reduces healing on the target"
+    },
+    {
+     "page": "guides/builds-warrior/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Mortal Strike is the last talent of the tree, so until level 40 your main Rage spender is Spearing Strike"
+    },
+    {
+     "page": "guides/dungeons/alcaz-prison/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Mortal Strike: a heavy hit on the tank and less healing (Method)"
+    },
+    {
+     "page": "guides/dungeons/excavation-site-wetlands/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Mortal Strike Dragonmaw Warders: Net roots for 10 seconds, Mortal Strike: −50% healing received (Method)"
+    },
+    {
+     "page": "guides/spec-warrior-arms/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Mortal Strike is the last talent of the tree, so until level 40 your main Rage spender is Spearing Strike"
+    }
+   ],
+   "sources": [
+    "content/spec_builds.py:334",
+    "content/spec_builds.py:335",
+    "content/spec_builds.py:362",
+    "content/dungeon_pages.py:1329",
+    "content/dungeon_pages.py:1330",
+    "content/dungeon_pages.py:1485",
+    "content/dungeon_pages.py:1486",
+    "content/dungeon_pages.py:1487",
+    "content/dungeon_pages.py:1488",
+    "content/dungeon_pages.py:1489",
+    "content/dungeon_pages.py:1490",
+    "content/dungeon_pages.py:1491",
+    "content/dungeon_pages.py:1492",
+    "content/talents/warrior.json:250"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "warrior",
+    "spec": "fury"
+   },
+   "ability": "Enrage",
+   "kind": "changed",
+   "pairs": [],
+   "h": "d91032d8ba18",
+   "findings": [
+    {
+     "page": "classes/warrior/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Enrage More damage after you take a crit"
+    },
+    {
+     "page": "guides/builds-druid/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Enrage gives Rage at the start of a fight (Icy Veins)"
+    },
+    {
+     "page": "guides/builds-warrior/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Enrage triggers from any hit you take, not only from crits (Wowhead)"
+    },
+    {
+     "page": "guides/dungeons/excavation-site-wetlands/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Enrage at 20% health: +30% attack speed and +15 physical damage (Method)"
+    },
+    {
+     "page": "guides/dungeons/the-stockade/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Enrage at 20% health (Method)"
+    },
+    {
+     "page": "guides/leveling-warrior/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Enrage 4"
+    },
+    {
+     "page": "guides/spec-druid-feral/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Enrage gives Rage at the start of a fight (Icy Veins)"
+    },
+    {
+     "page": "guides/spec-warrior-arms/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Enrage 4"
+    },
+    {
+     "page": "guides/spec-warrior-fury/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Enrage triggers from any hit you take, not only from crits (Wowhead)"
+    },
+    {
+     "page": "guides/spec-warrior-protection/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Enrage 4"
+    }
+   ],
+   "sources": [
+    "content/class_guides.py:138",
+    "content/spec_builds.py:300",
+    "content/spec_builds.py:301",
+    "content/spec_builds.py:1418",
+    "content/spec_builds.py:1462",
+    "content/dungeon_pages.py:1210",
+    "content/dungeon_pages.py:1211",
+    "content/dungeon_pages.py:1212",
+    "content/dungeon_pages.py:1214",
+    "content/dungeon_pages.py:1215",
+    "content/dungeon_pages.py:1350",
+    "content/dungeon_pages.py:1351",
+    "content/dungeon_pages.py:1352",
+    "content/dungeon_pages.py:1353",
+    "content/dungeon_pages.py:1354",
+    "content/dungeon_pages.py:1355",
+    "content/talents/warrior.json:400"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "warrior",
+    "spec": "protection"
+   },
+   "ability": "Iron",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 15,
+     "old": 5,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "h": "6dfa8e7f4d4f",
+   "findings": [
+    {
+     "page": "guides/dungeons/alcaz-prison/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Iron Chains (Method, Nov 29)"
+    },
+    {
+     "page": "guides/dungeons/hall-of-thanes/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Iron Summoner: Fireball and the summoning of a fire elemental"
+    },
+    {
+     "page": "guides/dungeons/the-stockade/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Iron dwarf, often with elite Defias"
+    },
+    {
+     "page": "guides/leveling/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Iron Bar 35 35 Iron Ore"
+    }
+   ],
+   "sources": [
+    "content/guides.py:668",
+    "content/guides.py:674",
+    "content/guides.py:676",
+    "content/guides.py:691",
+    "content/dungeon_pages.py:121",
+    "content/dungeon_pages.py:122",
+    "content/dungeon_pages.py:123",
+    "content/dungeon_pages.py:133",
+    "content/dungeon_pages.py:134",
+    "content/dungeon_pages.py:139",
+    "content/dungeon_pages.py:140",
+    "content/dungeon_pages.py:155",
+    "content/dungeon_pages.py:156",
+    "content/dungeon_pages.py:157",
+    "content/dungeon_pages.py:164",
+    "content/dungeon_pages.py:165",
+    "content/dungeon_pages.py:166",
+    "content/dungeon_pages.py:181",
+    "content/dungeon_pages.py:182",
+    "content/dungeon_pages.py:202",
+    "content/dungeon_pages.py:203",
+    "content/dungeon_pages.py:1218",
+    "content/dungeon_pages.py:1219",
+    "content/dungeon_pages.py:1220",
+    "content/dungeon_pages.py:1269",
+    "content/dungeon_pages.py:1270",
+    "content/dungeon_pages.py:1503",
+    "content/dungeon_pages.py:1504",
+    "content/dungeon_pages.py:1505",
+    "content/dungeon_pages.py:1531",
+    "content/dungeon_pages.py:1532",
+    "content/dungeon_pages.py:1533",
+    "content/dungeon_pages.py:1556"
+   ]
+  }
+ ],
+ "detected_at": "2026-12-12T06:01:04Z"
+}
