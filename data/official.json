@@ -1,5 +1,162 @@
 [
  {
+  "id": "us-2447984-1",
+  "sha": "f71f15c2",
+  "date": "2026-12-12",
+  "at": "2026-12-12T05:55:21Z",
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984/1",
+  "kind": "post",
+  "beta": false,
+  "title_en": "WoW Forever Class Tuning Incoming - December 15",
+  "n": 14,
+  "t": {
+   "ru": {
+    "h": "WoW Forever Class Tuning Incoming - December 15",
+    "en": 1,
+    "src": "Blizzard, на английском",
+    "sum": [
+     "Жрец · Слово силы: Щит (Power Word: Shield): 15% → 60%",
+     "Шаман · Приливная хватка (Riptide): 12 с → 8 с, 10% → 20%",
+     "Шаман · Приливная хватка (Riptide): 25% → 50%",
+     "Шаман · Приливная концентрация (Tidal Focus): 1% → 10%",
+     "Паладин · Oath of Light: ограничено",
+     "Паладин · Прилив Света (Infusion of Light): ограничено"
+    ],
+    "more": "Ещё изменений: 8",
+    "site": "https://gabella.site/wow/guides/news/",
+    "site_t": "Подробнее на сайте"
+   },
+   "en": {
+    "h": "WoW Forever Class Tuning Incoming - December 15",
+    "en": 1,
+    "src": "Blizzard",
+    "sum": [
+     "Priest · Power Word: Shield: 15% → 60%",
+     "Shaman · Riptide: 12 sec → 8 sec, 10% → 20%",
+     "Shaman · Riptide: 25% → 50%",
+     "Shaman · Tidal Focus: 1% → 10%",
+     "Paladin · Oath of Light: narrowed",
+     "Paladin · Infusion of Light: narrowed"
+    ],
+    "more": "8 more changes",
+    "site": "https://gabella.site/wow/en/guides/news/",
+    "site_t": "More on the site"
+   },
+   "uk": {
+    "h": "WoW Forever Class Tuning Incoming - December 15",
+    "en": 1,
+    "src": "Blizzard, англійською",
+    "sum": [
+     "Жрець · Power Word: Shield: 15% → 60%",
+     "Шаман · Riptide: 12 с → 8 с, 10% → 20%",
+     "Шаман · Riptide: 25% → 50%",
+     "Шаман · Tidal Focus: 1% → 10%",
+     "Паладин · Oath of Light: обмежено",
+     "Паладин · Infusion of Light: обмежено"
+    ],
+    "more": "Ще змін: 8",
+    "site": "https://gabella.site/wow/uk/guides/news/",
+    "site_t": "Детальніше на сайті"
+   },
+   "de": {
+    "h": "WoW Forever Class Tuning Incoming - December 15",
+    "en": 1,
+    "src": "Blizzard, auf Englisch",
+    "sum": [
+     "Priester · Machtwort: Schild: 15% → 60%",
+     "Schamane · Springflut: 12 Sek. → 8 Sek., 10% → 20%",
+     "Schamane · Springflut: 25% → 50%",
+     "Schamane · Gezeitenfokus: 1% → 10%",
+     "Paladin · Oath of Light: eingeschränkt",
+     "Paladin · Lichtinfusion: eingeschränkt"
+    ],
+    "more": "Weitere Änderungen: 8",
+    "site": "https://gabella.site/wow/de/guides/news/",
+    "site_t": "Mehr auf der Seite"
+   },
+   "fr": {
+    "h": "WoW Forever Class Tuning Incoming - December 15",
+    "en": 1,
+    "src": "Blizzard, en anglais",
+    "sum": [
+     "Prêtre · Mot de pouvoir : Bouclier: 15% → 60%",
+     "Chaman · Remous: 12 s → 8 s, 10% → 20%",
+     "Chaman · Remous: 25% → 50%",
+     "Chaman · Focalisation des flots: 1% → 10%",
+     "Paladin · Oath of Light: restreint",
+     "Paladin · Imprégnation de lumière: restreint"
+    ],
+    "more": "Autres changements : 8",
+    "site": "https://gabella.site/wow/fr/guides/news/",
+    "site_t": "Plus sur le site"
+   },
+   "es": {
+    "h": "WoW Forever Class Tuning Incoming - December 15",
+    "en": 1,
+    "src": "Blizzard, en inglés",
+    "sum": [
+     "Sacerdote · Palabra de poder: escudo: 15% → 60%",
+     "Chamán · Las Mareas Vivas: 12 s → 8 s, 10% → 20%",
+     "Chamán · Las Mareas Vivas: 25% → 50%",
+     "Chamán · Enfoque de las mareas: 1% → 10%",
+     "Paladín · Oath of Light: limitado",
+     "Paladín · Infusión de Luz: limitado"
+    ],
+    "more": "Más cambios: 8",
+    "site": "https://gabella.site/wow/es/guides/news/",
+    "site_t": "Más en la web"
+   },
+   "pt": {
+    "h": "WoW Forever Class Tuning Incoming - December 15",
+    "en": 1,
+    "src": "Blizzard, em inglês",
+    "sum": [
+     "Sacerdote · Palavra de Poder: Escudo: 15% → 60%",
+     "Xamã · Contracorrente: 12 s → 8 s, 10% → 20%",
+     "Xamã · Contracorrente: 25% → 50%",
+     "Xamã · Concentração das Marés: 1% → 10%",
+     "Paladino · Oath of Light: restrito",
+     "Paladino · Infusão de Luz: restrito"
+    ],
+    "more": "Mais mudanças: 8",
+    "site": "https://gabella.site/wow/pt/guides/news/",
+    "site_t": "Mais no site"
+   },
+   "it": {
+    "h": "WoW Forever Class Tuning Incoming - December 15",
+    "en": 1,
+    "src": "Blizzard, in inglese",
+    "sum": [
+     "Sacerdote · Parola del Potere: Scudo: 15% → 60%",
+     "Sciamano · Marea Benefica: 12 s → 8 s, 10% → 20%",
+     "Sciamano · Marea Benefica: 25% → 50%",
+     "Sciamano · Tidal Focus: 1% → 10%",
+     "Paladino · Oath of Light: limitato",
+     "Paladino · Infusion of Light: limitato"
+    ],
+    "more": "Altre modifiche: 8",
+    "site": "https://gabella.site/wow/it/guides/news/",
+    "site_t": "Di più sul sito"
+   },
+   "pl": {
+    "h": "WoW Forever Class Tuning Incoming - December 15",
+    "en": 1,
+    "src": "Blizzard, po angielsku",
+    "sum": [
+     "Priest · Power Word: Shield: 15% → 60%",
+     "Shaman · Riptide: 12 s → 8 s, 10% → 20%",
+     "Shaman · Riptide: 25% → 50%",
+     "Shaman · Tidal Focus: 1% → 10%",
+     "Paladin · Oath of Light: ograniczone",
+     "Paladin · Infusion of Light: ograniczone"
+    ],
+    "more": "Więcej zmian: 8",
+    "site": "https://gabella.site/wow/pl/guides/news/",
+    "site_t": "Więcej na stronie"
+   }
+  }
+ },
+ {
   "id": "us-2447823-1",
   "sha": "b2882be6",
   "date": "2026-12-12",
@@ -3805,91 +3962,6 @@
    },
    "pl": {
     "h": "Dungeon Enemy XP Increased - 8 November",
-    "en": 1,
-    "src": "Blizzard, po angielsku",
-    "sum": [],
-    "site": "https://gabella.site/wow/pl/guides/news/",
-    "site_t": "Więcej na stronie"
-   }
-  }
- },
- {
-  "id": "us-2406595-1",
-  "sha": "29da1801",
-  "date": "2026-11-08",
-  "at": "2026-11-08T19:47:33Z",
-  "url": "https://us.forums.blizzard.com/en/wow/t/dungeon-enemy-xp-increased-november-8/2406595/1",
-  "kind": "post",
-  "beta": false,
-  "title_en": "Dungeon Enemy XP Increased - November 8",
-  "n": 0,
-  "t": {
-   "ru": {
-    "h": "Dungeon Enemy XP Increased - November 8",
-    "en": 1,
-    "src": "Blizzard, на английском",
-    "sum": [],
-    "site": "https://gabella.site/wow/guides/news/",
-    "site_t": "Подробнее на сайте"
-   },
-   "en": {
-    "h": "Dungeon Enemy XP Increased - November 8",
-    "en": 1,
-    "src": "Blizzard",
-    "sum": [],
-    "site": "https://gabella.site/wow/en/guides/news/",
-    "site_t": "More on the site"
-   },
-   "uk": {
-    "h": "Dungeon Enemy XP Increased - November 8",
-    "en": 1,
-    "src": "Blizzard, англійською",
-    "sum": [],
-    "site": "https://gabella.site/wow/uk/guides/news/",
-    "site_t": "Детальніше на сайті"
-   },
-   "de": {
-    "h": "Dungeon Enemy XP Increased - November 8",
-    "en": 1,
-    "src": "Blizzard, auf Englisch",
-    "sum": [],
-    "site": "https://gabella.site/wow/de/guides/news/",
-    "site_t": "Mehr auf der Seite"
-   },
-   "fr": {
-    "h": "Dungeon Enemy XP Increased - November 8",
-    "en": 1,
-    "src": "Blizzard, en anglais",
-    "sum": [],
-    "site": "https://gabella.site/wow/fr/guides/news/",
-    "site_t": "Plus sur le site"
-   },
-   "es": {
-    "h": "Dungeon Enemy XP Increased - November 8",
-    "en": 1,
-    "src": "Blizzard, en inglés",
-    "sum": [],
-    "site": "https://gabella.site/wow/es/guides/news/",
-    "site_t": "Más en la web"
-   },
-   "pt": {
-    "h": "Dungeon Enemy XP Increased - November 8",
-    "en": 1,
-    "src": "Blizzard, em inglês",
-    "sum": [],
-    "site": "https://gabella.site/wow/pt/guides/news/",
-    "site_t": "Mais no site"
-   },
-   "it": {
-    "h": "Dungeon Enemy XP Increased - November 8",
-    "en": 1,
-    "src": "Blizzard, in inglese",
-    "sum": [],
-    "site": "https://gabella.site/wow/it/guides/news/",
-    "site_t": "Di più sul sito"
-   },
-   "pl": {
-    "h": "Dungeon Enemy XP Increased - November 8",
     "en": 1,
     "src": "Blizzard, po angielsku",
     "sum": [],
