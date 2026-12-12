@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-12T01:30:57Z",
+ "last_run": "2026-12-12T01:41:00Z",
  "posts": {
   "art-24301455": {
    "checked": "2026-10-29T20:21:03Z",
@@ -986,7 +986,7 @@
    "version": null
   },
   "art-24315647": {
-   "checked": "2026-12-11T19:30:58Z",
+   "checked": "2026-12-12T01:41:00Z",
    "lines": [
     "e8db12f70b20",
     "9ef14dca58aa",
@@ -1003,7 +1003,7 @@
    "version": null
   },
   "art-24315648": {
-   "checked": "2026-12-11T19:30:58Z",
+   "checked": "2026-12-12T01:41:00Z",
    "lines": [],
    "seen": "2026-12-07T18:11:02Z",
    "sha": "8a62b6732f6748024c45f98b80ee88ea5f859e3a2da5d09eebce5e33485182f4",
@@ -1429,7 +1429,7 @@
    "version": 1
   },
   "eu-631316-1": {
-   "checked": "2026-12-12T01:30:57Z",
+   "checked": "2026-12-12T01:41:00Z",
    "lines": [
     "b980faad67e4",
     "551f003b8fd3",
@@ -1567,7 +1567,7 @@
    "version": 5
   },
   "eu-631316-10": {
-   "checked": "2026-12-12T01:30:57Z",
+   "checked": "2026-12-12T01:41:00Z",
    "lines": [
     "65ad0c5dbf28",
     "ce9a126c7693",
@@ -1585,7 +1585,7 @@
    "version": 1
   },
   "eu-631316-4": {
-   "checked": "2026-12-12T01:30:57Z",
+   "checked": "2026-12-12T01:41:00Z",
    "lines": [
     "a9f91ef9a1d3",
     "3f0687de02e8",
@@ -1740,7 +1740,7 @@
    "version": 3
   },
   "eu-631316-5": {
-   "checked": "2026-12-12T01:30:57Z",
+   "checked": "2026-12-12T01:41:00Z",
    "lines": [
     "862affbc3ad5",
     "3e1771b3fd67",
@@ -1878,7 +1878,7 @@
    "version": 1
   },
   "eu-631316-6": {
-   "checked": "2026-12-12T01:30:57Z",
+   "checked": "2026-12-12T01:41:00Z",
    "lines": [
     "ba02c8dc2b40",
     "cdd748e437cc",
@@ -2116,7 +2116,7 @@
    "version": 2
   },
   "eu-631316-7": {
-   "checked": "2026-12-12T01:30:57Z",
+   "checked": "2026-12-12T01:41:00Z",
    "lines": [
     "c2f53382556d",
     "157b13cf95b2",
@@ -2144,7 +2144,7 @@
    "version": 4
   },
   "eu-631316-8": {
-   "checked": "2026-12-12T01:30:57Z",
+   "checked": "2026-12-12T01:41:00Z",
    "lines": [
     "180749eee47d",
     "57c724e3010c",
@@ -2161,7 +2161,7 @@
    "version": 2
   },
   "eu-631316-9": {
-   "checked": "2026-12-12T01:30:57Z",
+   "checked": "2026-12-12T01:41:00Z",
    "lines": [
     "eabd14472cc2",
     "e75ab1fa1bb9",
@@ -4483,7 +4483,7 @@
    "version": 1
   },
   "eu-649917-1": {
-   "checked": "2026-12-11T23:01:04Z",
+   "checked": "2026-12-12T01:41:00Z",
    "lines": [
     "dc5e30c53a8d",
     "cc37ef4d5ea3",
@@ -4580,6 +4580,16 @@
    "title": "Adjustments to Consumables are Now Live - 11 December",
    "updated_at": "2026-12-11T22:09:07.924Z",
    "url": "https://eu.forums.blizzard.com/en/wow/t/adjustments-to-consumables-are-now-live-11-december/650246/1",
+   "version": 1
+  },
+  "eu-650282-1": {
+   "checked": "2026-12-12T01:41:00Z",
+   "lines": [],
+   "seen": "2026-12-12T01:41:00Z",
+   "sha": "b2882be6a012699d46c6d2321e7c73a3454254994ff1eef5f1fe42315fe6cdb1",
+   "title": "WoW Forever Raid Items Update Incoming",
+   "updated_at": "2026-12-12T01:35:39.266Z",
+   "url": "https://eu.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/650282/1",
    "version": 1
   },
   "us-2352595-1": {
@@ -4733,7 +4743,7 @@
    "version": 3
   },
   "us-2360696-1": {
-   "checked": "2026-12-12T01:30:57Z",
+   "checked": "2026-12-12T01:41:00Z",
    "lines": [
     "b980faad67e4",
     "551f003b8fd3",
@@ -4871,7 +4881,7 @@
    "version": 5
   },
   "us-2360696-10": {
-   "checked": "2026-12-12T01:30:57Z",
+   "checked": "2026-12-12T01:41:00Z",
    "lines": [
     "65ad0c5dbf28",
     "ce9a126c7693",
@@ -4889,7 +4899,7 @@
    "version": 1
   },
   "us-2360696-4": {
-   "checked": "2026-12-12T01:30:57Z",
+   "checked": "2026-12-12T01:41:00Z",
    "lines": [
     "a9f91ef9a1d3",
     "3f0687de02e8",
@@ -5044,7 +5054,7 @@
    "version": 4
   },
   "us-2360696-5": {
-   "checked": "2026-12-12T01:30:57Z",
+   "checked": "2026-12-12T01:41:00Z",
    "lines": [
     "862affbc3ad5",
     "3e1771b3fd67",
@@ -5182,7 +5192,7 @@
    "version": 1
   },
   "us-2360696-6": {
-   "checked": "2026-12-12T01:30:57Z",
+   "checked": "2026-12-12T01:41:00Z",
    "lines": [
     "ba02c8dc2b40",
     "cdd748e437cc",
@@ -5420,7 +5430,7 @@
    "version": 2
   },
   "us-2360696-7": {
-   "checked": "2026-12-12T01:30:57Z",
+   "checked": "2026-12-12T01:41:00Z",
    "lines": [
     "c2f53382556d",
     "157b13cf95b2",
@@ -5448,7 +5458,7 @@
    "version": 4
   },
   "us-2360696-8": {
-   "checked": "2026-12-12T01:30:57Z",
+   "checked": "2026-12-12T01:41:00Z",
    "lines": [
     "180749eee47d",
     "57c724e3010c",
@@ -5465,7 +5475,7 @@
    "version": 2
   },
   "us-2360696-9": {
-   "checked": "2026-12-12T01:30:57Z",
+   "checked": "2026-12-12T01:41:00Z",
    "lines": [
     "eabd14472cc2",
     "e75ab1fa1bb9",
@@ -8221,6 +8231,16 @@
    "updated_at": "2026-12-11T22:09:00.719Z",
    "url": "https://us.forums.blizzard.com/en/wow/t/adjustments-to-consumables-are-now-live-december-11/2447585/1",
    "version": 1
+  },
+  "us-2447823-1": {
+   "checked": "2026-12-12T01:41:00Z",
+   "lines": [],
+   "seen": "2026-12-12T01:41:00Z",
+   "sha": "b2882be6a012699d46c6d2321e7c73a3454254994ff1eef5f1fe42315fe6cdb1",
+   "title": "WoW Forever Raid Items Update Incoming",
+   "updated_at": "2026-12-12T01:35:54.070Z",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/2447823/1",
+   "version": 1
   }
  },
  "published": {
@@ -8278,9 +8298,10 @@
   "us-2439601-1": "b739466b",
   "us-2446059-1": "e3b0c442",
   "us-2446356-1": "e18c5b90",
-  "us-2447585-1": "cacd37fd"
+  "us-2447585-1": "cacd37fd",
+  "us-2447823-1": "b2882be6"
  },
- "requests": 16,
+ "requests": 18,
  "sources": {
   "articles:24301455": {
    "fails": 0,
@@ -8344,11 +8365,11 @@
   },
   "articles:24315647": {
    "fails": 0,
-   "ok": "2026-12-11T19:30:58Z"
+   "ok": "2026-12-12T01:41:00Z"
   },
   "articles:24315648": {
    "fails": 0,
-   "ok": "2026-12-11T19:30:57Z"
+   "ok": "2026-12-12T01:41:00Z"
   },
   "articles:24315649": {
    "fails": 0,
@@ -8426,31 +8447,31 @@
    "err": "TimeoutError: The read operation timed out",
    "err_at": "2026-12-08T19:11:24Z",
    "fails": 0,
-   "ok": "2026-12-12T01:30:57Z"
+   "ok": "2026-12-12T01:40:59Z"
   },
   "eu:c/wow-forever-beta-discussion/362": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-10T07:40:59Z",
    "fails": 0,
-   "ok": "2026-12-12T01:30:53Z"
+   "ok": "2026-12-12T01:40:54Z"
   },
   "eu:c/wow-forever-beta-discussion/362/new": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-07T09:11:02Z",
    "fails": 0,
-   "ok": "2026-12-12T01:30:54Z"
+   "ok": "2026-12-12T01:40:55Z"
   },
   "eu:c/wow-forever/359": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-07T11:11:04Z",
    "fails": 0,
-   "ok": "2026-12-12T01:30:51Z"
+   "ok": "2026-12-12T01:40:53Z"
   },
   "eu:c/wow-forever/359/new": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-10T07:40:56Z",
    "fails": 0,
-   "ok": "2026-12-12T01:30:52Z"
+   "ok": "2026-12-12T01:40:53Z"
   },
   "eu:t/628701": {
    "fails": 0,
@@ -8508,7 +8529,7 @@
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-10T07:01:06Z",
    "fails": 0,
-   "ok": "2026-12-12T01:30:55Z"
+   "ok": "2026-12-12T01:40:56Z"
   },
   "eu:t/631603": {
    "fails": 0,
@@ -10460,11 +10481,11 @@
   },
   "eu:t/649917": {
    "fails": 0,
-   "ok": "2026-12-11T23:01:02Z"
+   "ok": "2026-12-12T01:40:58Z"
   },
   "eu:t/649917/posts": {
    "fails": 0,
-   "ok": "2026-12-11T23:01:03Z"
+   "ok": "2026-12-12T01:40:59Z"
   },
   "eu:t/650246": {
    "fails": 0,
@@ -10478,29 +10499,33 @@
    "fails": 0,
    "ok": "2026-12-12T00:21:09Z"
   },
+  "eu:t/650282": {
+   "fails": 0,
+   "ok": "2026-12-12T01:40:57Z"
+  },
   "us:c/wow-forever-beta-discussion/349": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-09T08:41:04Z",
    "fails": 0,
-   "ok": "2026-12-12T01:30:46Z"
+   "ok": "2026-12-12T01:40:48Z"
   },
   "us:c/wow-forever-beta-discussion/349/new": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-08T11:20:56Z",
    "fails": 0,
-   "ok": "2026-12-12T01:30:47Z"
+   "ok": "2026-12-12T01:40:49Z"
   },
   "us:c/wow-forever/346": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-09T08:41:00Z",
    "fails": 0,
-   "ok": "2026-12-12T01:30:44Z"
+   "ok": "2026-12-12T01:40:46Z"
   },
   "us:c/wow-forever/346/new": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-09T08:41:02Z",
    "fails": 0,
-   "ok": "2026-12-12T01:30:45Z"
+   "ok": "2026-12-12T01:40:47Z"
   },
   "us:t/2352595": {
    "fails": 0,
@@ -10566,7 +10591,7 @@
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-02T09:21:03Z",
    "fails": 0,
-   "ok": "2026-12-12T01:30:48Z"
+   "ok": "2026-12-12T01:40:50Z"
   },
   "us:t/2361993": {
    "fails": 0,
@@ -10636,7 +10661,7 @@
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-02T10:00:56Z",
    "fails": 0,
-   "ok": "2026-12-12T01:30:49Z"
+   "ok": "2026-12-12T01:40:51Z"
   },
   "us:t/2381433": {
    "fails": 0,
@@ -12039,6 +12064,10 @@
   "us:t/2447664": {
    "fails": 0,
    "ok": "2026-12-11T23:50:53Z"
+  },
+  "us:t/2447823": {
+   "fails": 0,
+   "ok": "2026-12-12T01:40:52Z"
   }
  },
  "topics": {
@@ -12453,9 +12482,10 @@
   "eu-649853": "2026-12-11T22:45:50.578Z|18",
   "eu-649877": "2026-12-10T21:49:33.050Z|5",
   "eu-649889": "2026-12-10T21:12:28.318Z|7",
-  "eu-649917": "2026-12-11T22:53:13.159Z|193",
+  "eu-649917": "2026-12-12T01:36:32.577Z|194",
   "eu-650246": "2026-12-12T01:22:42.253Z|41",
   "eu-650255": "2026-12-12T00:20:38.605Z|5",
+  "eu-650282": "2026-12-12T01:38:00.357Z|2",
   "us-2352595": "2026-10-29T06:19:20.777Z|92",
   "us-2352687": "2026-10-08T21:38:40.335Z|7",
   "us-2354050": "2026-11-02T18:17:46.443Z|730",
@@ -12693,6 +12723,7 @@
   "us-2446092": "2026-12-10T23:07:32.079Z|217",
   "us-2446356": "2026-12-11T20:55:19.490Z|508",
   "us-2447585": "2026-12-12T01:28:19.560Z|206",
-  "us-2447664": "2026-12-11T23:42:34.027Z|12"
+  "us-2447664": "2026-12-11T23:42:34.027Z|12",
+  "us-2447823": "2026-12-12T01:40:39.094Z|4"
  }
 }

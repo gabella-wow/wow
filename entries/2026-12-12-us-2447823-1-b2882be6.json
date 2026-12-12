@@ -1,0 +1,43 @@
+{
+ "event": "new",
+ "key": "us-2447823-1",
+ "source": "forum",
+ "region": "us",
+ "topic": 2447823,
+ "post": 1,
+ "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/2447823/1",
+ "title": "WoW Forever Raid Items Update Incoming",
+ "author": "Kaivax",
+ "role": "Community Manager",
+ "created_at": "2026-12-12T01:35:54.070Z",
+ "updated_at": "2026-12-12T01:35:54.070Z",
+ "version": 1,
+ "category": 347,
+ "beta": false,
+ "sha": "b2882be6a012699d46c6d2321e7c73a3454254994ff1eef5f1fe42315fe6cdb1",
+ "twin_of": null,
+ "also": [
+  "https://eu.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/650282/1"
+ ],
+ "short_news": {
+  "date": "2026-12-12",
+  "at": "2026-12-12T01:35:54Z",
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/2447823/1",
+  "title_en": "WoW Forever Raid Items Update Incoming",
+  "kind": "post",
+  "beta": false
+ },
+ "changes": [],
+ "new_lines": [
+  "96bebdf93273",
+  "841fd0a7d5b5",
+  "ff041fdd49ed",
+  "f06440143503",
+  "505d73c2f82d"
+ ],
+ "gone_lines": [],
+ "outdated": [],
+ "to_check": [],
+ "check": [],
+ "detected_at": "2026-12-12T01:41:02Z"
+}
