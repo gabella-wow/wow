@@ -329,3 +329,4 @@
 {"at": "2026-12-12T06:01:04Z", "event": "new", "key": "us-2447984-2", "sha": "b0b957d574defbe8", "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984/2", "twin_of": null, "outdated": 0}
 {"at": "2026-12-12T06:01:04Z", "event": "new", "key": "eu-650314-1", "sha": "f71f15c22b7309d9", "url": "https://eu.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-16-december/650314/1", "twin_of": "us-2447984-1", "outdated": 1}
 {"at": "2026-12-12T06:01:04Z", "event": "new", "key": "eu-650314-2", "sha": "b0b957d574defbe8", "url": "https://eu.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-16-december/650314/2", "twin_of": "us-2447984-2", "outdated": 0}
+{"at": "2026-12-14T09:51:08Z", "event": "new", "key": "eu-650948-2", "sha": "51486b1a035b08ad", "url": "https://eu.forums.blizzard.com/en/wow/t/how-come-pvp/650948/2", "twin_of": null, "outdated": 0}
