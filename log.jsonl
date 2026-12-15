@@ -337,3 +337,4 @@
 {"at": "2026-12-15T01:11:47Z", "event": "edit", "key": "art-24315281", "sha": "d5bc0d213b77cd43", "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-14-2026", "twin_of": "us-2403040-1", "outdated": 0}
 {"at": "2026-12-15T01:21:49Z", "event": "edit", "key": "eu-639885-1", "sha": "4db5c8c18d6b3253", "url": "https://eu.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-14-2026/639885/1", "twin_of": null, "outdated": 0}
 {"at": "2026-12-15T01:21:49Z", "event": "new", "key": "eu-639885-24", "sha": "96c2e8c2bde00a7e", "url": "https://eu.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-14-2026/639885/24", "twin_of": null, "outdated": 0}
+{"at": "2026-12-15T03:31:02Z", "event": "new", "key": "eu-650468-66", "sha": "e5758821f683588d", "url": "https://eu.forums.blizzard.com/en/wow/t/pvp-gear-also-needs-to-get-buffed-accordingly/650468/66", "twin_of": null, "outdated": 0}
