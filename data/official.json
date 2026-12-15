@@ -1,5 +1,163 @@
 [
  {
+  "id": "art-24315281",
+  "sha": "dc77a0bf",
+  "date": "2026-12-15",
+  "at": "2026-12-15T21:50:00Z",
+  "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-15-2026",
+  "kind": "hotfixes",
+  "beta": false,
+  "title_en": "WoW: Forever Hotfixes - December 15, 2026",
+  "n": 524,
+  "upd": "2026-12-15T22:01:39Z",
+  "t": {
+   "ru": {
+    "h": "Хотфиксы от 15.12",
+    "src": "Blizzard, на английском",
+    "upd": "обновлено 15.12",
+    "sum": [
+     "Паладин · Свечение (Illumination): 50% → 70%",
+     "Жрец · Оберег души (Soul Warding): 15% → 60%",
+     "Шаман · Приливная хватка (Riptide): 12 с → 8 с, 10% → 20%",
+     "Шаман · Riptide’s: 25% → 50%",
+     "Шаман · Приливная концентрация (Tidal Focus): 1% → 10%",
+     "Воин · Spearing Strike: 20 с → 15 с"
+    ],
+    "more": "Ещё изменений: 518",
+    "site": "https://gabella.site/wow/guides/news/",
+    "site_t": "Подробнее на сайте"
+   },
+   "en": {
+    "h": "Hotfixes of Dec 15",
+    "src": "Blizzard",
+    "upd": "updated Dec 15",
+    "sum": [
+     "Paladin · Illumination: 50% → 70%",
+     "Priest · Soul Warding: 15% → 60%",
+     "Shaman · Riptide: 12 sec → 8 sec, 10% → 20%",
+     "Shaman · Riptide’s: 25% → 50%",
+     "Shaman · Tidal Focus: 1% → 10%",
+     "Warrior · Spearing Strike: 20 sec → 15 sec"
+    ],
+    "more": "518 more changes",
+    "site": "https://gabella.site/wow/en/guides/news/",
+    "site_t": "More on the site"
+   },
+   "uk": {
+    "h": "Хотфікси від 15.12",
+    "src": "Blizzard, англійською",
+    "upd": "оновлено 15.12",
+    "sum": [
+     "Паладин · Illumination: 50% → 70%",
+     "Жрець · Soul Warding: 15% → 60%",
+     "Шаман · Riptide: 12 с → 8 с, 10% → 20%",
+     "Шаман · Riptide’s: 25% → 50%",
+     "Шаман · Tidal Focus: 1% → 10%",
+     "Воїн · Spearing Strike: 20 с → 15 с"
+    ],
+    "more": "Ще змін: 518",
+    "site": "https://gabella.site/wow/uk/guides/news/",
+    "site_t": "Детальніше на сайті"
+   },
+   "de": {
+    "h": "Hotfixes vom 15.12",
+    "src": "Blizzard, auf Englisch",
+    "upd": "aktualisiert am 15.12",
+    "sum": [
+     "Paladin · Illumination: 50% → 70%",
+     "Priester · Seelenwehr: 15% → 60%",
+     "Schamane · Springflut: 12 Sek. → 8 Sek., 10% → 20%",
+     "Schamane · Riptide’s: 25% → 50%",
+     "Schamane · Gezeitenfokus: 1% → 10%",
+     "Krieger · Spearing Strike: 20 Sek. → 15 Sek."
+    ],
+    "more": "Weitere Änderungen: 518",
+    "site": "https://gabella.site/wow/de/guides/news/",
+    "site_t": "Mehr auf der Seite"
+   },
+   "fr": {
+    "h": "Correctifs du 15.12",
+    "src": "Blizzard, en anglais",
+    "upd": "mis à jour le 15.12",
+    "sum": [
+     "Paladin · Illumination: 50% → 70%",
+     "Prêtre · Protection de l’âme: 15% → 60%",
+     "Chaman · Remous: 12 s → 8 s, 10% → 20%",
+     "Chaman · Riptide’s: 25% → 50%",
+     "Chaman · Focalisation des flots: 1% → 10%",
+     "Guerrier · Spearing Strike: 20 s → 15 s"
+    ],
+    "more": "Autres changements : 518",
+    "site": "https://gabella.site/wow/fr/guides/news/",
+    "site_t": "Plus sur le site"
+   },
+   "es": {
+    "h": "Correcciones del 15.12",
+    "src": "Blizzard, en inglés",
+    "upd": "actualizado el 15.12",
+    "sum": [
+     "Paladín · Iluminación: 50% → 70%",
+     "Sacerdote · Amparo de alma: 15% → 60%",
+     "Chamán · Las Mareas Vivas: 12 s → 8 s, 10% → 20%",
+     "Chamán · Riptide’s: 25% → 50%",
+     "Chamán · Enfoque de las mareas: 1% → 10%",
+     "Guerrero · Spearing Strike: 20 s → 15 s"
+    ],
+    "more": "Más cambios: 518",
+    "site": "https://gabella.site/wow/es/guides/news/",
+    "site_t": "Más en la web"
+   },
+   "pt": {
+    "h": "Hotfixes de 15.12",
+    "src": "Blizzard, em inglês",
+    "upd": "atualizado em 15.12",
+    "sum": [
+     "Paladino · Iluminação: 50% → 70%",
+     "Sacerdote · Proteção Anímica: 15% → 60%",
+     "Xamã · Contracorrente: 12 s → 8 s, 10% → 20%",
+     "Xamã · Riptide’s: 25% → 50%",
+     "Xamã · Concentração das Marés: 1% → 10%",
+     "Guerreiro · Spearing Strike: 20 s → 15 s"
+    ],
+    "more": "Mais mudanças: 518",
+    "site": "https://gabella.site/wow/pt/guides/news/",
+    "site_t": "Mais no site"
+   },
+   "it": {
+    "h": "Hotfix del 15.12",
+    "src": "Blizzard, in inglese",
+    "upd": "aggiornato il 15.12",
+    "sum": [
+     "Paladino · Illumination: 50% → 70%",
+     "Sacerdote · Soul Warding: 15% → 60%",
+     "Sciamano · Marea Benefica: 12 s → 8 s, 10% → 20%",
+     "Sciamano · Riptide’s: 25% → 50%",
+     "Sciamano · Tidal Focus: 1% → 10%",
+     "Guerriero · Spearing Strike: 20 s → 15 s"
+    ],
+    "more": "Altre modifiche: 518",
+    "site": "https://gabella.site/wow/it/guides/news/",
+    "site_t": "Di più sul sito"
+   },
+   "pl": {
+    "h": "Hotfixy z 15.12",
+    "src": "Blizzard, po angielsku",
+    "upd": "zaktualizowano 15.12",
+    "sum": [
+     "Paladin · Illumination: 50% → 70%",
+     "Priest · Soul Warding: 15% → 60%",
+     "Shaman · Riptide: 12 s → 8 s, 10% → 20%",
+     "Shaman · Riptide’s: 25% → 50%",
+     "Shaman · Tidal Focus: 1% → 10%",
+     "Warrior · Spearing Strike: 20 s → 15 s"
+    ],
+    "more": "Więcej zmian: 518",
+    "site": "https://gabella.site/wow/pl/guides/news/",
+    "site_t": "Więcej na stronie"
+   }
+  }
+ },
+ {
   "id": "us-2403040-25",
   "sha": "96c2e8c2",
   "date": "2026-12-15",
@@ -693,164 +851,6 @@
      "Snow Giant Frostbolt Volley: 15 → 10"
     ],
     "more": "Więcej zmian: 48",
-    "site": "https://gabella.site/wow/pl/guides/news/",
-    "site_t": "Więcej na stronie"
-   }
-  }
- },
- {
-  "id": "art-24315281",
-  "sha": "4b02c574",
-  "date": "2026-12-11",
-  "at": "2026-12-11T02:12:33Z",
-  "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-10-2026",
-  "kind": "hotfixes",
-  "beta": false,
-  "title_en": "WoW: Forever Hotfixes - December 10, 2026",
-  "n": 431,
-  "upd": "2026-12-11T02:22:29Z",
-  "t": {
-   "ru": {
-    "h": "Хотфиксы от 11.12",
-    "src": "Blizzard, на английском",
-    "upd": "обновлено 11.12",
-    "sum": [
-     "Deepscar Brute’s War Stomp: 5 → 3",
-     "Snow Giant Frostbolt Volley: 15 → 10",
-     "Enchant Bracer: 2 → 5",
-     "Могильное касание (Touch of the Grave): 5% → 4%",
-     "Друид · Natural Reaction Dodge: 1% → 10%",
-     "Друид · Thick Hide: 0,66 → 3"
-    ],
-    "more": "Ещё изменений: 425",
-    "site": "https://gabella.site/wow/guides/news/",
-    "site_t": "Подробнее на сайте"
-   },
-   "en": {
-    "h": "Hotfixes of Dec 11",
-    "src": "Blizzard",
-    "upd": "updated Dec 11",
-    "sum": [
-     "Deepscar Brute’s War Stomp: 5 → 3",
-     "Snow Giant Frostbolt Volley: 15 → 10",
-     "Enchant Bracer: 2 → 5",
-     "Touch of the Grave: 5% → 4%",
-     "Druid · Natural Reaction Dodge: 1% → 10%",
-     "Druid · Thick Hide: 0.66 → 3"
-    ],
-    "more": "425 more changes",
-    "site": "https://gabella.site/wow/en/guides/news/",
-    "site_t": "More on the site"
-   },
-   "uk": {
-    "h": "Хотфікси від 11.12",
-    "src": "Blizzard, англійською",
-    "upd": "оновлено 11.12",
-    "sum": [
-     "Deepscar Brute’s War Stomp: 5 → 3",
-     "Snow Giant Frostbolt Volley: 15 → 10",
-     "Enchant Bracer: 2 → 5",
-     "Touch of the Grave: 5% → 4%",
-     "Друїд · Natural Reaction Dodge: 1% → 10%",
-     "Друїд · Thick Hide: 0,66 → 3"
-    ],
-    "more": "Ще змін: 425",
-    "site": "https://gabella.site/wow/uk/guides/news/",
-    "site_t": "Детальніше на сайті"
-   },
-   "de": {
-    "h": "Hotfixes vom 11.12",
-    "src": "Blizzard, auf Englisch",
-    "upd": "aktualisiert am 11.12",
-    "sum": [
-     "Deepscar Brute’s War Stomp: 5 → 3",
-     "Snow Giant Frostbolt Volley: 15 → 10",
-     "Enchant Bracer: 2 → 5",
-     "Berührung des Grabes: 5% → 4%",
-     "Druide · Natural Reaction Dodge: 1% → 10%",
-     "Druide · Thick Hide: 0,66 → 3"
-    ],
-    "more": "Weitere Änderungen: 425",
-    "site": "https://gabella.site/wow/de/guides/news/",
-    "site_t": "Mehr auf der Seite"
-   },
-   "fr": {
-    "h": "Correctifs du 11.12",
-    "src": "Blizzard, en anglais",
-    "upd": "mis à jour le 11.12",
-    "sum": [
-     "Deepscar Brute’s War Stomp: 5 → 3",
-     "Snow Giant Frostbolt Volley: 15 → 10",
-     "Enchant Bracer: 2 → 5",
-     "Toucher du tombeau: 5% → 4%",
-     "Druide · Natural Reaction Dodge: 1% → 10%",
-     "Druide · Thick Hide: 0,66 → 3"
-    ],
-    "more": "Autres changements : 425",
-    "site": "https://gabella.site/wow/fr/guides/news/",
-    "site_t": "Plus sur le site"
-   },
-   "es": {
-    "h": "Correcciones del 11.12",
-    "src": "Blizzard, en inglés",
-    "upd": "actualizado el 11.12",
-    "sum": [
-     "Deepscar Brute’s War Stomp: 5 → 3",
-     "Snow Giant Frostbolt Volley: 15 → 10",
-     "Enchant Bracer: 2 → 5",
-     "Toque de la tumba: 5% → 4%",
-     "Druida · Natural Reaction Dodge: 1% → 10%",
-     "Druida · Thick Hide: 0,66 → 3"
-    ],
-    "more": "Más cambios: 425",
-    "site": "https://gabella.site/wow/es/guides/news/",
-    "site_t": "Más en la web"
-   },
-   "pt": {
-    "h": "Hotfixes de 11.12",
-    "src": "Blizzard, em inglês",
-    "upd": "atualizado em 11.12",
-    "sum": [
-     "Deepscar Brute’s War Stomp: 5 → 3",
-     "Snow Giant Frostbolt Volley: 15 → 10",
-     "Enchant Bracer: 2 → 5",
-     "Toque do Túmulo: 5% → 4%",
-     "Druida · Natural Reaction Dodge: 1% → 10%",
-     "Druida · Thick Hide: 0,66 → 3"
-    ],
-    "more": "Mais mudanças: 425",
-    "site": "https://gabella.site/wow/pt/guides/news/",
-    "site_t": "Mais no site"
-   },
-   "it": {
-    "h": "Hotfix del 11.12",
-    "src": "Blizzard, in inglese",
-    "upd": "aggiornato il 11.12",
-    "sum": [
-     "Deepscar Brute’s War Stomp: 5 → 3",
-     "Snow Giant Frostbolt Volley: 15 → 10",
-     "Enchant Bracer: 2 → 5",
-     "Tocco Tombale: 5% → 4%",
-     "Druido · Natural Reaction Dodge: 1% → 10%",
-     "Druido · Thick Hide: 0,66 → 3"
-    ],
-    "more": "Altre modifiche: 425",
-    "site": "https://gabella.site/wow/it/guides/news/",
-    "site_t": "Di più sul sito"
-   },
-   "pl": {
-    "h": "Hotfixy z 11.12",
-    "src": "Blizzard, po angielsku",
-    "upd": "zaktualizowano 11.12",
-    "sum": [
-     "Deepscar Brute’s War Stomp: 5 → 3",
-     "Snow Giant Frostbolt Volley: 15 → 10",
-     "Enchant Bracer: 2 → 5",
-     "Touch of the Grave: 5% → 4%",
-     "Druid · Natural Reaction Dodge: 1% → 10%",
-     "Druid · Thick Hide: 0,66 → 3"
-    ],
-    "more": "Więcej zmian: 425",
     "site": "https://gabella.site/wow/pl/guides/news/",
     "site_t": "Więcej na stronie"
    }
