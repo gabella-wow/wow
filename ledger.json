@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-15T03:40:57Z",
+ "last_run": "2026-12-15T03:50:55Z",
  "posts": {
   "art-24301455": {
    "checked": "2026-10-29T20:21:03Z",
@@ -8496,7 +8496,7 @@
   "us-2447823-1": "b2882be6",
   "us-2447984-1": "f71f15c2"
  },
- "requests": 16,
+ "requests": 13,
  "sources": {
   "articles:24301455": {
    "fails": 0,
@@ -8642,31 +8642,31 @@
    "err": "TimeoutError: The read operation timed out",
    "err_at": "2026-12-08T19:11:24Z",
    "fails": 0,
-   "ok": "2026-12-15T03:40:57Z"
+   "ok": "2026-12-15T03:50:55Z"
   },
   "eu:c/wow-forever-beta-discussion/362": {
    "err": "HTTPError: HTTP Error 404: Not Found",
-   "err_at": "2026-12-15T03:40:53Z",
-   "fails": 23,
+   "err_at": "2026-12-15T03:50:53Z",
+   "fails": 24,
    "ok": "2026-12-14T23:50:56Z"
   },
   "eu:c/wow-forever-beta-discussion/362/new": {
    "err": "HTTPError: HTTP Error 404: Not Found",
-   "err_at": "2026-12-15T03:40:54Z",
-   "fails": 23,
+   "err_at": "2026-12-15T03:50:53Z",
+   "fails": 24,
    "ok": "2026-12-14T23:50:58Z"
   },
   "eu:c/wow-forever/359": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-14T19:10:56Z",
    "fails": 0,
-   "ok": "2026-12-15T03:40:52Z"
+   "ok": "2026-12-15T03:50:52Z"
   },
   "eu:c/wow-forever/359/new": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-14T19:10:58Z",
    "fails": 0,
-   "ok": "2026-12-15T03:40:53Z"
+   "ok": "2026-12-15T03:50:52Z"
   },
   "eu:t/628701": {
    "fails": 0,
@@ -8722,8 +8722,8 @@
   },
   "eu:t/631316": {
    "err": "HTTPError: HTTP Error 404: Not Found",
-   "err_at": "2026-12-15T03:40:55Z",
-   "fails": 23,
+   "err_at": "2026-12-15T03:50:54Z",
+   "fails": 24,
    "ok": "2026-12-14T23:50:59Z"
   },
   "eu:t/631603": {
@@ -10780,27 +10780,27 @@
   },
   "us:c/wow-forever-beta-discussion/349": {
    "err": "HTTPError: HTTP Error 404: Not Found",
-   "err_at": "2026-12-15T03:40:47Z",
-   "fails": 58,
+   "err_at": "2026-12-15T03:50:48Z",
+   "fails": 59,
    "ok": "2026-12-14T18:00:48Z"
   },
   "us:c/wow-forever-beta-discussion/349/new": {
    "err": "HTTPError: HTTP Error 404: Not Found",
-   "err_at": "2026-12-15T03:40:48Z",
-   "fails": 58,
+   "err_at": "2026-12-15T03:50:48Z",
+   "fails": 59,
    "ok": "2026-12-14T18:00:49Z"
   },
   "us:c/wow-forever/346": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-09T08:41:00Z",
    "fails": 0,
-   "ok": "2026-12-15T03:40:46Z"
+   "ok": "2026-12-15T03:50:46Z"
   },
   "us:c/wow-forever/346/new": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-09T08:41:02Z",
    "fails": 0,
-   "ok": "2026-12-15T03:40:47Z"
+   "ok": "2026-12-15T03:50:47Z"
   },
   "us:t/2352595": {
    "fails": 0,
@@ -10864,8 +10864,8 @@
   },
   "us:t/2360696": {
    "err": "HTTPError: HTTP Error 404: Not Found",
-   "err_at": "2026-12-15T03:40:48Z",
-   "fails": 58,
+   "err_at": "2026-12-15T03:50:49Z",
+   "fails": 59,
    "ok": "2026-12-14T18:00:50Z"
   },
   "us:t/2361993": {
@@ -10936,7 +10936,7 @@
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-14T19:00:55Z",
    "fails": 0,
-   "ok": "2026-12-15T03:40:49Z"
+   "ok": "2026-12-15T03:50:50Z"
   },
   "us:t/2381433": {
    "fails": 0,
@@ -12391,6 +12391,10 @@
   "us:t/2450881/posts": {
    "fails": 0,
    "ok": "2026-12-15T03:10:56Z"
+  },
+  "us:t/2450990": {
+   "fails": 0,
+   "ok": "2026-12-15T03:50:51Z"
   }
  },
  "topics": {
@@ -13069,6 +13073,7 @@
   "us-2449410": "2026-12-13T22:18:01.683Z|2",
   "us-2449463": "2026-12-13T23:06:26.704Z|10",
   "us-2450869": "2026-12-15T01:20:23.756Z|28",
-  "us-2450881": "2026-12-15T03:09:22.842Z|102"
+  "us-2450881": "2026-12-15T03:09:22.842Z|102",
+  "us-2450990": "2026-12-15T03:50:46.067Z|20"
  }
 }
