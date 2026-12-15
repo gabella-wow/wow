@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-15T01:00:56Z",
+ "last_run": "2026-12-15T01:10:55Z",
  "posts": {
   "art-24301455": {
    "checked": "2026-10-29T20:21:03Z",
@@ -257,8 +257,17 @@
    "version": null
   },
   "art-24315281": {
-   "checked": "2026-12-14T19:50:57Z",
+   "checked": "2026-12-15T01:10:55Z",
    "lines": [
+    "c87afb3c5e20",
+    "ff92848fe0b0",
+    "77f12fbc195e",
+    "3852da426d57",
+    "ec6b65381ec3",
+    "16259c1074e6",
+    "b822f0e16bdc",
+    "6e1d2e197c16",
+    "94b75241869d",
     "d814e091501b",
     "af7a3fa58261",
     "859719edd7ef",
@@ -949,10 +958,10 @@
     "c67a0390faaa"
    ],
    "seen": "2026-11-06T02:41:00Z",
-   "sha": "7f26c1c0c65eae07d757554f8a1301b8c5c744d996c75a000dde77605892fb94",
-   "title": "WoW: Forever Hotfixes - December 11, 2026",
+   "sha": "d5bc0d213b77cd43bfcc9879ebe6ecbdfabd31d8060a960e1d6bac200076b36e",
+   "title": "WoW: Forever Hotfixes - December 14, 2026",
    "updated_at": null,
-   "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-11-2026",
+   "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-14-2026",
    "version": null
   },
   "art-24315643": {
@@ -6293,8 +6302,17 @@
    "version": 2
   },
   "us-2403040-1": {
-   "checked": "2026-12-12T01:11:02Z",
+   "checked": "2026-12-15T01:10:55Z",
    "lines": [
+    "c87afb3c5e20",
+    "ff92848fe0b0",
+    "77f12fbc195e",
+    "3852da426d57",
+    "ec6b65381ec3",
+    "16259c1074e6",
+    "b822f0e16bdc",
+    "6e1d2e197c16",
+    "94b75241869d",
     "d814e091501b",
     "af7a3fa58261",
     "859719edd7ef",
@@ -6985,14 +7003,14 @@
     "c67a0390faaa"
    ],
    "seen": "2026-11-06T02:41:00Z",
-   "sha": "87e45e7f24d04a78d5e325413214cbdd1987d9e3081401189db6e8e89d410f96",
-   "title": "WoW: Forever Hotfixes - December 11, 2026",
-   "updated_at": "2026-12-12T01:07:58.136Z",
-   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-11-2026/2403040/1",
-   "version": 42
+   "sha": "a05504ebf592f71cebdda71b08f2817fbea57120a9cabdcc7a571d31aa7e07a9",
+   "title": "WoW: Forever Hotfixes - December 14, 2026",
+   "updated_at": "2026-12-15T01:09:59.877Z",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-14-2026/2403040/1",
+   "version": 44
   },
   "us-2403040-10": {
-   "checked": "2026-12-12T01:11:02Z",
+   "checked": "2026-12-15T01:10:55Z",
    "lines": [
     "200db2b7ad5c",
     "c8afb2d5443b",
@@ -7049,7 +7067,7 @@
    "version": 1
   },
   "us-2403040-11": {
-   "checked": "2026-12-12T01:11:02Z",
+   "checked": "2026-12-15T01:10:55Z",
    "lines": [
     "f032422dba08",
     "5aa2df805627",
@@ -7092,7 +7110,7 @@
    "version": 1
   },
   "us-2403040-12": {
-   "checked": "2026-12-12T01:11:02Z",
+   "checked": "2026-12-15T01:10:55Z",
    "lines": [
     "e5a1959708f7",
     "4f1f41e241dd",
@@ -7141,7 +7159,7 @@
    "version": 1
   },
   "us-2403040-13": {
-   "checked": "2026-12-12T01:11:02Z",
+   "checked": "2026-12-15T01:10:55Z",
    "lines": [
     "a0ae2dae220b",
     "4dce71efcb08",
@@ -7168,7 +7186,7 @@
    "version": 1
   },
   "us-2403040-14": {
-   "checked": "2026-12-12T01:11:02Z",
+   "checked": "2026-12-15T01:10:55Z",
    "lines": [
     "316c62733961",
     "d1cc97357530",
@@ -7191,7 +7209,7 @@
    "version": 1
   },
   "us-2403040-15": {
-   "checked": "2026-12-12T01:11:02Z",
+   "checked": "2026-12-15T01:10:55Z",
    "lines": [
     "cdeba928b9bb",
     "4ec1c89452ff",
@@ -7223,7 +7241,7 @@
    "version": 1
   },
   "us-2403040-16": {
-   "checked": "2026-12-12T01:11:02Z",
+   "checked": "2026-12-15T01:10:55Z",
    "lines": [
     "31a1da150a89",
     "d2bab069dcb1",
@@ -7298,7 +7316,7 @@
    "version": 1
   },
   "us-2403040-17": {
-   "checked": "2026-12-12T01:11:02Z",
+   "checked": "2026-12-15T01:10:55Z",
    "lines": [
     "2c1528710948",
     "6d5cfc72d4ed",
@@ -7357,7 +7375,7 @@
    "version": 2
   },
   "us-2403040-18": {
-   "checked": "2026-12-12T01:11:02Z",
+   "checked": "2026-12-15T01:10:55Z",
    "lines": [
     "840427451208",
     "91d5dbf5d7ec",
@@ -7380,7 +7398,7 @@
    "version": 1
   },
   "us-2403040-19": {
-   "checked": "2026-12-12T01:11:02Z",
+   "checked": "2026-12-15T01:10:55Z",
    "lines": [
     "d5e7f4415690",
     "6e536f981da9",
@@ -7401,7 +7419,7 @@
    "version": 1
   },
   "us-2403040-20": {
-   "checked": "2026-12-12T01:11:02Z",
+   "checked": "2026-12-15T01:10:55Z",
    "lines": [
     "0cbde0486a8c",
     "ced87bbd6adb",
@@ -7449,7 +7467,7 @@
    "version": 1
   },
   "us-2403040-21": {
-   "checked": "2026-12-12T01:11:02Z",
+   "checked": "2026-12-15T01:10:55Z",
    "lines": [
     "ebd41256584a",
     "6ecbd273ccef",
@@ -7511,7 +7529,7 @@
    "version": 1
   },
   "us-2403040-22": {
-   "checked": "2026-12-12T01:11:02Z",
+   "checked": "2026-12-15T01:10:55Z",
    "lines": [
     "eb3e9ea55791",
     "602af9e4c429",
@@ -7532,7 +7550,7 @@
    "version": 2
   },
   "us-2403040-23": {
-   "checked": "2026-12-12T01:11:02Z",
+   "checked": "2026-12-15T01:10:55Z",
    "lines": [
     "2efbac3a2736",
     "4afafcee6039",
@@ -7602,7 +7620,7 @@
    "version": 1
   },
   "us-2403040-24": {
-   "checked": "2026-12-12T01:11:02Z",
+   "checked": "2026-12-15T01:10:55Z",
    "lines": [
     "d814e091501b",
     "af7a3fa58261",
@@ -7661,8 +7679,28 @@
    "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-11-2026/2403040/24",
    "version": 1
   },
+  "us-2403040-25": {
+   "checked": "2026-12-15T01:10:55Z",
+   "lines": [
+    "c87afb3c5e20",
+    "ff92848fe0b0",
+    "77f12fbc195e",
+    "3852da426d57",
+    "ec6b65381ec3",
+    "16259c1074e6",
+    "b822f0e16bdc",
+    "6e1d2e197c16",
+    "94b75241869d"
+   ],
+   "seen": "2026-12-15T01:10:55Z",
+   "sha": "96c2e8c2bde00a7e4096df512ffad73bcb07b8bd2c6094e955473856780f935b",
+   "title": "WoW: Forever Hotfixes - December 14, 2026",
+   "updated_at": "2026-12-15T01:09:30.465Z",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-14-2026/2403040/25",
+   "version": 1
+  },
   "us-2403040-4": {
-   "checked": "2026-12-12T01:11:02Z",
+   "checked": "2026-12-15T01:10:55Z",
    "lines": [
     "1d4e8e907cbb",
     "431183ae2058",
@@ -7707,7 +7745,7 @@
    "version": 1
   },
   "us-2403040-5": {
-   "checked": "2026-12-12T01:11:02Z",
+   "checked": "2026-12-15T01:10:55Z",
    "lines": [
     "094b788280fa",
     "3bd8d60a2ce3",
@@ -7776,7 +7814,7 @@
    "version": 1
   },
   "us-2403040-6": {
-   "checked": "2026-12-12T01:11:02Z",
+   "checked": "2026-12-15T01:10:55Z",
    "lines": [
     "be16d69902a0",
     "20dac8e918f4",
@@ -7846,7 +7884,7 @@
    "version": 2
   },
   "us-2403040-7": {
-   "checked": "2026-12-12T01:11:02Z",
+   "checked": "2026-12-15T01:10:55Z",
    "lines": [],
    "seen": "2026-11-12T00:51:00Z",
    "sha": "254d443e153aa61bc46a05c059cce5a319a803b3a11049b5edee689201ee0a6e",
@@ -7856,7 +7894,7 @@
    "version": 1
   },
   "us-2403040-8": {
-   "checked": "2026-12-12T01:11:02Z",
+   "checked": "2026-12-15T01:10:55Z",
    "lines": [
     "c6659938d49d",
     "3e82e7c5b9d6",
@@ -7890,7 +7928,7 @@
    "version": 1
   },
   "us-2403040-9": {
-   "checked": "2026-12-12T01:11:02Z",
+   "checked": "2026-12-15T01:10:55Z",
    "lines": [
     "9195827b8d50",
     "ff50cf86b6ee",
@@ -8397,6 +8435,7 @@
   "us-2403040-18": "22b4b131",
   "us-2403040-21": "c1571f7d",
   "us-2403040-23": "2ee894ee",
+  "us-2403040-25": "96c2e8c2",
   "us-2403040-5": "0a84ba2f",
   "us-2403040-9": "8bb570ef",
   "us-2404092-1": "d8060149",
@@ -8474,7 +8513,7 @@
   },
   "articles:24315281": {
    "fails": 0,
-   "ok": "2026-12-14T19:50:57Z"
+   "ok": "2026-12-15T01:10:55Z"
   },
   "articles:24315643": {
    "fails": 0,
@@ -8564,31 +8603,31 @@
    "err": "TimeoutError: The read operation timed out",
    "err_at": "2026-12-08T19:11:24Z",
    "fails": 0,
-   "ok": "2026-12-15T01:00:56Z"
+   "ok": "2026-12-15T01:10:55Z"
   },
   "eu:c/wow-forever-beta-discussion/362": {
    "err": "HTTPError: HTTP Error 404: Not Found",
-   "err_at": "2026-12-15T01:00:54Z",
-   "fails": 7,
+   "err_at": "2026-12-15T01:10:53Z",
+   "fails": 8,
    "ok": "2026-12-14T23:50:56Z"
   },
   "eu:c/wow-forever-beta-discussion/362/new": {
    "err": "HTTPError: HTTP Error 404: Not Found",
-   "err_at": "2026-12-15T01:00:54Z",
-   "fails": 7,
+   "err_at": "2026-12-15T01:10:53Z",
+   "fails": 8,
    "ok": "2026-12-14T23:50:58Z"
   },
   "eu:c/wow-forever/359": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-14T19:10:56Z",
    "fails": 0,
-   "ok": "2026-12-15T01:00:52Z"
+   "ok": "2026-12-15T01:10:51Z"
   },
   "eu:c/wow-forever/359/new": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-14T19:10:58Z",
    "fails": 0,
-   "ok": "2026-12-15T01:00:53Z"
+   "ok": "2026-12-15T01:10:52Z"
   },
   "eu:t/628701": {
    "fails": 0,
@@ -8644,8 +8683,8 @@
   },
   "eu:t/631316": {
    "err": "HTTPError: HTTP Error 404: Not Found",
-   "err_at": "2026-12-15T01:00:55Z",
-   "fails": 7,
+   "err_at": "2026-12-15T01:10:54Z",
+   "fails": 8,
    "ok": "2026-12-14T23:50:59Z"
   },
   "eu:t/631603": {
@@ -10694,27 +10733,27 @@
   },
   "us:c/wow-forever-beta-discussion/349": {
    "err": "HTTPError: HTTP Error 404: Not Found",
-   "err_at": "2026-12-15T01:00:48Z",
-   "fails": 42,
+   "err_at": "2026-12-15T01:10:47Z",
+   "fails": 43,
    "ok": "2026-12-14T18:00:48Z"
   },
   "us:c/wow-forever-beta-discussion/349/new": {
    "err": "HTTPError: HTTP Error 404: Not Found",
-   "err_at": "2026-12-15T01:00:48Z",
-   "fails": 42,
+   "err_at": "2026-12-15T01:10:48Z",
+   "fails": 43,
    "ok": "2026-12-14T18:00:49Z"
   },
   "us:c/wow-forever/346": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-09T08:41:00Z",
    "fails": 0,
-   "ok": "2026-12-15T01:00:47Z"
+   "ok": "2026-12-15T01:10:46Z"
   },
   "us:c/wow-forever/346/new": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-09T08:41:02Z",
    "fails": 0,
-   "ok": "2026-12-15T01:00:47Z"
+   "ok": "2026-12-15T01:10:47Z"
   },
   "us:t/2352595": {
    "fails": 0,
@@ -10778,8 +10817,8 @@
   },
   "us:t/2360696": {
    "err": "HTTPError: HTTP Error 404: Not Found",
-   "err_at": "2026-12-15T01:00:49Z",
-   "fails": 42,
+   "err_at": "2026-12-15T01:10:48Z",
+   "fails": 43,
    "ok": "2026-12-14T18:00:50Z"
   },
   "us:t/2361993": {
@@ -10850,7 +10889,7 @@
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-14T19:00:55Z",
    "fails": 0,
-   "ok": "2026-12-15T01:00:49Z"
+   "ok": "2026-12-15T01:10:49Z"
   },
   "us:t/2381433": {
    "fails": 0,
@@ -11218,11 +11257,11 @@
   },
   "us:t/2403040": {
    "fails": 0,
-   "ok": "2026-12-12T01:10:49Z"
+   "ok": "2026-12-15T01:10:50Z"
   },
   "us:t/2403040/posts": {
    "fails": 0,
-   "ok": "2026-12-12T01:10:50Z"
+   "ok": "2026-12-15T01:10:51Z"
   },
   "us:t/2403477": {
    "fails": 0,
@@ -12792,7 +12831,7 @@
   "us-2402539": "2026-11-24T19:37:23.341Z|6",
   "us-2402801": "2026-11-05T22:00:06.897Z|1",
   "us-2402802": "2026-11-06T00:27:54.782Z|38",
-  "us-2403040": "2026-12-12T01:07:21.021Z|24",
+  "us-2403040": "2026-12-15T01:09:30.465Z|25",
   "us-2403477": "2026-11-22T18:56:47.214Z|40",
   "us-2403824": "2026-11-06T19:13:04.149Z|6",
   "us-2403850": "2026-11-06T21:20:03.107Z|36",
