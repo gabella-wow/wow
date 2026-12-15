@@ -1,0 +1,230 @@
+{
+ "event": "new",
+ "key": "eu-639885-24",
+ "source": "forum",
+ "region": "eu",
+ "topic": 639885,
+ "post": 24,
+ "url": "https://eu.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-14-2026/639885/24",
+ "title": "WoW: Forever Hotfixes - December 14, 2026",
+ "author": "Kaivax",
+ "role": "Community Manager",
+ "created_at": "2026-12-15T01:11:18.583Z",
+ "updated_at": "2026-12-15T01:11:18.583Z",
+ "version": 1,
+ "category": 360,
+ "beta": false,
+ "sha": "96c2e8c2bde00a7e4096df512ffad73bcb07b8bd2c6094e955473856780f935b",
+ "twin_of": null,
+ "also": [],
+ "short_news": {
+  "date": "2026-12-15",
+  "at": "2026-12-15T01:11:18Z",
+  "url": "https://eu.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-14-2026/639885/24",
+  "title_en": "WoW: Forever Hotfixes - December 14, 2026",
+  "kind": "hotfixes",
+  "beta": false
+ },
+ "changes": [
+  {
+   "path": [
+    "Classes",
+    "Mage"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "mage"
+   },
+   "abilities": [
+    "Winter’s Chill’s",
+    "Frostbolt"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [],
+   "text": "Winter’s Chill’s chance to apply with Frostbolt is based on the cast time of the Frostbolt spell compared to the maximum cast time of Frostbolt.",
+   "h": "c87afb3c5e20"
+  },
+  {
+   "path": [
+    "Classes",
+    "Mage",
+    "Winter’s Chill’s chance to apply with Frostbolt is based on "
+   ],
+   "subject": {
+    "type": "class",
+    "id": "mage"
+   },
+   "abilities": [
+    "Improved Frostbolt",
+    "Winter’s Chill",
+    "Frostbolt"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [
+    1,
+    1.5,
+    5,
+    40,
+    50
+   ],
+   "text": "Developers’ notes: This means that a 1-second cast Frostbolt has a 40% chance to apply Winter’s Chill if talented into Improved Frostbolt, and a 1.5-second cast Frostbolt has a 50% chance to apply Winter’s Chill if not talented into Improved Frostbolt. This should cause the average time to 5 stacks of Winter’s Chill to be the same as casting 5 maximum rank Frostbolts, regardless of which rank of Frostbolt is being cast.",
+   "h": "ff92848fe0b0"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Well of Sorrow"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "fix",
+   "pairs": [],
+   "nums": [],
+   "text": "Fixed an issue that prevented spells from being cast while both Power Overwhelming and Clearcasting are active.",
+   "h": "77f12fbc195e"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Significantly"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Significantly reduced the melee power of the Underdusk Frenzies.",
+   "h": "3852da426d57"
+  },
+  {
+   "path": [
+    "Items"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Onyxia’s Lair",
+    "Hyjal Summit",
+    "Barrow Deeps"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [],
+   "text": "Most gear rewards from raid encounters in Barrow Deeps, Hyjal Summit, and Onyxia’s Lair have been modestly improved so that they are more worthy of players’ efforts.",
+   "h": "ec6b65381ec3"
+  },
+  {
+   "path": [
+    "NPCs"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Argent Dawn Quartermaster Miranda Breechlock"
+   ],
+   "kind": "no_longer",
+   "pairs": [],
+   "nums": [],
+   "text": "Argent Dawn Quartermaster Miranda Breechlock no longer prompts garbled dialog from Horde players requesting a replacement commission.",
+   "h": "16259c1074e6"
+  },
+  {
+   "path": [
+    "NPCs"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Mount Hyjal"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [],
+   "text": "Mount Hyjal - Additional guards have been deployed to the flight point at the Summit of Eternity, to reduce brawling.",
+   "h": "b822f0e16bdc"
+  },
+  {
+   "path": [
+    "Quests"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Stormwind",
+    "Highlord Bolvar Fordragon"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [],
+   "text": "Stormwind - Players interacting with Lady Katrana Prestor and Highlord Bolvar Fordragon on “The True Masters” will find that they’re available for a longer time while the quest “The Great Masquerade” is active.",
+   "h": "6e1d2e197c16"
+  },
+  {
+   "path": [
+    "Spells"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "fix",
+   "pairs": [],
+   "nums": [],
+   "text": "Resolved an issue that allowed Power Overwhelming to be brought outside of raid instances.",
+   "h": "94b75241869d"
+  }
+ ],
+ "new_lines": [
+  "c87afb3c5e20",
+  "ff92848fe0b0",
+  "77f12fbc195e",
+  "3852da426d57",
+  "ec6b65381ec3",
+  "2a731e68d2bc",
+  "16259c1074e6",
+  "b822f0e16bdc",
+  "6e1d2e197c16",
+  "94b75241869d"
+ ],
+ "gone_lines": [],
+ "outdated": [],
+ "to_check": [],
+ "check": [
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Significantly",
+   "kind": "changed",
+   "pairs": [],
+   "h": "3852da426d57",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Argent Dawn Quartermaster Miranda Breechlock",
+   "kind": "no_longer",
+   "pairs": [],
+   "h": "16259c1074e6",
+   "findings": [],
+   "sources": []
+  }
+ ],
+ "detected_at": "2026-12-15T01:21:49Z"
+}
