@@ -1,0 +1,2424 @@
+{
+ "event": "new",
+ "key": "eu-639885-25",
+ "source": "forum",
+ "region": "eu",
+ "topic": 639885,
+ "post": 25,
+ "url": "https://eu.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-15-2026/639885/25",
+ "title": "WoW: Forever Hotfixes - December 15, 2026",
+ "author": "Kaivax",
+ "role": "Community Manager",
+ "created_at": "2026-12-15T21:52:20.831Z",
+ "updated_at": "2026-12-15T21:52:20.831Z",
+ "version": 1,
+ "category": 360,
+ "beta": false,
+ "sha": "12e9350d6f05ad21a7848125fc8ca42540c2828fe408ae4a1927fae88cbd4d5d",
+ "twin_of": "art-24315281",
+ "also": [],
+ "short_news": {
+  "date": "2026-12-15",
+  "at": "2026-12-15T21:52:20Z",
+  "url": "https://eu.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-15-2026/639885/25",
+  "title_en": "WoW: Forever Hotfixes - December 15, 2026",
+  "kind": "hotfixes",
+  "beta": false
+ },
+ "changes": [
+  {
+   "path": [
+    "Classes",
+    "Paladin"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "paladin"
+   },
+   "abilities": [
+    "Holy Shock"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    100
+   ],
+   "text": "Holy Shock base healing before spell power increased by 100%.",
+   "h": "fcbc773abbb0"
+  },
+  {
+   "path": [
+    "Classes",
+    "Paladin"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "paladin"
+   },
+   "abilities": [
+    "Oath of Light",
+    "Holy Shock"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    74
+   ],
+   "text": "Oath of Light bonus to Holy Shock increased by 74%.",
+   "h": "484df2df618e"
+  },
+  {
+   "path": [
+    "Classes",
+    "Paladin",
+    "Oath of Light bonus to Holy Shock increased by 74%."
+   ],
+   "subject": {
+    "type": "class",
+    "id": "paladin"
+   },
+   "abilities": [
+    "Oath of Light bonus to Holy Shock increased by 74%."
+   ],
+   "kind": "note",
+   "pairs": [
+    {
+     "new": 600,
+     "old": 345,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    345,
+    600
+   ],
+   "text": "Developers’ notes: This makes the bonus at max level 600 (was 345).",
+   "h": "cfa99aab972e"
+  },
+  {
+   "path": [
+    "Classes",
+    "Paladin"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "paladin"
+   },
+   "abilities": [
+    "Bonus to Flash of Light"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    100
+   ],
+   "text": "Bonus to Flash of Light increased by 100%.",
+   "h": "10ff31e307ed"
+  },
+  {
+   "path": [
+    "Classes",
+    "Paladin",
+    "Bonus to Flash of Light increased by 100%."
+   ],
+   "subject": {
+    "type": "class",
+    "id": "paladin"
+   },
+   "abilities": [
+    "Bonus to Flash of Light increased by 100%."
+   ],
+   "kind": "note",
+   "pairs": [
+    {
+     "new": 350,
+     "old": 175,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    175,
+    350
+   ],
+   "text": "Developers’ notes: This makes the bonus at max level 350 (was 175).",
+   "h": "97668efb7adc"
+  },
+  {
+   "path": [
+    "Classes",
+    "Paladin"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "paladin"
+   },
+   "abilities": [
+    "Oath of Light"
+   ],
+   "kind": "no_longer",
+   "pairs": [],
+   "nums": [],
+   "text": "Oath of Light no longer has a Mana cost.",
+   "h": "734c4ee56e7a"
+  },
+  {
+   "path": [
+    "Classes",
+    "Paladin"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "paladin"
+   },
+   "abilities": [
+    "Infusion of Light",
+    "Holy Light"
+   ],
+   "kind": "no_longer",
+   "pairs": [],
+   "nums": [
+    1,
+    15
+   ],
+   "text": "Infusion of Light no longer has charges and now decreases the cast time of Holy Light by 1 second for the full 15 seconds.",
+   "h": "554c05157bd2"
+  },
+  {
+   "path": [
+    "Classes",
+    "Paladin"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "paladin"
+   },
+   "abilities": [
+    "Illumination"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 70,
+     "old": 50,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "nums": [
+    50,
+    70
+   ],
+   "text": "Illumination: Percentage of base mana cost refunded by this talent increased to 70% (was 50%).",
+   "h": "509ee65ed89f"
+  },
+  {
+   "path": [
+    "Classes",
+    "Paladin"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "paladin"
+   },
+   "abilities": [
+    "Light’s Vigil"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Light’s Vigil (all ranks) mana cost reduced by 20%.",
+   "h": "9a895301d16e"
+  },
+  {
+   "path": [
+    "Classes",
+    "Priest"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "priest"
+   },
+   "abilities": [
+    "Soul Warding",
+    "Power Word: Shield"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 60,
+     "old": 15,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "nums": [
+    15,
+    60
+   ],
+   "text": "Soul Warding: The Mana discount to Power Word: Shield from this talent has been increased to 60% (was 15%).",
+   "h": "0b3c8c070bcb"
+  },
+  {
+   "path": [
+    "Classes",
+    "Priest"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "priest"
+   },
+   "abilities": [
+    "Penance"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    100
+   ],
+   "text": "Penance: Base points of healing from this spell have been increased by 100%.",
+   "h": "e9f6649bc9c1"
+  },
+  {
+   "path": [
+    "Classes",
+    "Priest"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "priest"
+   },
+   "abilities": [
+    "Power Infusion"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Power Infusion: This talent now also always applies its effect to the Priest as well as the Priest s target.",
+   "h": "dbf6afb745fb"
+  },
+  {
+   "path": [
+    "Classes",
+    "Priest"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "priest"
+   },
+   "abilities": [
+    "Power Word",
+    "Power Infusion"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Power Word: Shield: This ability now benefits from Power Infusion.",
+   "h": "7f89f6957176"
+  },
+  {
+   "path": [
+    "Classes",
+    "Shaman"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "shaman"
+   },
+   "abilities": [
+    "Riptide"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 8,
+     "old": 12,
+     "unit": "s",
+     "old_unit": "s"
+    },
+    {
+     "new": 20,
+     "old": 10,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "nums": [
+    8,
+    10,
+    12,
+    20
+   ],
+   "text": "Riptide cooldown reduced to 8 seconds (was 12). Benefit from spell power increased to 20% per tick (was 10%).",
+   "h": "b1b2bdfd78d5"
+  },
+  {
+   "path": [
+    "Classes",
+    "Shaman"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "shaman"
+   },
+   "abilities": [
+    "Riptide"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Riptide now has an initial tick on application.",
+   "h": "fc9abdccaddd"
+  },
+  {
+   "path": [
+    "Classes",
+    "Shaman"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "shaman"
+   },
+   "abilities": [
+    "Riptide’s",
+    "Chain Heal"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 50,
+     "old": 25,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "nums": [
+    25,
+    50
+   ],
+   "text": "Riptide’s bonus to Chain Heal is increased to 50% (was 25%).",
+   "h": "859840c26aab"
+  },
+  {
+   "path": [
+    "Classes",
+    "Shaman"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "shaman"
+   },
+   "abilities": [
+    "Purification",
+    "Healing Wave",
+    "Chain Heal"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5
+   ],
+   "text": "Purification now also reduces the cast time of Healing Wave and Chain Heal by 0.1/0.2/0.3/0.4/0.5 seconds.",
+   "h": "a542ea9373b5"
+  },
+  {
+   "path": [
+    "Classes",
+    "Shaman"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "shaman"
+   },
+   "abilities": [
+    "Tidal Focus"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 10,
+     "old": 1,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "nums": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    10
+   ],
+   "text": "Tidal Focus now reduces the mana cost of healing spells by 2/4/6/8/10% (was 1/2/3/4/5%).",
+   "h": "38bf63c6dda8"
+  },
+  {
+   "path": [
+    "Classes",
+    "Shaman"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "shaman"
+   },
+   "abilities": [
+    "Mana Tide Totem"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Mana Tide Totem (all ranks) now grants 25% increased Mana.",
+   "h": "59096a591385"
+  },
+  {
+   "path": [
+    "Classes",
+    "Warrior",
+    "Arms"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "warrior",
+    "spec": "arms"
+   },
+   "abilities": [
+    "Spearing Strike"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    15
+   ],
+   "text": "Spearing Strike now generates 15 Rage (was a cost of 15 Rage).",
+   "h": "4c325e6806a3"
+  },
+  {
+   "path": [
+    "Classes",
+    "Warrior",
+    "Arms"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "warrior",
+    "spec": "arms"
+   },
+   "abilities": [
+    "Spearing Strike"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 15,
+     "old": 20,
+     "unit": "s",
+     "old_unit": "s"
+    }
+   ],
+   "nums": [
+    15,
+    20
+   ],
+   "text": "Spearing Strike now has a 15 second cooldown (was 20 seconds).",
+   "h": "1c63d50aeca3"
+  },
+  {
+   "path": [
+    "Classes",
+    "Warrior",
+    "Arms"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "warrior",
+    "spec": "arms"
+   },
+   "abilities": [
+    "Spearing Strike",
+    "Power Word: Shield",
+    "Templar’s Bulwark",
+    "Ice Barrier",
+    "Mana Shield"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Spearing Strike now also deals its increased damage against targets that have an active Physical damage Absorb (e.g. Ice Barrier, Mana Shield, Power Word: Shield, and Templar’s Bulwark).",
+   "h": "db1cd87d3091"
+  },
+  {
+   "path": [
+    "Classes",
+    "Warrior",
+    "Arms"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "warrior",
+    "spec": "arms"
+   },
+   "abilities": [
+    "Mortal Strike"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 150,
+     "old": 100,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "nums": [
+    100,
+    150
+   ],
+   "text": "Mortal Strike now deals 150% Weapon damage (Was 100%).",
+   "h": "0e83f1b885ce"
+  },
+  {
+   "path": [
+    "Classes",
+    "Warrior",
+    "Fury"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "warrior",
+    "spec": "fury"
+   },
+   "abilities": [
+    "Enrage"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    2,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20,
+    25,
+    30,
+    100
+   ],
+   "text": "Enrage now gives you a 30% chance to deal 2/4/6/8/10% increased Physical damage after being the victim of any damaging attack and a 100% chance to deal 5/10/15/20/25% increased Physical damage after being the victim of a Critical Strike. Lasts 12 seconds.",
+   "h": "9385d9f06099"
+  },
+  {
+   "path": [
+    "Classes",
+    "Warrior",
+    "Fury",
+    "Enrage now gives you a 30% chance to deal 2/4/6/8/10% increa"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "warrior",
+    "spec": "fury"
+   },
+   "abilities": [
+    "Enrage"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [
+    3,
+    10,
+    25
+   ],
+   "text": "Developers’ notes: Enrage from being critically struck is only overwritten by the weaker Enrage if the remaining duration is less than 3 seconds. This is to prevent a situation where a Warrior gets a 25% increase and then immediately overwrites it with a 10% increase.",
+   "h": "94096ac91d05"
+  },
+  {
+   "path": [
+    "Classes",
+    "Warrior",
+    "Protection"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "warrior",
+    "spec": "protection"
+   },
+   "abilities": [
+    "Iron",
+    "Fear"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 15,
+     "old": 5,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "nums": [
+    3,
+    5,
+    6,
+    9,
+    10,
+    12,
+    15
+   ],
+   "text": "Iron Will changed to a 3-point talent granting 5/10/15% duration reduction to Fear and Stun effects (was a 5-point talent granting 3/6/9/12/15% duration reduction).",
+   "h": "6dfa8e7f4d4f"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Shaper’s Terrace"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Snowtalon, Cinder, Bolt, and Vitrix in the Shaper’s Terrace dungeon now drop Tarnished Undermine Reals when defeated.",
+   "h": "e6c0a5b8d046"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    15
+   ],
+   "text": "All non-encounter enemies’ health reduced by 15%.",
+   "h": "a3c0aea3741f"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Charge"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    8
+   ],
+   "text": "Increased the minimum range of the Deathvenom Crawler’s Poison Charge spell to 8 yards.",
+   "h": "8191e9d8e42b"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Chillhowl"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Stalagmite Upheaval’s single target damage reduced by 10%.",
+   "h": "c07536bdb314"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Chillhowl"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Stalagmite Upheaval’s AOE target damage reduced by 10%.",
+   "h": "6143e36f0111"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Khalith the Dreadspinner"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Ruinous Blight initial damage inflicted reduced by 10%.",
+   "h": "66a679fa6083"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Khalith the Dreadspinner"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    15
+   ],
+   "text": "Ruinous Blight periodic damage inflicted reduced by 15%.",
+   "h": "4a7f9332f773"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Khalith the Dreadspinner"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Venom"
+   ],
+   "kind": "fix",
+   "pairs": [],
+   "nums": [],
+   "text": "Fixed an issue that caused Coiled Gallows to behave strangely if the player broke out of Paralyzing Venom and then quickly moved very far away from Khalith before Coiled Gallows was cast.",
+   "h": "6a211b4480c1"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Elder Tangleclaw"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Flame Nova"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    9
+   ],
+   "text": "Flame Nova damage reduced by 9%.",
+   "h": "f4fb5b0a2a7d"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Elder Tangleclaw"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "fix",
+   "pairs": [],
+   "nums": [],
+   "text": "Fixed an issue that could cause Elder Tangleclaw to unintentionally reset during the encounter.",
+   "h": "69c7c654e4fd"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Well of Sorrow"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Power Overwhelming periodic damage reduced by 10%.",
+   "h": "8f033237bc94"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Del’lynar Songwood"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "fix",
+   "pairs": [],
+   "nums": [],
+   "text": "Fixed an issue that would prevent Del’lynar from ending his encounter as intended.",
+   "h": "22e3f862e310"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    15
+   ],
+   "text": "All non-encounter enemies health reduced by 15%.",
+   "h": "c4375ce8eece"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "fix",
+   "pairs": [],
+   "nums": [],
+   "text": "Fixed an issue that would sometimes cause Jereman to despawn after an end wing boss is defeated.",
+   "h": "6292e0904fe7"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Bandalar"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Thorns Aura"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    15
+   ],
+   "text": "Thorns Aura damage reduced by 15%.",
+   "h": "85d3d38a7828"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Kathris the Haunted"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Fragmented Soul health reduced by 20%.",
+   "h": "08eeb1fb1806"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Ancient of Decay"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    33
+   ],
+   "text": "Mycosis periodic damage reduced by 33%.",
+   "h": "0d0b3a8d535e"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Gharalis"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Boiling Scream periodic damage reduced by 20%.",
+   "h": "8117e768dd47"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Anara Chillwind"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Lunar Mark"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 4,
+     "old": 5,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    4,
+    5
+   ],
+   "text": "Lunar Mark now affects 4 targets (was 5).",
+   "h": "519024ecc8af"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Anara Chillwind"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Lunar Mark"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Lunar Mark damage reduced by 10%.",
+   "h": "9981fd4acfcd"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Anara Chillwind"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Lunar Bombardment"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    15
+   ],
+   "text": "Lunar Bombardment damage reduced by 15%.",
+   "h": "ecabb37375bd"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "The Wild King"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Wild Spirits health reduced by 25%.",
+   "h": "b6f9dd864035"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "The Wild King"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    15
+   ],
+   "text": "Dreamfall periodic damage reduced by 15%.",
+   "h": "21e2c55ffdec"
+  },
+  {
+   "path": [
+    "Enemies"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Silverpine Forest"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Silverpine Forest - Enemies in Beren’s Peril now respawn more slowly.",
+   "h": "ed6eedda688c"
+  },
+  {
+   "path": [
+    "Items"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "fix",
+   "pairs": [],
+   "nums": [
+    4
+   ],
+   "text": "Fixed a bug that prevented Rock Sentinel Slicer, Matron’s Call, and Spirit of Eskhandar’s 4-piece bonuses from activating.",
+   "h": "5caaff4adad5"
+  },
+  {
+   "path": [
+    "Quests"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Hyjal Summit"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "The Hyjal Summit raid quest “The Wild King Must Die” now has a quest reward for completion. Players who already completed this quest may speak with the Lost and Found vendor Rix Xizzix in Booty Bay to collect the reward.",
+   "h": "498272a0f29a"
+  }
+ ],
+ "new_lines": [
+  "2c7139c2bdc6",
+  "fcbc773abbb0",
+  "484df2df618e",
+  "cfa99aab972e",
+  "10ff31e307ed",
+  "97668efb7adc",
+  "734c4ee56e7a",
+  "554c05157bd2",
+  "509ee65ed89f",
+  "9a895301d16e",
+  "0b3c8c070bcb",
+  "e9f6649bc9c1",
+  "dbf6afb745fb",
+  "7f89f6957176",
+  "b1b2bdfd78d5",
+  "fc9abdccaddd",
+  "859840c26aab",
+  "a542ea9373b5",
+  "38bf63c6dda8",
+  "59096a591385",
+  "4c325e6806a3",
+  "1c63d50aeca3",
+  "db1cd87d3091",
+  "0e83f1b885ce",
+  "9385d9f06099",
+  "94096ac91d05",
+  "6dfa8e7f4d4f",
+  "e6c0a5b8d046",
+  "a3c0aea3741f",
+  "8191e9d8e42b",
+  "c07536bdb314",
+  "6143e36f0111",
+  "66a679fa6083",
+  "4a7f9332f773",
+  "6a211b4480c1",
+  "f4fb5b0a2a7d",
+  "69c7c654e4fd",
+  "8f033237bc94",
+  "22e3f862e310",
+  "c4375ce8eece",
+  "6292e0904fe7",
+  "85d3d38a7828",
+  "08eeb1fb1806",
+  "0d0b3a8d535e",
+  "8117e768dd47",
+  "519024ecc8af",
+  "9981fd4acfcd",
+  "ecabb37375bd",
+  "b6f9dd864035",
+  "21e2c55ffdec",
+  "ed6eedda688c",
+  "5caaff4adad5",
+  "498272a0f29a"
+ ],
+ "gone_lines": [],
+ "outdated": [],
+ "to_check": [
+  "classes/paladin/",
+  "classes/priest/",
+  "classes/shaman/",
+  "classes/warrior/",
+  "guides/builds-druid/",
+  "guides/builds-paladin/",
+  "guides/builds-priest/",
+  "guides/builds-shaman/",
+  "guides/builds-warrior/",
+  "guides/changes/",
+  "guides/dungeons/alcaz-prison/",
+  "guides/dungeons/excavation-site-wetlands/",
+  "guides/dungeons/hall-of-thanes/",
+  "guides/dungeons/ruins-of-lordaeron/",
+  "guides/dungeons/shadowfang-keep/",
+  "guides/dungeons/the-stockade/",
+  "guides/dungeons/wailing-caverns/",
+  "guides/faq/",
+  "guides/launch-day/",
+  "guides/legacy/",
+  "guides/leveling-hunter/",
+  "guides/leveling-paladin/",
+  "guides/leveling-priest/",
+  "guides/leveling-shaman/",
+  "guides/leveling-warrior/",
+  "guides/leveling/",
+  "guides/raids/",
+  "guides/spec-druid-feral/",
+  "guides/spec-paladin-holy/",
+  "guides/spec-paladin-protection/",
+  "guides/spec-paladin-retribution/",
+  "guides/spec-priest-discipline/",
+  "guides/spec-priest-holy/",
+  "guides/spec-priest-shadow/",
+  "guides/spec-shaman-elemental/",
+  "guides/spec-shaman-enhancement/",
+  "guides/spec-shaman-restoration/",
+  "guides/spec-warrior-arms/",
+  "guides/spec-warrior-fury/",
+  "guides/spec-warrior-protection/",
+  "guides/tier-list/",
+  "guides/transport/"
+ ],
+ "check": [
+  {
+   "subject": {
+    "type": "class",
+    "id": "paladin"
+   },
+   "ability": "Holy Shock",
+   "kind": "changed",
+   "pairs": [],
+   "h": "fcbc773abbb0",
+   "findings": [
+    {
+     "page": "classes/paladin/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Holy Shock, Flash of Light and Holy Light instead of spamming one spell"
+    },
+    {
+     "page": "guides/builds-paladin/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Holy Shock is instant"
+    },
+    {
+     "page": "guides/leveling-paladin/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Holy Shock With spell power gear Opens up only with the Holy Shock talent"
+    },
+    {
+     "page": "guides/spec-paladin-holy/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Holy Shock ×1 · Divine Intellect ×5 · Illumination ×5 · Healing Light ×3 · Reverence ×3. Order of points by level"
+    },
+    {
+     "page": "guides/spec-paladin-protection/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Holy Shock With spell power gear Opens up only with the Holy Shock talent"
+    },
+    {
+     "page": "guides/spec-paladin-retribution/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Holy Shock With spell power gear Opens up only with the Holy Shock talent"
+    }
+   ],
+   "sources": [
+    "content/class_guides.py:245",
+    "content/class_guides.py:339",
+    "content/spec_builds.py:141",
+    "content/spec_builds.py:142",
+    "content/spec_builds.py:150",
+    "content/spec_builds.py:154",
+    "content/spec_builds.py:155",
+    "i18n/en.txt:643",
+    "content/talents/paladin.json:202"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "paladin"
+   },
+   "ability": "Oath of Light",
+   "kind": "changed",
+   "pairs": [],
+   "h": "484df2df618e",
+   "findings": [
+    {
+     "page": "classes/paladin/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Oath of Light lasts 60 minutes"
+    },
+    {
+     "page": "guides/builds-paladin/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Oath of Light lasts 60 minutes"
+    },
+    {
+     "page": "guides/changes/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Oath of Light lasts 60 minutes"
+    },
+    {
+     "page": "guides/tier-list/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Oath of Light lasts 60 minutes"
+    }
+   ],
+   "sources": [
+    "content/classes.py:95",
+    "content/guides.py:3035",
+    "content/spec_builds.py:64",
+    "i18n/en.txt:1245"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "paladin"
+   },
+   "ability": "Bonus to Flash of Light",
+   "kind": "changed",
+   "pairs": [],
+   "h": "10ff31e307ed",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "paladin"
+   },
+   "ability": "Oath of Light",
+   "kind": "no_longer",
+   "pairs": [],
+   "h": "734c4ee56e7a",
+   "findings": [
+    {
+     "page": "classes/paladin/",
+     "status": "check",
+     "why": "post: no longer …",
+     "seen": "Oath of Light lasts 60 minutes"
+    },
+    {
+     "page": "guides/builds-paladin/",
+     "status": "check",
+     "why": "post: no longer …",
+     "seen": "Oath of Light lasts 60 minutes"
+    },
+    {
+     "page": "guides/changes/",
+     "status": "check",
+     "why": "post: no longer …",
+     "seen": "Oath of Light lasts 60 minutes"
+    },
+    {
+     "page": "guides/tier-list/",
+     "status": "check",
+     "why": "post: no longer …",
+     "seen": "Oath of Light lasts 60 minutes"
+    }
+   ],
+   "sources": [
+    "content/classes.py:95",
+    "content/guides.py:3035",
+    "content/spec_builds.py:64",
+    "i18n/en.txt:1245"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "paladin"
+   },
+   "ability": "Infusion of Light",
+   "kind": "no_longer",
+   "pairs": [],
+   "h": "554c05157bd2",
+   "findings": [
+    {
+     "page": "guides/builds-paladin/",
+     "status": "check",
+     "why": "post: no longer …",
+     "seen": "Infusion of Light: Flash of Light and Holy Shock crits speed up the next Holy Light"
+    },
+    {
+     "page": "guides/spec-paladin-holy/",
+     "status": "check",
+     "why": "post: no longer …",
+     "seen": "Infusion of Light: Flash of Light and Holy Shock crits speed up the next Holy Light"
+    }
+   ],
+   "sources": [
+    "content/spec_builds.py:153",
+    "content/spec_builds.py:154",
+    "content/spec_builds.py:155",
+    "content/talents/paladin.json:142"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "paladin"
+   },
+   "ability": "Illumination",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 70,
+     "old": 50,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "h": "509ee65ed89f",
+   "findings": [
+    {
+     "page": "guides/builds-paladin/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Illumination 5 Mana from critical heals"
+    },
+    {
+     "page": "guides/spec-paladin-holy/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Illumination ×5 · Healing Light ×3 · Reverence ×3. Order of points by level"
+    }
+   ],
+   "sources": [
+    "content/spec_builds.py:148",
+    "content/talents/paladin.json:157"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "paladin"
+   },
+   "ability": "Light’s Vigil",
+   "kind": "changed",
+   "pairs": [],
+   "h": "9a895301d16e",
+   "findings": [
+    {
+     "page": "guides/builds-paladin/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Light’s Vigil, is a level 40 talent"
+    },
+    {
+     "page": "guides/spec-paladin-holy/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Light’s Vigil, is a level 40 talent"
+    }
+   ],
+   "sources": [
+    "content/spec_builds.py:140",
+    "content/spec_builds.py:141",
+    "content/spec_builds.py:142",
+    "content/talents/paladin.json:247"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "priest"
+   },
+   "ability": "Soul Warding",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 60,
+     "old": 15,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "h": "0b3c8c070bcb",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "priest"
+   },
+   "ability": "Penance",
+   "kind": "changed",
+   "pairs": [],
+   "h": "e9f6649bc9c1",
+   "findings": [
+    {
+     "page": "guides/builds-priest/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Penance"
+    },
+    {
+     "page": "guides/leveling-priest/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Penance from 30 Less damage"
+    },
+    {
+     "page": "guides/spec-priest-discipline/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Penance"
+    },
+    {
+     "page": "guides/spec-priest-holy/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Penance from 30 Less damage"
+    },
+    {
+     "page": "guides/spec-priest-shadow/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Penance from 30 Less damage"
+    },
+    {
+     "page": "guides/tier-list/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Penance and shields: the best healer of the beta according to two sources"
+    }
+   ],
+   "sources": [
+    "content/class_guides.py:667",
+    "content/guides.py:1912",
+    "content/spec_builds.py:882",
+    "content/spec_builds.py:883",
+    "content/spec_builds.py:887",
+    "content/spec_builds.py:892",
+    "content/spec_builds.py:893",
+    "content/spec_builds.py:989",
+    "content/talents/priest.json:218"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "priest"
+   },
+   "ability": "Power Infusion",
+   "kind": "changed",
+   "pairs": [],
+   "h": "dbf6afb745fb",
+   "findings": [
+    {
+     "page": "classes/priest/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Power Infusion A strong buff on an ally, groups value it"
+    }
+   ],
+   "sources": [
+    "i18n/en.txt:783",
+    "content/talents/priest.json:260"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "priest"
+   },
+   "ability": "Power Word",
+   "kind": "changed",
+   "pairs": [],
+   "h": "7f89f6957176",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "shaman"
+   },
+   "ability": "Riptide",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 8,
+     "old": 12,
+     "unit": "s",
+     "old_unit": "s"
+    },
+    {
+     "new": 20,
+     "old": 10,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "h": "b1b2bdfd78d5",
+   "findings": [
+    {
+     "page": "classes/shaman/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Riptide New capstone: instant heal, +25% to Chain Heal"
+    },
+    {
+     "page": "guides/tier-list/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Riptide"
+    }
+   ],
+   "sources": [
+    "content/talents/shaman.json:747"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "shaman"
+   },
+   "ability": "Riptide",
+   "kind": "changed",
+   "pairs": [],
+   "h": "fc9abdccaddd",
+   "findings": [
+    {
+     "page": "classes/shaman/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Riptide New capstone: instant heal, +25% to Chain Heal"
+    },
+    {
+     "page": "guides/tier-list/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Riptide"
+    }
+   ],
+   "sources": [
+    "content/talents/shaman.json:747"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "shaman"
+   },
+   "ability": "Riptide’s",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 50,
+     "old": 25,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "h": "859840c26aab",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "shaman"
+   },
+   "ability": "Purification",
+   "kind": "changed",
+   "pairs": [],
+   "h": "a542ea9373b5",
+   "findings": [
+    {
+     "page": "guides/builds-shaman/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Purification"
+    },
+    {
+     "page": "guides/spec-shaman-restoration/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Purification"
+    }
+   ],
+   "sources": [
+    "content/spec_builds.py:1129",
+    "content/spec_builds.py:1130",
+    "content/spec_builds.py:1131",
+    "content/talents/shaman.json:732"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "shaman"
+   },
+   "ability": "Tidal Focus",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 10,
+     "old": 1,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "h": "38bf63c6dda8",
+   "findings": [
+    {
+     "page": "guides/leveling-shaman/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Tidal Focus 5"
+    },
+    {
+     "page": "guides/spec-shaman-elemental/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Tidal Focus 5"
+    },
+    {
+     "page": "guides/spec-shaman-enhancement/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Tidal Focus 5"
+    },
+    {
+     "page": "guides/spec-shaman-restoration/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Tidal Focus 5"
+    }
+   ],
+   "sources": [
+    "content/class_guides.py:819",
+    "content/talents/shaman.json:541"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "shaman"
+   },
+   "ability": "Mana Tide Totem",
+   "kind": "changed",
+   "pairs": [],
+   "h": "59096a591385",
+   "findings": [
+    {
+     "page": "classes/shaman/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Mana Tide Totem Moved to the middle of the tree"
+    },
+    {
+     "page": "guides/builds-shaman/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Mana Tide Totem"
+    },
+    {
+     "page": "guides/spec-shaman-restoration/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Mana Tide Totem"
+    }
+   ],
+   "sources": [
+    "content/spec_builds.py:1114",
+    "content/spec_builds.py:1115",
+    "content/spec_builds.py:1125",
+    "content/talents/shaman.json:687"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "warrior",
+    "spec": "arms"
+   },
+   "ability": "Spearing Strike",
+   "kind": "changed",
+   "pairs": [],
+   "h": "4c325e6806a3",
+   "findings": [
+    {
+     "page": "guides/builds-warrior/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Spearing Strike"
+    },
+    {
+     "page": "guides/spec-warrior-arms/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Spearing Strike"
+    }
+   ],
+   "sources": [
+    "content/spec_builds.py:333",
+    "content/spec_builds.py:334",
+    "content/spec_builds.py:335",
+    "content/spec_builds.py:366",
+    "content/spec_builds.py:367",
+    "content/spec_builds.py:368",
+    "content/talents/warrior.json:135"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "warrior",
+    "spec": "arms"
+   },
+   "ability": "Spearing Strike",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 15,
+     "old": 20,
+     "unit": "s",
+     "old_unit": "s"
+    }
+   ],
+   "h": "1c63d50aeca3",
+   "findings": [
+    {
+     "page": "guides/builds-warrior/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Spearing Strike"
+    },
+    {
+     "page": "guides/spec-warrior-arms/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Spearing Strike"
+    }
+   ],
+   "sources": [
+    "content/spec_builds.py:333",
+    "content/spec_builds.py:334",
+    "content/spec_builds.py:335",
+    "content/spec_builds.py:366",
+    "content/spec_builds.py:367",
+    "content/spec_builds.py:368",
+    "content/talents/warrior.json:135"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "warrior",
+    "spec": "arms"
+   },
+   "ability": "Spearing Strike",
+   "kind": "changed",
+   "pairs": [],
+   "h": "db1cd87d3091",
+   "findings": [
+    {
+     "page": "guides/builds-warrior/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Spearing Strike"
+    },
+    {
+     "page": "guides/spec-warrior-arms/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Spearing Strike"
+    }
+   ],
+   "sources": [
+    "content/spec_builds.py:333",
+    "content/spec_builds.py:334",
+    "content/spec_builds.py:335",
+    "content/spec_builds.py:366",
+    "content/spec_builds.py:367",
+    "content/spec_builds.py:368",
+    "content/talents/warrior.json:135"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "warrior",
+    "spec": "arms"
+   },
+   "ability": "Mortal Strike",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 150,
+     "old": 100,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "h": "0e83f1b885ce",
+   "findings": [
+    {
+     "page": "classes/warrior/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Mortal Strike Main strike that reduces healing on the target"
+    },
+    {
+     "page": "guides/builds-warrior/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Mortal Strike is the last talent of the tree, so until level 40 your main Rage spender is Spearing Strike"
+    },
+    {
+     "page": "guides/dungeons/alcaz-prison/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Mortal Strike: a heavy hit on the tank and less healing (Method)"
+    },
+    {
+     "page": "guides/dungeons/excavation-site-wetlands/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Mortal Strike Dragonmaw Warders: Net roots for 10 seconds, Mortal Strike: −50% healing received (Method)"
+    },
+    {
+     "page": "guides/spec-warrior-arms/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Mortal Strike is the last talent of the tree, so until level 40 your main Rage spender is Spearing Strike"
+    }
+   ],
+   "sources": [
+    "content/spec_builds.py:334",
+    "content/spec_builds.py:335",
+    "content/spec_builds.py:362",
+    "content/dungeon_pages.py:1329",
+    "content/dungeon_pages.py:1330",
+    "content/dungeon_pages.py:1485",
+    "content/dungeon_pages.py:1486",
+    "content/dungeon_pages.py:1487",
+    "content/dungeon_pages.py:1488",
+    "content/dungeon_pages.py:1489",
+    "content/dungeon_pages.py:1490",
+    "content/dungeon_pages.py:1491",
+    "content/dungeon_pages.py:1492",
+    "content/talents/warrior.json:250"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "warrior",
+    "spec": "fury"
+   },
+   "ability": "Enrage",
+   "kind": "changed",
+   "pairs": [],
+   "h": "9385d9f06099",
+   "findings": [
+    {
+     "page": "classes/warrior/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Enrage More damage after you take a crit"
+    },
+    {
+     "page": "guides/builds-druid/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Enrage gives Rage at the start of a fight (Icy Veins)"
+    },
+    {
+     "page": "guides/builds-warrior/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Enrage triggers from any hit you take, not only from crits (Wowhead)"
+    },
+    {
+     "page": "guides/dungeons/excavation-site-wetlands/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Enrage at 20% health: +30% attack speed and +15 physical damage (Method)"
+    },
+    {
+     "page": "guides/dungeons/the-stockade/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Enrage at 20% health (Method)"
+    },
+    {
+     "page": "guides/leveling-warrior/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Enrage 4"
+    },
+    {
+     "page": "guides/spec-druid-feral/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Enrage gives Rage at the start of a fight (Icy Veins)"
+    },
+    {
+     "page": "guides/spec-warrior-arms/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Enrage 4"
+    },
+    {
+     "page": "guides/spec-warrior-fury/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Enrage triggers from any hit you take, not only from crits (Wowhead)"
+    },
+    {
+     "page": "guides/spec-warrior-protection/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Enrage 4"
+    }
+   ],
+   "sources": [
+    "content/class_guides.py:138",
+    "content/spec_builds.py:300",
+    "content/spec_builds.py:301",
+    "content/spec_builds.py:1418",
+    "content/spec_builds.py:1462",
+    "content/dungeon_pages.py:1210",
+    "content/dungeon_pages.py:1211",
+    "content/dungeon_pages.py:1212",
+    "content/dungeon_pages.py:1214",
+    "content/dungeon_pages.py:1215",
+    "content/dungeon_pages.py:1350",
+    "content/dungeon_pages.py:1351",
+    "content/dungeon_pages.py:1352",
+    "content/dungeon_pages.py:1353",
+    "content/dungeon_pages.py:1354",
+    "content/dungeon_pages.py:1355",
+    "content/talents/warrior.json:400"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "warrior",
+    "spec": "protection"
+   },
+   "ability": "Iron",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 15,
+     "old": 5,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "h": "6dfa8e7f4d4f",
+   "findings": [
+    {
+     "page": "guides/dungeons/alcaz-prison/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Iron Chains (Method, Nov 29)"
+    },
+    {
+     "page": "guides/dungeons/hall-of-thanes/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Iron Summoner: Fireball and the summoning of a fire elemental"
+    },
+    {
+     "page": "guides/dungeons/the-stockade/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Iron dwarf, often with elite Defias"
+    },
+    {
+     "page": "guides/leveling/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Iron Bar 35 35 Iron Ore"
+    }
+   ],
+   "sources": [
+    "content/guides.py:668",
+    "content/guides.py:674",
+    "content/guides.py:676",
+    "content/guides.py:691",
+    "content/dungeon_pages.py:121",
+    "content/dungeon_pages.py:122",
+    "content/dungeon_pages.py:123",
+    "content/dungeon_pages.py:133",
+    "content/dungeon_pages.py:134",
+    "content/dungeon_pages.py:139",
+    "content/dungeon_pages.py:140",
+    "content/dungeon_pages.py:155",
+    "content/dungeon_pages.py:156",
+    "content/dungeon_pages.py:157",
+    "content/dungeon_pages.py:164",
+    "content/dungeon_pages.py:165",
+    "content/dungeon_pages.py:166",
+    "content/dungeon_pages.py:181",
+    "content/dungeon_pages.py:182",
+    "content/dungeon_pages.py:202",
+    "content/dungeon_pages.py:203",
+    "content/dungeon_pages.py:1218",
+    "content/dungeon_pages.py:1219",
+    "content/dungeon_pages.py:1220",
+    "content/dungeon_pages.py:1269",
+    "content/dungeon_pages.py:1270",
+    "content/dungeon_pages.py:1503",
+    "content/dungeon_pages.py:1504",
+    "content/dungeon_pages.py:1505",
+    "content/dungeon_pages.py:1531",
+    "content/dungeon_pages.py:1532",
+    "content/dungeon_pages.py:1533",
+    "content/dungeon_pages.py:1556"
+   ]
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Charge",
+   "kind": "changed",
+   "pairs": [],
+   "h": "8191e9d8e42b",
+   "findings": [
+    {
+     "page": "classes/warrior/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Charge without a stance change"
+    },
+    {
+     "page": "guides/builds-warrior/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Charge works in Defensive Stance, so you keep your Rage between pulls"
+    },
+    {
+     "page": "guides/dungeons/alcaz-prison/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Charge at players more than 8 yards away"
+    },
+    {
+     "page": "guides/leveling-hunter/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Charge builds threat quickly)"
+    },
+    {
+     "page": "guides/leveling-warrior/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Charge, Rend Open a fight with Rage, and a bleed"
+    },
+    {
+     "page": "guides/spec-warrior-protection/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Charge works in Defensive Stance, so you keep your Rage between pulls"
+    }
+   ],
+   "sources": [
+    "content/class_guides.py:413",
+    "content/spec_builds.py:262",
+    "content/dungeon_pages.py:1456",
+    "content/dungeon_pages.py:1457",
+    "content/dungeon_pages.py:1458",
+    "i18n/en.txt:602"
+   ]
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Flame Nova",
+   "kind": "changed",
+   "pairs": [],
+   "h": "f4fb5b0a2a7d",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Thorns Aura",
+   "kind": "changed",
+   "pairs": [],
+   "h": "85d3d38a7828",
+   "findings": [
+    {
+     "page": "guides/dungeons/wailing-caverns/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Thorns Aura, which returns damage to melee attackers"
+    }
+   ],
+   "sources": [
+    "content/dungeon_pages.py:721",
+    "content/dungeon_pages.py:722",
+    "content/dungeon_pages.py:723",
+    "content/dungeon_pages.py:726",
+    "content/dungeon_pages.py:727"
+   ]
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Lunar Mark",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 4,
+     "old": 5,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "519024ecc8af",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Lunar Mark",
+   "kind": "changed",
+   "pairs": [],
+   "h": "9981fd4acfcd",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Lunar Bombardment",
+   "kind": "changed",
+   "pairs": [],
+   "h": "ecabb37375bd",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Silverpine Forest",
+   "kind": "changed",
+   "pairs": [],
+   "h": "ed6eedda688c",
+   "findings": [
+    {
+     "page": "guides/dungeons/ruins-of-lordaeron/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Silverpine Forest"
+    },
+    {
+     "page": "guides/dungeons/shadowfang-keep/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Silverpine Forest: nine bosses, tactics by role, what to dispel and interrupt, three Horde quests"
+    },
+    {
+     "page": "guides/leveling/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Silverpine Forest"
+    },
+    {
+     "page": "guides/transport/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Silverpine Forest), Ratchet"
+    }
+   ],
+   "sources": [
+    "content/guides.py:810",
+    "content/guides.py:1277",
+    "content/dungeon_pages.py:233",
+    "content/dungeon_pages.py:234",
+    "content/dungeon_pages.py:235",
+    "content/dungeon_pages.py:360",
+    "content/dungeon_pages.py:371",
+    "content/dungeon_pages.py:372",
+    "content/dungeon_pages.py:373",
+    "content/dungeon_pages.py:832",
+    "content/dungeon_pages.py:833",
+    "content/dungeon_pages.py:834",
+    "content/dungeon_pages.py:835",
+    "content/dungeon_pages.py:836",
+    "content/dungeon_pages.py:964",
+    "content/dungeon_pages.py:968"
+   ]
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Hyjal Summit",
+   "kind": "changed",
+   "pairs": [],
+   "h": "498272a0f29a",
+   "findings": [
+    {
+     "page": "guides/changes/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Hyjal Summit (20) and Onyxia’s Lair (40)"
+    },
+    {
+     "page": "guides/faq/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Hyjal Summit (20), Onyxia’s Lair (40), all for level 60."
+    },
+    {
+     "page": "guides/launch-day/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Hyjal Summit and Onyxia’s Lair"
+    },
+    {
+     "page": "guides/legacy/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Hyjal Summit"
+    },
+    {
+     "page": "guides/raids/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Hyjal Summit for 20 and Onyxia’s Lair for 40. Blizzard has not announced the opening hour"
+    }
+   ],
+   "sources": [
+    "content/achievements.py:52",
+    "content/guides.py:116",
+    "content/guides.py:117",
+    "content/guides.py:118",
+    "content/guides.py:332",
+    "content/guides.py:333",
+    "content/guides.py:334",
+    "content/guides.py:1345",
+    "content/guides.py:1346",
+    "content/guides.py:1347",
+    "content/guides.py:1361",
+    "content/guides.py:1362",
+    "content/guides.py:1363",
+    "content/guides.py:2299",
+    "content/guides.py:2733",
+    "content/guides.py:2734",
+    "content/guides.py:2735",
+    "content/guides.py:3004",
+    "content/guides.py:3005",
+    "content/guides.py:3006",
+    "content/guides.py:3089",
+    "content/guides.py:3090",
+    "content/guides.py:3091",
+    "content/guides.py:3194",
+    "content/guides.py:3195",
+    "content/guides.py:3196",
+    "index.src.html:1350",
+    "journey.src.html:80",
+    "journey.src.html:84",
+    "i18n/en.txt:26",
+    "i18n/en.txt:530",
+    "i18n/en.txt:533"
+   ]
+  }
+ ],
+ "detected_at": "2026-12-15T22:01:39Z"
+}
