@@ -1,0 +1,303 @@
+{
+ "event": "new",
+ "key": "art-24319210",
+ "source": "article",
+ "region": "us",
+ "topic": null,
+ "post": null,
+ "url": "https://worldofwarcraft.blizzard.com/en-us/news/24319210/the-world-of-warcraft-forever-hardcore-ruleset-goes-live-february-4",
+ "title": "The World of Warcraft: Forever Hardcore Ruleset Goes Live February 4",
+ "author": "Blizzard Entertainment",
+ "role": "Blizzard News",
+ "created_at": "2026-12-16T18:00:00.000Z",
+ "updated_at": null,
+ "version": null,
+ "category": null,
+ "beta": false,
+ "sha": "352f88fed5cae3c9a9d77665b23d4db9008858ad0a24c5511fa07e326b25570f",
+ "twin_of": null,
+ "also": [],
+ "short_news": {
+  "date": "2026-12-16",
+  "at": "2026-12-16T18:00:00Z",
+  "url": "https://worldofwarcraft.blizzard.com/en-us/news/24319210/the-world-of-warcraft-forever-hardcore-ruleset-goes-live-february-4",
+  "title_en": "The World of Warcraft: Forever Hardcore Ruleset Goes Live February 4",
+  "kind": "article",
+  "beta": false
+ },
+ "changes": [
+  {
+   "path": [
+    "Hardcore Ruleset Overview",
+    "Death in the Hardcore Ruleset is permanent."
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Soulstone"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [],
+   "text": "This means that when a character dies, the player can’t run back to the corpse and resurrect, nor can the character be resurrected by any other spell or ability. Class abilities such as Shaman Reincarnation or Warlock Soulstone are of no use.",
+   "h": "a95db02f42cd"
+  },
+  {
+   "path": [
+    "Hardcore Ruleset Overview",
+    "Death in the Hardcore Ruleset is permanent."
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "The Legacy System",
+    "Legacy"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [],
+   "text": "The Legacy System is an account-wide progression system in which players complete Legacy Challenges, such as leveling different classes and professions, to earn Legacy Points. Points are spent on perks, and reaching point milestones unlocks cosmetic rewards. Legacy Points earned in other Rulesets will not be available in Hardcore. This is a one-way restriction.",
+   "h": "3ffb36df9d81"
+  },
+  {
+   "path": [
+    "Hardcore Ruleset Overview",
+    "Death in the Hardcore Ruleset is permanent.",
+    "Legacy Points earned in Hardcore work as follows"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Legacy"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [],
+   "text": "If they come from a Legacy Achievement that can also be earned in non-Hardcore, the points are transferred to non-Hardcore as well and are available to all non-Hardcore characters on your account.",
+   "h": "c09f67cf7c05"
+  },
+  {
+   "path": [
+    "Hardcore Ruleset Overview",
+    "Death in the Hardcore Ruleset is permanent.",
+    "Legacy Points earned in Hardcore work as follows"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Legacy"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [],
+   "text": "If they come from a Hardcore-only Legacy Achievement, they do not transfer to non-Hardcore.",
+   "h": "3396be556a92"
+  },
+  {
+   "path": [
+    "Hardcore Ruleset Overview",
+    "Death in the Hardcore Ruleset is permanent.",
+    "Legacy Points earned in Hardcore work as follows"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Legacy"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [
+    12
+   ],
+   "text": "At Hardcore launch, 12 total points will be available from Hardcore-only Legacy Achievements. Players can only earn and spend these points in Hardcore.",
+   "h": "f9ac4b3a03ed"
+  },
+  {
+   "path": [
+    "Hardcore Ruleset Overview",
+    "Flagging for PvP"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "no_longer",
+   "pairs": [],
+   "nums": [],
+   "text": "Players are no longer automatically flagged for PvP upon attacking another player. To flag for PvP, players must type the command /pvp. Players can’t take hostile actions against a flagged enemy player unless they flag themselves deliberately.",
+   "h": "b484ac4ec98f"
+  },
+  {
+   "path": [
+    "Hardcore Ruleset Overview",
+    "Flagging for PvP"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "no_longer",
+   "pairs": [],
+   "nums": [],
+   "text": "PvP and Quest Updates:Various quests and objectives that may cause players to become PvP flagged have been adjusted so that this no longer occurs. Those that require the player to die to complete or initiate the quest or objective can be completed without the player’s demise. Escort quest NPCs also can’t be attacked by players of the opposing faction.",
+   "h": "f100f313357f"
+  },
+  {
+   "path": [
+    "Hardcore Ruleset Overview",
+    "Flagging for PvP"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Danger Leashed"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [],
+   "text": "Danger Leashed:To avoid players kiting high-level monsters to lower-level areas, most creatures leash and reset when leaving the area or zone they were engaged in. This is not intended to interfere with legitimate gameplay, however, such as Hunters kiting elite monsters to solo difficult quests and similar expressions of skill.",
+   "h": "cc08d6da9170"
+  },
+  {
+   "path": [
+    "Hardcore Ruleset Overview",
+    "Flagging for PvP"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Dungeons on the Clock"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [
+    24,
+    60
+   ],
+   "text": "Dungeons on the Clock:As a part of supporting serendipitous interactions with other players out in the world, all dungeons have at least a 24-hour lockout timer for players below level 60. Level 60 players can’t enter lower-level dungeons with players below level 60. Players who are significantly higher level than the creatures in a given dungeon cause those creatures to grant trivial experience to the other members of the group. This is intended to prevent higher-level characters from “power-leveling” lower-level characters on the Hardcore Ruleset.",
+   "h": "a043bd7b6162"
+  },
+  {
+   "path": [
+    "Hardcore Ruleset Overview",
+    "Flagging for PvP"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "No Paladin Bubble Hearth",
+    "Blessing of Protection",
+    "Divine Protection",
+    "Divine Shield"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [],
+   "text": "No Paladin Bubble Hearth:Paladins are unable to use their Hearthstone while under the effects of Blessing of Protection, Divine Protection, or Divine Shield in the Hardcore Ruleset.",
+   "h": "1d60e2e998ea"
+  },
+  {
+   "path": [
+    "Hardcore Ruleset Overview",
+    "Flagging for PvP"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "A Duel to the Death"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [],
+   "text": "A Duel to the Death:Added specifically to the Hardcore Ruleset, players can issue a Duel to the Death. To issue a Duel to the Death, right-click the target’s portrait and request a Duel to the Death from the context menu. A Duel to the Death can also be triggered by selecting the target and typing /makgora in the chat window. Before commencing combat, both parties must read and acknowledge a warning message and type “I Agree” to begin. Players should choose wisely: death in a Duel to the Death is permanent, just like any other death in the Hardcore Ruleset.",
+   "h": "2d35ae62f171"
+  },
+  {
+   "path": [
+    "Go It Alone with Self-Found Mode"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Undercity",
+    "Darnassus",
+    "Orgrimmar",
+    "Ironforge"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [],
+   "text": "To turn off this mode of play, Alliance players can visit an Apprentice Watcher in Ironforge (Hall of Explorers) or Darnassus (Moon Temple), and Horde players can visit an Apprentice Watcher in Orgrimmar (near the PvP vendors) or in Undercity (The Apothecarium). Keep in mind that once Self-Found mode is turned off, it can’t be turned back on.",
+   "h": "e184bed4ccb9"
+  },
+  {
+   "path": [
+    "Getting Into Hardcore"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Access to the WoW"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [],
+   "text": "Access to the WoW: Forever Hardcore Ruleset is included and available to all players with an active World of Warcraft subscription—no additional purchase is required. Players can subscribe by visiting the Battle.net Shop.",
+   "h": "4410b7094bda"
+  }
+ ],
+ "new_lines": [
+  "a95db02f42cd",
+  "637d7bb3bfd6",
+  "3922d777d37e",
+  "3ffb36df9d81",
+  "c09f67cf7c05",
+  "3396be556a92",
+  "f9ac4b3a03ed",
+  "b484ac4ec98f",
+  "d63e6f41da46",
+  "05baf20de396",
+  "f100f313357f",
+  "cc08d6da9170",
+  "a043bd7b6162",
+  "1d60e2e998ea",
+  "2d35ae62f171",
+  "4858f0fc01e0",
+  "b11625bf3bb4",
+  "23c9d9661933",
+  "b9f9348f2f04",
+  "785f61372690",
+  "26a0ab0bff98",
+  "30eb95d8efad",
+  "8460de9a45d3",
+  "e184bed4ccb9",
+  "5aac73d5cb74",
+  "26852af00268",
+  "d1a4fd084618",
+  "3504e1e73a15",
+  "4ea745b03c7c",
+  "efba43558fb3",
+  "4410b7094bda",
+  "c87a36ff00b0",
+  "6e0a6452cde5",
+  "102463333655",
+  "defcd72ca6a9",
+  "77c644fc5ad9"
+ ],
+ "gone_lines": [],
+ "outdated": [],
+ "to_check": [],
+ "check": [],
+ "detected_at": "2026-12-16T18:01:04Z"
+}
