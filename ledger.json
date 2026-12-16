@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-16T00:51:02Z",
+ "last_run": "2026-12-16T01:01:03Z",
  "posts": {
   "art-24301455": {
    "checked": "2026-10-29T20:21:03Z",
@@ -1349,7 +1349,7 @@
    "version": null
   },
   "art-24320506": {
-   "checked": "2026-12-15T19:00:58Z",
+   "checked": "2026-12-16T01:01:03Z",
    "lines": [
     "1e10c37c62b1",
     "0b91d94cbc5f",
@@ -8726,7 +8726,7 @@
   "us-2447823-1": "b2882be6",
   "us-2447984-1": "f71f15c2"
  },
- "requests": 13,
+ "requests": 14,
  "sources": {
   "articles:24301455": {
    "fails": 0,
@@ -8866,37 +8866,37 @@
   },
   "articles:24320506": {
    "fails": 0,
-   "ok": "2026-12-15T19:00:58Z"
+   "ok": "2026-12-16T01:01:03Z"
   },
   "articles:list": {
    "err": "TimeoutError: The read operation timed out",
    "err_at": "2026-12-08T19:11:24Z",
    "fails": 0,
-   "ok": "2026-12-16T00:51:02Z"
+   "ok": "2026-12-16T01:01:02Z"
   },
   "eu:c/wow-forever-beta-discussion/362": {
    "err": "HTTPError: HTTP Error 404: Not Found",
-   "err_at": "2026-12-16T00:50:59Z",
-   "fails": 150,
+   "err_at": "2026-12-16T01:00:59Z",
+   "fails": 151,
    "ok": "2026-12-14T23:50:56Z"
   },
   "eu:c/wow-forever-beta-discussion/362/new": {
    "err": "HTTPError: HTTP Error 404: Not Found",
-   "err_at": "2026-12-16T00:50:59Z",
-   "fails": 150,
+   "err_at": "2026-12-16T01:00:59Z",
+   "fails": 151,
    "ok": "2026-12-14T23:50:58Z"
   },
   "eu:c/wow-forever/359": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-14T19:10:56Z",
    "fails": 0,
-   "ok": "2026-12-16T00:50:57Z"
+   "ok": "2026-12-16T01:00:57Z"
   },
   "eu:c/wow-forever/359/new": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-14T19:10:58Z",
    "fails": 0,
-   "ok": "2026-12-16T00:50:58Z"
+   "ok": "2026-12-16T01:00:58Z"
   },
   "eu:t/628701": {
    "fails": 0,
@@ -8952,8 +8952,8 @@
   },
   "eu:t/631316": {
    "err": "HTTPError: HTTP Error 404: Not Found",
-   "err_at": "2026-12-16T00:51:00Z",
-   "fails": 150,
+   "err_at": "2026-12-16T01:01:00Z",
+   "fails": 151,
    "ok": "2026-12-14T23:50:59Z"
   },
   "eu:t/631603": {
@@ -11026,31 +11026,31 @@
   },
   "eu:t/651481": {
    "fails": 0,
-   "ok": "2026-12-16T00:51:01Z"
+   "ok": "2026-12-16T01:01:01Z"
   },
   "us:c/wow-forever-beta-discussion/349": {
    "err": "HTTPError: HTTP Error 404: Not Found",
-   "err_at": "2026-12-16T00:50:55Z",
-   "fails": 185,
+   "err_at": "2026-12-16T01:00:55Z",
+   "fails": 186,
    "ok": "2026-12-14T18:00:48Z"
   },
   "us:c/wow-forever-beta-discussion/349/new": {
    "err": "HTTPError: HTTP Error 404: Not Found",
-   "err_at": "2026-12-16T00:50:55Z",
-   "fails": 185,
+   "err_at": "2026-12-16T01:00:55Z",
+   "fails": 186,
    "ok": "2026-12-14T18:00:49Z"
   },
   "us:c/wow-forever/346": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-09T08:41:00Z",
    "fails": 0,
-   "ok": "2026-12-16T00:50:54Z"
+   "ok": "2026-12-16T01:00:54Z"
   },
   "us:c/wow-forever/346/new": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-09T08:41:02Z",
    "fails": 0,
-   "ok": "2026-12-16T00:50:55Z"
+   "ok": "2026-12-16T01:00:55Z"
   },
   "us:t/2352595": {
    "fails": 0,
@@ -11114,8 +11114,8 @@
   },
   "us:t/2360696": {
    "err": "HTTPError: HTTP Error 404: Not Found",
-   "err_at": "2026-12-16T00:50:56Z",
-   "fails": 185,
+   "err_at": "2026-12-16T01:00:56Z",
+   "fails": 186,
    "ok": "2026-12-14T18:00:50Z"
   },
   "us:t/2361993": {
@@ -11186,7 +11186,7 @@
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-14T19:00:55Z",
    "fails": 0,
-   "ok": "2026-12-16T00:50:56Z"
+   "ok": "2026-12-16T01:00:56Z"
   },
   "us:t/2381433": {
    "fails": 0,
@@ -13086,7 +13086,7 @@
   "eu-651295": "2026-12-15T20:31:13.573Z|8",
   "eu-651390": "2026-12-15T19:27:40.739Z|2",
   "eu-651431": "2026-12-15T21:14:42.752Z|2",
-  "eu-651481": "2026-12-16T00:48:32.546Z|6",
+  "eu-651481": "2026-12-16T01:00:56.404Z|9",
   "us-2352595": "2026-10-29T06:19:20.777Z|92",
   "us-2352687": "2026-10-08T21:38:40.335Z|7",
   "us-2354050": "2026-11-02T18:17:46.443Z|730",
