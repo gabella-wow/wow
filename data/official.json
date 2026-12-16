@@ -1,5 +1,175 @@
 [
  {
+  "id": "eu-651499-1",
+  "sha": "2cbd1822",
+  "date": "2026-12-16",
+  "at": "2026-12-16T02:13:33Z",
+  "url": "https://eu.forums.blizzard.com/en/wow/t/wow-forever-additional-raid-adjustments-16-december/651499/1",
+  "kind": "post",
+  "beta": false,
+  "title_en": "WoW: Forever Additional Raid Adjustments - 16 December",
+  "n": 0,
+  "t": {
+   "ru": {
+    "h": "WoW: Forever Additional Raid Adjustments - 16 December",
+    "en": 1,
+    "src": "Blizzard, на английском",
+    "sum": [],
+    "site": "https://gabella.site/wow/guides/news/",
+    "site_t": "Подробнее на сайте"
+   },
+   "en": {
+    "h": "WoW: Forever Additional Raid Adjustments - 16 December",
+    "en": 1,
+    "src": "Blizzard",
+    "sum": [],
+    "site": "https://gabella.site/wow/en/guides/news/",
+    "site_t": "More on the site"
+   },
+   "uk": {
+    "h": "WoW: Forever Additional Raid Adjustments - 16 December",
+    "en": 1,
+    "src": "Blizzard, англійською",
+    "sum": [],
+    "site": "https://gabella.site/wow/uk/guides/news/",
+    "site_t": "Детальніше на сайті"
+   },
+   "de": {
+    "h": "WoW: Forever Additional Raid Adjustments - 16 December",
+    "en": 1,
+    "src": "Blizzard, auf Englisch",
+    "sum": [],
+    "site": "https://gabella.site/wow/de/guides/news/",
+    "site_t": "Mehr auf der Seite"
+   },
+   "fr": {
+    "h": "WoW: Forever Additional Raid Adjustments - 16 December",
+    "en": 1,
+    "src": "Blizzard, en anglais",
+    "sum": [],
+    "site": "https://gabella.site/wow/fr/guides/news/",
+    "site_t": "Plus sur le site"
+   },
+   "es": {
+    "h": "WoW: Forever Additional Raid Adjustments - 16 December",
+    "en": 1,
+    "src": "Blizzard, en inglés",
+    "sum": [],
+    "site": "https://gabella.site/wow/es/guides/news/",
+    "site_t": "Más en la web"
+   },
+   "pt": {
+    "h": "WoW: Forever Additional Raid Adjustments - 16 December",
+    "en": 1,
+    "src": "Blizzard, em inglês",
+    "sum": [],
+    "site": "https://gabella.site/wow/pt/guides/news/",
+    "site_t": "Mais no site"
+   },
+   "it": {
+    "h": "WoW: Forever Additional Raid Adjustments - 16 December",
+    "en": 1,
+    "src": "Blizzard, in inglese",
+    "sum": [],
+    "site": "https://gabella.site/wow/it/guides/news/",
+    "site_t": "Di più sul sito"
+   },
+   "pl": {
+    "h": "WoW: Forever Additional Raid Adjustments - 16 December",
+    "en": 1,
+    "src": "Blizzard, po angielsku",
+    "sum": [],
+    "site": "https://gabella.site/wow/pl/guides/news/",
+    "site_t": "Więcej na stronie"
+   }
+  }
+ },
+ {
+  "id": "us-2452302-1",
+  "sha": "88c456c9",
+  "date": "2026-12-16",
+  "at": "2026-12-16T02:13:28Z",
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-additional-raid-adjustments-december-16/2452302/1",
+  "kind": "post",
+  "beta": false,
+  "title_en": "WoW: Forever Additional Raid Adjustments - December 16",
+  "n": 0,
+  "t": {
+   "ru": {
+    "h": "WoW: Forever Additional Raid Adjustments - December 16",
+    "en": 1,
+    "src": "Blizzard, на английском",
+    "sum": [],
+    "site": "https://gabella.site/wow/guides/news/",
+    "site_t": "Подробнее на сайте"
+   },
+   "en": {
+    "h": "WoW: Forever Additional Raid Adjustments - December 16",
+    "en": 1,
+    "src": "Blizzard",
+    "sum": [],
+    "site": "https://gabella.site/wow/en/guides/news/",
+    "site_t": "More on the site"
+   },
+   "uk": {
+    "h": "WoW: Forever Additional Raid Adjustments - December 16",
+    "en": 1,
+    "src": "Blizzard, англійською",
+    "sum": [],
+    "site": "https://gabella.site/wow/uk/guides/news/",
+    "site_t": "Детальніше на сайті"
+   },
+   "de": {
+    "h": "WoW: Forever Additional Raid Adjustments - December 16",
+    "en": 1,
+    "src": "Blizzard, auf Englisch",
+    "sum": [],
+    "site": "https://gabella.site/wow/de/guides/news/",
+    "site_t": "Mehr auf der Seite"
+   },
+   "fr": {
+    "h": "WoW: Forever Additional Raid Adjustments - December 16",
+    "en": 1,
+    "src": "Blizzard, en anglais",
+    "sum": [],
+    "site": "https://gabella.site/wow/fr/guides/news/",
+    "site_t": "Plus sur le site"
+   },
+   "es": {
+    "h": "WoW: Forever Additional Raid Adjustments - December 16",
+    "en": 1,
+    "src": "Blizzard, en inglés",
+    "sum": [],
+    "site": "https://gabella.site/wow/es/guides/news/",
+    "site_t": "Más en la web"
+   },
+   "pt": {
+    "h": "WoW: Forever Additional Raid Adjustments - December 16",
+    "en": 1,
+    "src": "Blizzard, em inglês",
+    "sum": [],
+    "site": "https://gabella.site/wow/pt/guides/news/",
+    "site_t": "Mais no site"
+   },
+   "it": {
+    "h": "WoW: Forever Additional Raid Adjustments - December 16",
+    "en": 1,
+    "src": "Blizzard, in inglese",
+    "sum": [],
+    "site": "https://gabella.site/wow/it/guides/news/",
+    "site_t": "Di più sul sito"
+   },
+   "pl": {
+    "h": "WoW: Forever Additional Raid Adjustments - December 16",
+    "en": 1,
+    "src": "Blizzard, po angielsku",
+    "sum": [],
+    "site": "https://gabella.site/wow/pl/guides/news/",
+    "site_t": "Więcej na stronie"
+   }
+  }
+ },
+ {
   "id": "art-24315281",
   "sha": "dc77a0bf",
   "date": "2026-12-15",
@@ -3756,230 +3926,6 @@
    },
    "pl": {
     "h": "Purchase World of Warcraft: Forever Upgrades and Begin Your Next Journey in Azeroth",
-    "en": 1,
-    "src": "Blizzard, po angielsku",
-    "sum": [],
-    "site": "https://gabella.site/wow/pl/guides/news/",
-    "site_t": "Więcej na stronie"
-   }
-  }
- },
- {
-  "id": "us-2403040-5",
-  "sha": "0a84ba2f",
-  "date": "2026-11-10",
-  "at": "2026-11-10T04:23:46Z",
-  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-9-2026/2403040/5",
-  "kind": "hotfixes",
-  "beta": false,
-  "title_en": "WoW: Forever Hotfixes - November 9, 2026",
-  "n": 33,
-  "t": {
-   "ru": {
-    "h": "Хотфиксы от 10.11",
-    "src": "Blizzard, на английском",
-    "sum": [
-     "Друид · The Cooldown Manager: ограничено",
-     "Друид · Idol of Ferocity: ограничено",
-     "Жрец · Облик Тьмы (Shadowform): ограничено",
-     "Воин · Thunderclap: ограничено",
-     "Berdun’s Trusty Rifle: ограничено"
-    ],
-    "more": "Ещё изменений: 28",
-    "site": "https://gabella.site/wow/guides/news/",
-    "site_t": "Подробнее на сайте"
-   },
-   "en": {
-    "h": "Hotfixes of Nov 10",
-    "src": "Blizzard",
-    "sum": [
-     "Druid · The Cooldown Manager: narrowed",
-     "Druid · Idol of Ferocity: narrowed",
-     "Priest · Shadowform: narrowed",
-     "Warrior · Thunderclap: narrowed",
-     "Berdun’s Trusty Rifle: narrowed"
-    ],
-    "more": "28 more changes",
-    "site": "https://gabella.site/wow/en/guides/news/",
-    "site_t": "More on the site"
-   },
-   "uk": {
-    "h": "Хотфікси від 10.11",
-    "src": "Blizzard, англійською",
-    "sum": [
-     "Друїд · The Cooldown Manager: обмежено",
-     "Друїд · Idol of Ferocity: обмежено",
-     "Жрець · Shadowform: обмежено",
-     "Воїн · Thunderclap: обмежено",
-     "Berdun’s Trusty Rifle: обмежено"
-    ],
-    "more": "Ще змін: 28",
-    "site": "https://gabella.site/wow/uk/guides/news/",
-    "site_t": "Детальніше на сайті"
-   },
-   "de": {
-    "h": "Hotfixes vom 10.11",
-    "src": "Blizzard, auf Englisch",
-    "sum": [
-     "Druide · The Cooldown Manager: eingeschränkt",
-     "Druide · Idol of Ferocity: eingeschränkt",
-     "Priester · Schattengestalt: eingeschränkt",
-     "Krieger · Thunderclap: eingeschränkt",
-     "Berdun’s Trusty Rifle: eingeschränkt"
-    ],
-    "more": "Weitere Änderungen: 28",
-    "site": "https://gabella.site/wow/de/guides/news/",
-    "site_t": "Mehr auf der Seite"
-   },
-   "fr": {
-    "h": "Correctifs du 10.11",
-    "src": "Blizzard, en anglais",
-    "sum": [
-     "Druide · The Cooldown Manager: restreint",
-     "Druide · Idol of Ferocity: restreint",
-     "Prêtre · Forme d’Ombre: restreint",
-     "Guerrier · Thunderclap: restreint",
-     "Berdun’s Trusty Rifle: restreint"
-    ],
-    "more": "Autres changements : 28",
-    "site": "https://gabella.site/wow/fr/guides/news/",
-    "site_t": "Plus sur le site"
-   },
-   "es": {
-    "h": "Correcciones del 10.11",
-    "src": "Blizzard, en inglés",
-    "sum": [
-     "Druida · The Cooldown Manager: limitado",
-     "Druida · Idol of Ferocity: limitado",
-     "Sacerdote · Forma de las Sombras: limitado",
-     "Guerrero · Thunderclap: limitado",
-     "Berdun’s Trusty Rifle: limitado"
-    ],
-    "more": "Más cambios: 28",
-    "site": "https://gabella.site/wow/es/guides/news/",
-    "site_t": "Más en la web"
-   },
-   "pt": {
-    "h": "Hotfixes de 10.11",
-    "src": "Blizzard, em inglês",
-    "sum": [
-     "Druida · The Cooldown Manager: restrito",
-     "Druida · Idol of Ferocity: restrito",
-     "Sacerdote · Forma de Sombra: restrito",
-     "Guerreiro · Thunderclap: restrito",
-     "Berdun’s Trusty Rifle: restrito"
-    ],
-    "more": "Mais mudanças: 28",
-    "site": "https://gabella.site/wow/pt/guides/news/",
-    "site_t": "Mais no site"
-   },
-   "it": {
-    "h": "Hotfix del 10.11",
-    "src": "Blizzard, in inglese",
-    "sum": [
-     "Druido · The Cooldown Manager: limitato",
-     "Druido · Idol of Ferocity: limitato",
-     "Sacerdote · Forma d’Ombra: limitato",
-     "Guerriero · Thunderclap: limitato",
-     "Berdun’s Trusty Rifle: limitato"
-    ],
-    "more": "Altre modifiche: 28",
-    "site": "https://gabella.site/wow/it/guides/news/",
-    "site_t": "Di più sul sito"
-   },
-   "pl": {
-    "h": "Hotfixy z 10.11",
-    "src": "Blizzard, po angielsku",
-    "sum": [
-     "Druid · The Cooldown Manager: ograniczone",
-     "Druid · Idol of Ferocity: ograniczone",
-     "Priest · Shadowform: ograniczone",
-     "Warrior · Thunderclap: ograniczone",
-     "Berdun’s Trusty Rifle: ograniczone"
-    ],
-    "more": "Więcej zmian: 28",
-    "site": "https://gabella.site/wow/pl/guides/news/",
-    "site_t": "Więcej na stronie"
-   }
-  }
- },
- {
-  "id": "us-2408781-1",
-  "sha": "be9a5ec6",
-  "date": "2026-11-10",
-  "at": "2026-11-10T02:05:13Z",
-  "url": "https://us.forums.blizzard.com/en/wow/t/pvp-faction-balance-updates-november-10/2408781/1",
-  "kind": "post",
-  "beta": false,
-  "title_en": "PvP Faction Balance Updates - November 10",
-  "n": 0,
-  "t": {
-   "ru": {
-    "h": "PvP Faction Balance Updates - November 10",
-    "en": 1,
-    "src": "Blizzard, на английском",
-    "sum": [],
-    "site": "https://gabella.site/wow/guides/news/",
-    "site_t": "Подробнее на сайте"
-   },
-   "en": {
-    "h": "PvP Faction Balance Updates - November 10",
-    "en": 1,
-    "src": "Blizzard",
-    "sum": [],
-    "site": "https://gabella.site/wow/en/guides/news/",
-    "site_t": "More on the site"
-   },
-   "uk": {
-    "h": "PvP Faction Balance Updates - November 10",
-    "en": 1,
-    "src": "Blizzard, англійською",
-    "sum": [],
-    "site": "https://gabella.site/wow/uk/guides/news/",
-    "site_t": "Детальніше на сайті"
-   },
-   "de": {
-    "h": "PvP Faction Balance Updates - November 10",
-    "en": 1,
-    "src": "Blizzard, auf Englisch",
-    "sum": [],
-    "site": "https://gabella.site/wow/de/guides/news/",
-    "site_t": "Mehr auf der Seite"
-   },
-   "fr": {
-    "h": "PvP Faction Balance Updates - November 10",
-    "en": 1,
-    "src": "Blizzard, en anglais",
-    "sum": [],
-    "site": "https://gabella.site/wow/fr/guides/news/",
-    "site_t": "Plus sur le site"
-   },
-   "es": {
-    "h": "PvP Faction Balance Updates - November 10",
-    "en": 1,
-    "src": "Blizzard, en inglés",
-    "sum": [],
-    "site": "https://gabella.site/wow/es/guides/news/",
-    "site_t": "Más en la web"
-   },
-   "pt": {
-    "h": "PvP Faction Balance Updates - November 10",
-    "en": 1,
-    "src": "Blizzard, em inglês",
-    "sum": [],
-    "site": "https://gabella.site/wow/pt/guides/news/",
-    "site_t": "Mais no site"
-   },
-   "it": {
-    "h": "PvP Faction Balance Updates - November 10",
-    "en": 1,
-    "src": "Blizzard, in inglese",
-    "sum": [],
-    "site": "https://gabella.site/wow/it/guides/news/",
-    "site_t": "Di più sul sito"
-   },
-   "pl": {
-    "h": "PvP Faction Balance Updates - November 10",
     "en": 1,
     "src": "Blizzard, po angielsku",
     "sum": [],
