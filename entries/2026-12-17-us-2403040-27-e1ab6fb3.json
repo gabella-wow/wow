@@ -1,0 +1,5893 @@
+{
+ "event": "new",
+ "key": "us-2403040-27",
+ "source": "forum",
+ "region": "us",
+ "topic": 2403040,
+ "post": 27,
+ "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-16-2026/2403040/27",
+ "title": "WoW: Forever Hotfixes - December 16, 2026",
+ "author": "Kaivax",
+ "role": "Community Manager",
+ "created_at": "2026-12-17T01:45:41.221Z",
+ "updated_at": "2026-12-17T01:45:41.221Z",
+ "version": 1,
+ "category": 352,
+ "beta": false,
+ "sha": "e1ab6fb3629e9206adf6d757dc8bea4b9e43bc855fee804b24f11851a313699e",
+ "twin_of": null,
+ "also": [
+  "https://eu.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-16-2026/639885/26"
+ ],
+ "short_news": {
+  "date": "2026-12-17",
+  "at": "2026-12-17T01:45:41Z",
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-16-2026/2403040/27",
+  "title_en": "WoW: Forever Hotfixes - December 16, 2026",
+  "kind": "hotfixes",
+  "beta": false
+ },
+ "changes": [
+  {
+   "path": [
+    "Classes",
+    "Warrior"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "warrior"
+   },
+   "abilities": [
+    "Enrage"
+   ],
+   "kind": "fix",
+   "pairs": [],
+   "nums": [],
+   "text": "Fixed an issue with the Fury Warrior Enrage talent not granting the correct damage increase from the Warrior being hit with a critical strike.",
+   "h": "abcbdc952263"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10,
+    15
+   ],
+   "text": "All non-encounter enemies’ health reduced by 15% and melee damage reduced by 10%.",
+   "h": "b2c120a39e85"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Crystal Revenants are now immune to crowd control.",
+   "h": "df9dd9f3dfcb"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Crystal Revenants’ spell impacts should now be scaled much smaller.",
+   "h": "01bc6df239ef"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Blackmaw Totemics’ Fire Nova"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    45
+   ],
+   "text": "Blackmaw Totemics’ Fire Nova damage reduced by 45%.",
+   "h": "5b7bda984ff8"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Legashi Satyrs"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Legashi Satyrs now deal less damage while subjugated.",
+   "h": "0f76f498501f"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "no_longer",
+   "pairs": [],
+   "nums": [],
+   "text": "Hungering Felhounds are no longer able to be Subjugated or Feared.",
+   "h": "ee69fe871409"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Chillhowl"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Health"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    14
+   ],
+   "text": "Health reduced by 14%.",
+   "h": "d65a6a03dc39"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Chillhowl"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Melee"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Melee damage reduced by 10%.",
+   "h": "18eec914842f"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Chillhowl"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Stalagmite Upheaval’s single target damage reduced by 10%.",
+   "h": "c07536bdb314"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Chillhowl"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Stalagmite Upheaval’s area target damage reduced by 10%.",
+   "h": "d91b07f07cc2"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Chillhowl"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Blizzard’s"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Blizzard’s damage reduced by 20%.",
+   "h": "4a85041a44c2"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Khalith"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Health of Khalith the Dreadspinner"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Health of Khalith the Dreadspinner reduced by 10%.",
+   "h": "6a18154b0b03"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Khalith"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Movement speed of Khalith the Dreadspinner reduced.",
+   "h": "3231dc137954"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Khalith"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Health of Broodweaver Arrax"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Health of Broodweaver Arrax reduced by 10%.",
+   "h": "0cf24cfe3b3f"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Khalith"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    15
+   ],
+   "text": "Ruinous Blight initial damage reduced by 15%.",
+   "h": "ce7e07ba0f95"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Khalith"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Melee"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    30
+   ],
+   "text": "Melee damage of Broodweaver Arrax reduced by 30%.",
+   "h": "a26c5bd3e352"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Khalith"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Periodic"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Periodic damage of Ruinous Blight reduced by 25%.",
+   "h": "1fa10c8bc14b"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Khalith"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Dreadful Pierce"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    30
+   ],
+   "text": "Dreadful Pierce damage reduced by 30%.",
+   "h": "bc3b667dda0b"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Amethrax"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Reduced Amethrax’s melee damage by 20%.",
+   "h": "0c2dad9abde8"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Amethrax"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Jagged Wounds"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 15,
+     "old": 20,
+     "unit": "s",
+     "old_unit": "s"
+    }
+   ],
+   "nums": [
+    15,
+    20
+   ],
+   "text": "Jagged Wounds duration lasts 15 seconds (was 20).",
+   "h": "0c1661f5476d"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Amethrax"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Unstable Amethyst Periodic Damage"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Unstable Amethyst Periodic Damage reduced by 25%.",
+   "h": "fd2d7f100406"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Amethrax"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Crystal Breaker"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Crystal Breaker damage reduced by 20%.",
+   "h": "172c98424dd3"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Amethrax"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Geode Pulse"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Geode Pulse damage reduced by 25%.",
+   "h": "65d80eddb123"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Elder Tangleclaw"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Reduced the health of the totems by 20%.",
+   "h": "8d7a1879a2dc"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Elder Tangleclaw"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Reduced the health of Crushing Waters by 20%.",
+   "h": "55a43c56945e"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Elder Tangleclaw"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Reduced Elder Tangleclaw’s health by 10%.",
+   "h": "d463c615cff4"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Elder Tangleclaw"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Reduced Elder Tangleclaw’s melee damage by 20%.",
+   "h": "8abf4475be0e"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Elder Tangleclaw"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Reduced the"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Reduced the damage of Chain Lightning by 20%.",
+   "h": "825ecb1d87b5"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Elder Tangleclaw"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Reduced the"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Reduced the damage of Crushing Waters by 25%.",
+   "h": "f5a54367d83a"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Elder Tangleclaw"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Reduced the Raging Rumblers’ melee damage by 20%.",
+   "h": "3205169a0b2d"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Well of Sorrow"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    60
+   ],
+   "text": "Increased the Well of Sorrow enrage timer by 60 seconds.",
+   "h": "8e1b30465fce"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Well of Sorrow"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Reduced the health of Corrupted Tears by 10%.",
+   "h": "ce38de0910df"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Well of Sorrow"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Reduced the"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Reduced the damage inflicted by Merciless Flood by 25%.",
+   "h": "fb72011f398b"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Well of Sorrow"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Reduced the"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Reduced the damage inflicted by Power Overwhelming by 25%.",
+   "h": "96ff33c3d2c9"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Ravus and Darlissa"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    40
+   ],
+   "text": "Reduced the health of both Ravus and Darlissa by 40%.",
+   "h": "b9d1b70337cf"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Ravus and Darlissa"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    40
+   ],
+   "text": "Reduced the melee damage of both Ravus and Darlissa by 40%.",
+   "h": "2ccc019eb682"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Ravus and Darlissa"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Reduced the"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    35
+   ],
+   "text": "Reduced the damage of Ravish by 35%.",
+   "h": "a4c77e839055"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Ravus and Darlissa"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Reduced the"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Reduced the damage of Passion Nova by 20%.",
+   "h": "b632c436f1fd"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Ravus and Darlissa"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Reduced the"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    30
+   ],
+   "text": "Reduced the damage of Out With a Bang by 30%.",
+   "h": "94eca00d7386"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Ravus and Darlissa"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Reduced the health buff of charmed players by 25%.",
+   "h": "bd059f93b6a5"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Del’lynar Songwood"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Reduced the"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    33
+   ],
+   "text": "Reduced the damage of Ruinic Tempest by 33%.",
+   "h": "6203ae4ab0a4"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Del’lynar Songwood"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Runic Tempest"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    1.5
+   ],
+   "text": "Runic Tempest now waits an additional 1.5 seconds before it beings to pulse damage.",
+   "h": "92887a8d7969"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Del’lynar Songwood"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    33
+   ],
+   "text": "Reduced the impact damage of Arcane Orb by 33%.",
+   "h": "941a4566c5ac"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Del’lynar Songwood"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Increased the amount of time before Del’lynar begins his Inexorable Advance after choosing a wall to teleport to.",
+   "h": "be7f96b10b44"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Del’lynar Songwood"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Reduced the health of Del’lynar Songwood by 20%.",
+   "h": "dd581bb94e92"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Del’lynar Songwood"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Reduced Del’lynar’s melee mod by 20%.",
+   "h": "b46b46a3c1a8"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Sonya Darkhallow"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Sonya Darkhallow health reduced by 20%.",
+   "h": "221be16a2728"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Sonya Darkhallow"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    15
+   ],
+   "text": "Sonya Darkhallow melee damage reduced by 15%.",
+   "h": "31d8a6f476fb"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Sonya Darkhallow"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Vengeance"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Avatar of Vengeance health reduced by 20%.",
+   "h": "1125f62aa9c9"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Sonya Darkhallow"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Vengeance"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Avatar of Vengeance melee damage reduced by 25%.",
+   "h": "1a177be5a38e"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Sonya Darkhallow"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    5
+   ],
+   "text": "Fan of Knives recast time increased by 5 seconds.",
+   "h": "009ef459f8f0"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Sonya Darkhallow"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Fan of Knives initial damage reduced by 20%.",
+   "h": "d10331d6af8c"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Sonya Darkhallow"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Fan of Knives periodic damage reduced by 25%.",
+   "h": "069ad4362ae2"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Sonya Darkhallow"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Fan of Knives radius reduced.",
+   "h": "03b4636a275f"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Sonya Darkhallow"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Deepening Shadows"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    50
+   ],
+   "text": "Deepening Shadows damage reduced by 50%.",
+   "h": "e5679c1bfe83"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10,
+    15
+   ],
+   "text": "All non-encounter enemies’ health reduced by 15% and melee damage reduced by 10%.",
+   "h": "b2c120a39e85"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Bandalar"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    30
+   ],
+   "text": "Reduced the melee damage of Bandalar of 30%.",
+   "h": "6884c49aac90"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Bandalar"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Reduced the",
+    "Thorns"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    40
+   ],
+   "text": "Reduced the damage of Bandalar’s Thorns Aura by 40%.",
+   "h": "0806f9889ac7"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Bandalar"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Reduced the",
+    "Wrath"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Reduced the damage of Heaven’s Wrath by 25%.",
+   "h": "fae0b6aaef95"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Bandalar"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Reduced the"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Reduced the damage of Wild Slash by 25%.",
+   "h": "e736aa862aa4"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Bandalar"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Reduced the melee damage of the summoned Treants by 20%.",
+   "h": "4ebf4a91d5d0"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Time-Lost Battalion"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Vaelorian Health"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    40
+   ],
+   "text": "Vaelorian Health reduced by 40%.",
+   "h": "1f432907c8ce"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Time-Lost Battalion"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Vaelorian Melee"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Vaelorian Melee damage reduced by 20%.",
+   "h": "ddb9fee60075"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Time-Lost Battalion"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Basaltus Health"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    40
+   ],
+   "text": "Basaltus Health reduced by 40%.",
+   "h": "53f94165b637"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Time-Lost Battalion"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Basaltus Melee"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Basaltus Melee damage reduced by 20%.",
+   "h": "12629b3b90b9"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Time-Lost Battalion"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Astraea Health"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    40
+   ],
+   "text": "Astraea Health reduced by 40%.",
+   "h": "e35aebb88d8d"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Time-Lost Battalion"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Astraea Melee"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Astraea Melee damage reduced by 20%.",
+   "h": "3c44b23f3957"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Time-Lost Battalion"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Prismatic Aegis Absorb"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    40
+   ],
+   "text": "Prismatic Aegis Absorb reduced by 40%.",
+   "h": "b19078775e56"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Time-Lost Battalion"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Chaotic Attack"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Chaotic Attack damage reduced by 25%.",
+   "h": "d33bd8e02e41"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Time-Lost Battalion"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Chaotic Attack Splash"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Chaotic Attack Splash damage radius reduced by 20%.",
+   "h": "37cd5e9fe2bf"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Time-Lost Battalion"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Fel Kindling Targets"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 5,
+     "old": 6,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    5,
+    6
+   ],
+   "text": "Fel Kindling Targets reduced to 5 (was 6).",
+   "h": "5cce3dbe2963"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Time-Lost Battalion"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Prismatic Aegis"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    15
+   ],
+   "text": "Prismatic Aegis damage reduced by 15%.",
+   "h": "568ce0e3b734"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Time-Lost Battalion"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Phasic Rend"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Phasic Rend damage reduced by 25%.",
+   "h": "bb1baeabf136"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Time-Lost Battalion"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Boulder Toss"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    60
+   ],
+   "text": "Boulder Toss damage reduced by 60%.",
+   "h": "a8f487f4c60f"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Time-Lost Battalion"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Claw"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    50
+   ],
+   "text": "Druid of the Claw melee damage reduced by 50%.",
+   "h": "a54b52d68155"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Time-Lost Battalion"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Claw"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Druid of the Claw health reduced by 20%.",
+   "h": "7bcc0e47627f"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Old Gloomlurker"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    30
+   ],
+   "text": "Reduced the melee damage of Old Gloomurker by 30%.",
+   "h": "9c9ba8afc15b"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Old Gloomlurker"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Reduced the"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Reduced the damage of Gruesome Wail by 25%.",
+   "h": "7702667b4d1e"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Old Gloomlurker"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Reduced the"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    40
+   ],
+   "text": "Reduced the damage of Mournful Blow by 40%.",
+   "h": "4787f210f4a5"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Old Gloomlurker"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    30
+   ],
+   "text": "Reduced the health of Mist-Forgotten Horrors by 30%.",
+   "h": "5fcb988b98e1"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Old Gloomlurker"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 3,
+     "old": 2,
+     "unit": "s",
+     "old_unit": "s"
+    }
+   ],
+   "nums": [
+    2,
+    3
+   ],
+   "text": "Increased the periodic of Writhing Agony to 3 seconds (was 2).",
+   "h": "4e1ce569eac1"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Kathris"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Health"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Health reduced by 20%.",
+   "h": "2c926f841433"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Kathris"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    15
+   ],
+   "text": "Haunt recast time increased by 15 seconds.",
+   "h": "a946b376f140"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Kathris"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Tortured Mind"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    30
+   ],
+   "text": "Tortured Mind damage reduced by 30%.",
+   "h": "c25ea617c551"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Kathris"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Tortured Mind"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 5,
+     "old": 7,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    5,
+    7
+   ],
+   "text": "Tortured Mind now hits 5 targets (was 7).",
+   "h": "36c122a18082"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Kathris"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    5
+   ],
+   "text": "Shriek recast time increased by 5 seconds.",
+   "h": "efd3e9240344"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Kathris"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    5
+   ],
+   "text": "Shrouding Bolt recast time increased by 5 seconds.",
+   "h": "a52bb81c571c"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Kathris"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Shrouding Bolt"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 15,
+     "old": 25,
+     "unit": "s",
+     "old_unit": "s"
+    }
+   ],
+   "nums": [
+    15,
+    25
+   ],
+   "text": "Shrouding Bolt now lasts 15 seconds (was 25).",
+   "h": "ae8105b73d8d"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Kathris"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    80
+   ],
+   "text": "Fragmented Soul health reduced by 80%.",
+   "h": "51dbb1f55171"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Elder Minderel"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Encounter creatures will now teleport to the player when they get stuck.",
+   "h": "ad4df9b3077e"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Elder Minderel"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Ala’ro’s health reduced by 20%.",
+   "h": "2c937e58ad46"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Elder Minderel"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Elder Minderel’s health reduced by 20%.",
+   "h": "b84b16bf94df"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Elder Minderel"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    12
+   ],
+   "text": "Elder Minderel’s melee damage reduced by 12%.",
+   "h": "7fb054fd0f6c"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Elder Minderel"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    15
+   ],
+   "text": "Prismatic Afflictions recast time increased by 15 seconds.",
+   "h": "fe1fa52f1604"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Elder Minderel"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Moonfire"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    35
+   ],
+   "text": "Moonfire’s periodic damage reduced by 35%.",
+   "h": "28247b18306d"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Elder Minderel"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Moonfire"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Moonfire’s initial damage reduced by 20%.",
+   "h": "6a4818ff1918"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Elder Minderel"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Enfeeble’s"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    35
+   ],
+   "text": "Enfeeble’s damage reduced by 35%.",
+   "h": "ff5b5bbd3369"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Elder Minderel"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Wither"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 4,
+     "old": 5,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    4,
+    5
+   ],
+   "text": "Wither now affects 4 targets (was 5).",
+   "h": "79bc48303cb3"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Elder Minderel"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Bloom"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 4,
+     "old": 5,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    4,
+    5
+   ],
+   "text": "Bloom now affects 4 targets (was 5).",
+   "h": "3e80d37ba66d"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Elder Minderel"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Cyclones recast time increased by 20 seconds.",
+   "h": "b28c39480f76"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Elder Minderel"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Huntress Glaives"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 2,
+     "old": 4,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    2,
+    4
+   ],
+   "text": "Huntress Glaives damage reduced per jump, and now jumps to 2 targets (was 4).",
+   "h": "0786ad0b1555"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Elder Minderel"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Huntress Sylandris and Aelandra melee damage and health reduced by 20%.",
+   "h": "a3ad11e9759e"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Elder Minderel"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    40
+   ],
+   "text": "Lucent Beam periodic damage reduced by 40%.",
+   "h": "55181ca50ad5"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Elder Minderel"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    15
+   ],
+   "text": "Lucent Beam initial damage increased by 15%.",
+   "h": "1fe34870d0dc"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Elder Minderel"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    15
+   ],
+   "text": "Lucent Beam recast time increased by 15 seconds.",
+   "h": "8cb4f4a8c7c2"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Elder Minderel"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Blackthorne Sentinel"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    40
+   ],
+   "text": "Blackthorne Sentinel damage reduced by 40%.",
+   "h": "ca7f992758bd"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Elder Minderel"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Claw"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    40
+   ],
+   "text": "Druid of the Claw health reduced by 40%.",
+   "h": "111147826283"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Council of Thorns"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    15
+   ],
+   "text": "Boss health reduced by 15%.",
+   "h": "06fb9d0aad17"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Council of Thorns"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    50
+   ],
+   "text": "Treant health reduced by 50%.",
+   "h": "5d896048f44e"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Council of Thorns"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Force of Nature recast time increased by 10 seconds.",
+   "h": "1f7f85f9044d"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Council of Thorns"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    15
+   ],
+   "text": "Hurricane recast time increased by 15 seconds.",
+   "h": "decadcd24d38"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Council of Thorns"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    40
+   ],
+   "text": "Hurricane periodic damage reduced by 40%.",
+   "h": "59b3dd04d2eb"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Council of Thorns"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Hurricane"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    3
+   ],
+   "text": "Hurricane now ticks every 3 seconds.",
+   "h": "c673d9b1eec2"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Council of Thorns"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    50
+   ],
+   "text": "Hurricane’s slowing effect has been reduced by 50%.",
+   "h": "24a0d871c148"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Council of Thorns"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Dire Cat Form"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    50
+   ],
+   "text": "Dire Cat Form now reduces damage done by 50%.",
+   "h": "54e00f8717bb"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Council of Thorns"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Rake"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    3
+   ],
+   "text": "Rake now ticks every 3 seconds.",
+   "h": "e78b589d2b31"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Council of Thorns"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Maul"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Maul damage reduced by 25%.",
+   "h": "b5cc830fe224"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Council of Thorns"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Starsurge"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Starsurge damage reduced by 25%.",
+   "h": "5c1460cb2fe6"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Council of Thorns"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Arcane Wrath"
+   ],
+   "kind": "no_longer",
+   "pairs": [],
+   "nums": [],
+   "text": "Lady Starsong’s Astral Influence, Starsurge, and Arcane Wrath are no longer able to be avoided by breaking line of sight.",
+   "h": "1cd96704f6e0"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Council of Thorns"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Damage of Mass Insect Swarm"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Damage of Mass Insect Swarm reduced by 20%.",
+   "h": "e3aff0eeadc3"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Council of Thorns"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Insect Swarm"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 5,
+     "old": 10,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    5,
+    10
+   ],
+   "text": "Number of targets for Mass Insect Swarm reduced to 5 (was 10).",
+   "h": "197faf3d6780"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Council of Thorns"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 5,
+     "old": 10,
+     "unit": "%",
+     "old_unit": "%"
+    }
+   ],
+   "nums": [
+    5,
+    10,
+    50
+   ],
+   "text": "Reduced the magnitude of Empowering Roar by 50%. It now increases damage done by 5% (from 10%).",
+   "h": "4d17ccc20c45"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Ancient of Decay"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    35
+   ],
+   "text": "Reduced the health of the Ancient of Decay by 35%.",
+   "h": "0a18981734e3"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Ancient of Decay"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    30
+   ],
+   "text": "Reduced the melee damage of Ancient of Decay by 30%.",
+   "h": "14dde30ea7b2"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Ancient of Decay"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Reduced the"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    40
+   ],
+   "text": "Reduced the damage of Mycosis by 40%.",
+   "h": "e6086554681e"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Ancient of Decay"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Reduced the"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    60
+   ],
+   "text": "Reduced the damage of Spore Explosion by 60%.",
+   "h": "c81b5bc4f11e"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Ancient of Decay"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Spore Explosion"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    3
+   ],
+   "text": "Spore Explosion now has a 3 second cooldown on dealing damage, so that damage from multiple mushrooms can’t overlap.",
+   "h": "06cb4d0904f1"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Sylvestris Dusksong"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    30
+   ],
+   "text": "Reduced the health of Sylvestris Dusksong and Stormwraith by 30% each.",
+   "h": "1aaf64d2a5fa"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Sylvestris Dusksong"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Reduced the"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    40
+   ],
+   "text": "Reduced the damage of Ricochet by 40%.",
+   "h": "10805f2bf921"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Sylvestris Dusksong"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Reduced the"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    40
+   ],
+   "text": "Reduced the damage of Shoot by 40%.",
+   "h": "8bed0ba9ea03"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Sylvestris Dusksong"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Reduced the"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    30
+   ],
+   "text": "Reduced the damage by Storm Leap by 30%.",
+   "h": "f3e6a4e2eea5"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Sylvestris Dusksong"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Increased the"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 15,
+     "old": 10,
+     "unit": "s",
+     "old_unit": "s"
+    }
+   ],
+   "nums": [
+    10,
+    15
+   ],
+   "text": "Increased the duration of Ruination to 15 seconds (was 10).",
+   "h": "eaa44ee74c18"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Sylvestris Dusksong"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 5,
+     "old": 8,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    5,
+    8
+   ],
+   "text": "Reduced the number of targets for Ruination to 5 (was 8).",
+   "h": "2f255a2146b9"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Sylvestris Dusksong"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Ruination"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    30,
+    35
+   ],
+   "text": "Ruination is now recast every 30-35 seconds.",
+   "h": "9bb9ece0625e"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Gharalis"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    30
+   ],
+   "text": "Reduced the melee damage of Gharalis by 30%.",
+   "h": "c6d4810e9b6b"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Gharalis"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    30
+   ],
+   "text": "Reduced the periodic damage of Boiling Scream by 30%.",
+   "h": "dd476f2e62b1"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Gharalis"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    30
+   ],
+   "text": "Reduced the initial damage of Boiling Scream by 30%.",
+   "h": "49bdd19f84dc"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Gharalis"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Reeking Miasma"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 2,
+     "old": 1.5,
+     "unit": "s",
+     "old_unit": "s"
+    }
+   ],
+   "nums": [
+    1.5,
+    2
+   ],
+   "text": "Reeking Miasma now deals damage every 2 seconds (was every 1.5 seconds).",
+   "h": "3279dc756274"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Gharalis"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    40
+   ],
+   "text": "Reduced the initial damage of Vicious Bite by 40%.",
+   "h": "d9050859a3a6"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Gharalis"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    50
+   ],
+   "text": "Reduced the periodic damage of Vicious Bite by 50%.",
+   "h": "d96f21a0f43c"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Gharalis"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Reduced the"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Reduced the damage of Kathris in this encounter by 25%.",
+   "h": "2bbd0646c121"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Anara Chillwind"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    15
+   ],
+   "text": "Anara Chillwind melee damage reduced by 15%.",
+   "h": "57181e12be9c"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Anara Chillwind"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Anara Chillwind health reduced by 10%.",
+   "h": "55a0c15fca33"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Anara Chillwind"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Lunar Mark"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 3,
+     "old": 6,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    3,
+    6
+   ],
+   "text": "Lunar Mark now hits 3 targets (was 6).",
+   "h": "a05eb9022dcd"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Anara Chillwind"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Lunar Fire"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    13
+   ],
+   "text": "Lunar Fire damage reduced by 13%.",
+   "h": "6fc254d8e12d"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Anara Chillwind"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Lunar Venting"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Lunar Venting damage reduced by 25%.",
+   "h": "ecac6c0cfe1f"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Anara Chillwind"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Lunar Expulsion"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Lunar Expulsion damage reduced by 20%.",
+   "h": "c2bd774fb108"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Anara Chillwind"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 10,
+     "old": 20,
+     "unit": "yd",
+     "old_unit": "yd"
+    }
+   ],
+   "nums": [
+    10,
+    20
+   ],
+   "text": "Lunar Expulsion radius reduced by 10 yards (was 20 yards).",
+   "h": "95541453fbe7"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Anara Chillwind"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Starfall"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    30
+   ],
+   "text": "Starfall damage reduced by 30%.",
+   "h": "167a7483df63"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Anara Chillwind"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Lunar Bombardment"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Lunar Bombardment damage reduced by 25%.",
+   "h": "fd5282ed3df8"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Anara Chillwind"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Umbral Expulsion"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Umbral Expulsion damage reduced by 20%.",
+   "h": "e65282daba9a"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Anara Chillwind"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 10,
+     "old": 20,
+     "unit": "yd",
+     "old_unit": "yd"
+    }
+   ],
+   "nums": [
+    10,
+    20
+   ],
+   "text": "Umbral Expulsion radius reduced by 10 yards (was 20 yards).",
+   "h": "cf32c5ec6c0f"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Anara Chillwind"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Umbral Mark"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    30
+   ],
+   "text": "Umbral Mark damage reduced by 30%.",
+   "h": "cd3fbddc26dd"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Anara Chillwind"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Singularity"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    0.5
+   ],
+   "text": "Singularity now ticks every second (was every 0.5 seconds).",
+   "h": "eea6b9b0b5ab"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Tracker Stillwind"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    15
+   ],
+   "text": "Tracker Stillwind melee damage reduced by 15%.",
+   "h": "260f06493818"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Tracker Stillwind"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    30
+   ],
+   "text": "Tracker Stillwind’s health reduced by 30%.",
+   "h": "ac677586aa5a"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Tracker Stillwind"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Tracker Stillwind"
+   ],
+   "kind": "no_longer",
+   "pairs": [],
+   "nums": [],
+   "text": "Tracker Stillwind can no longer Thrash.",
+   "h": "ef63e01500b3"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Tracker Stillwind"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Tracker Stillwind"
+   ],
+   "kind": "no_longer",
+   "pairs": [],
+   "nums": [],
+   "text": "Tracker Stillwind no longer casts Biting Chill.",
+   "h": "de6f67d85e0a"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Tracker Stillwind"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    15
+   ],
+   "text": "Serrated Barb recast time increased by 15 seconds.",
+   "h": "6472b48a032b"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Tracker Stillwind"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    5
+   ],
+   "text": "Serrated Barb initial cast increased by 5 seconds.",
+   "h": "0928a066d6f7"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Tracker Stillwind"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Serrated Barb initial damage reduced by 25%.",
+   "h": "165489bdd980"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Tracker Stillwind"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    30
+   ],
+   "text": "Serrated Barb periodic damage reduced by 30%.",
+   "h": "781645a926b1"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Tracker Stillwind"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Serrated Barb"
+   ],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 5,
+     "old": 6,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "nums": [
+    5,
+    6
+   ],
+   "text": "Serrated Barb now hits 5 targets (was 6).",
+   "h": "b29d9d3fc2e9"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Tracker Stillwind"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Multi-Shot"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    30
+   ],
+   "text": "Multi-Shot damage reduced by 30%.",
+   "h": "0255dac87e02"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Nythus"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Reduced Nythus’ health by 20%.",
+   "h": "752b55bd8f17"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Nythus"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Reduced Nythus’ melee damage by 25%.",
+   "h": "c0502bfbc009"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Nythus"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Reduced the"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    40
+   ],
+   "text": "Reduced the damage of Rootbound Agony by 40%.",
+   "h": "b31b4355eebc"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Nythus"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Reduced the"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    40
+   ],
+   "text": "Reduced the damage of Emerald Lightning by 40%.",
+   "h": "32f56358768a"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Nythus"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    30
+   ],
+   "text": "Reduced the health of Crushing Brambles by 30%.",
+   "h": "d75217d1d765"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Nythus"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Reduced the"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    10
+   ],
+   "text": "Reduced the damage of Crushing Brambles by 10%.",
+   "h": "4775901bd6a0"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Nythus"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 25,
+     "old": 20,
+     "unit": "s",
+     "old_unit": "s"
+    }
+   ],
+   "nums": [
+    20,
+    25
+   ],
+   "text": "Reduced the cast time of Crushing Embrace to 25 seconds (was 20 seconds).",
+   "h": "1cf9a467cb78"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Nythus"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Nythus the Dreambound’s Crushing Brambles"
+   ],
+   "kind": "no_longer",
+   "pairs": [],
+   "nums": [],
+   "text": "Nythus the Dreambound’s Crushing Brambles can no longer be stunned.",
+   "h": "78e4552681a8"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "The Wild King"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    60
+   ],
+   "text": "Reduced the health of the Wild King by 60%.",
+   "h": "766faf62ca98"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "The Wild King"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    30
+   ],
+   "text": "Reduced the melee damage of the Wild King by 30%.",
+   "h": "20103b4b046c"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "The Wild King"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Reduced the"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    60
+   ],
+   "text": "Reduced the damage of Dreamfall by 60%.",
+   "h": "f709dc34c85d"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "The Wild King"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    35
+   ],
+   "text": "Reduced the initial damage of Dire Laceration by 35%.",
+   "h": "9ed444a4fcd1"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "The Wild King"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    40
+   ],
+   "text": "Reduced the periodic damage of Dire Laceration by 40%.",
+   "h": "dadb82e40151"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "The Wild King"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    30
+   ],
+   "text": "Reduced the health of Silken Tombs by 30%.",
+   "h": "2dcccd8aba5f"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "The Wild King"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Reduced the"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    20
+   ],
+   "text": "Reduced the damage of Malignancy by 20%.",
+   "h": "d07f6c588ff5"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "The Wild King"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "Reduced the health of Wild Spirits by 25%.",
+   "h": "240b30f9ae12"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "The Wild King"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Reduced the"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    50
+   ],
+   "text": "Reduced the damage of the Wild Spirit’s “Detonate” by 50%.",
+   "h": "58b044d44880"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Onyxia"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Onyxia"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    33
+   ],
+   "text": "Reduced Onyxia’s health by 33%.",
+   "h": "312a0b86cbfc"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Onyxia"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    30
+   ],
+   "text": "Reduced the health of Onyxian Lair Guards by 30%.",
+   "h": "41b06bc54270"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Hyjal Summit",
+    "Onyxia"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    30
+   ],
+   "text": "Reduced the health of Onyxian Whelps by 30%.",
+   "h": "90b66b3e3bd0"
+  },
+  {
+   "path": [
+    "Items"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Snowballs"
+   ],
+   "kind": "no_longer",
+   "pairs": [],
+   "nums": [],
+   "text": "Snowballs no longer trigger other effects, except holiday cheer.",
+   "h": "42228a1ecb14"
+  },
+  {
+   "path": [
+    "Items"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Hyjal Berries"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Hyjal Berries can now drop from Hyjal Bears and local Deadwood Furbolgs.",
+   "h": "0b98b0429e2b"
+  },
+  {
+   "path": [
+    "Quests"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Western Plaguelands"
+   ],
+   "kind": "fix",
+   "pairs": [],
+   "nums": [],
+   "text": "Western Plaguelands - Fixed a variety of issues with the quest “In Dreams”.",
+   "h": "a8f90984131b"
+  },
+  {
+   "path": [
+    "Quests",
+    "Western Plaguelands - Fixed a variety of issues with the que"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Eastern Plaguelands",
+    "Western Plaguelands"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "The quest can now also be turned into Tirion in Eastern Plaguelands, should he be unavailable in Western Plaguelands.",
+   "h": "9e764a2f0f6c"
+  },
+  {
+   "path": [
+    "Quests",
+    "Western Plaguelands - Fixed a variety of issues with the que"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Tirion’s map-marker now reliably appears where he ends the event.",
+   "h": "a6b20775a988"
+  }
+ ],
+ "new_lines": [
+  "abcbdc952263",
+  "b2c120a39e85",
+  "df9dd9f3dfcb",
+  "01bc6df239ef",
+  "5b7bda984ff8",
+  "0f76f498501f",
+  "ee69fe871409",
+  "d65a6a03dc39",
+  "18eec914842f",
+  "c07536bdb314",
+  "d91b07f07cc2",
+  "4a85041a44c2",
+  "6a18154b0b03",
+  "3231dc137954",
+  "0cf24cfe3b3f",
+  "ce7e07ba0f95",
+  "a26c5bd3e352",
+  "1fa10c8bc14b",
+  "bc3b667dda0b",
+  "1cbf44b8cd45",
+  "0c2dad9abde8",
+  "0c1661f5476d",
+  "fd2d7f100406",
+  "172c98424dd3",
+  "65d80eddb123",
+  "8d7a1879a2dc",
+  "55a43c56945e",
+  "d463c615cff4",
+  "8abf4475be0e",
+  "825ecb1d87b5",
+  "f5a54367d83a",
+  "3205169a0b2d",
+  "8e1b30465fce",
+  "ce38de0910df",
+  "fb72011f398b",
+  "96ff33c3d2c9",
+  "b9d1b70337cf",
+  "2ccc019eb682",
+  "a4c77e839055",
+  "b632c436f1fd",
+  "94eca00d7386",
+  "bd059f93b6a5",
+  "6203ae4ab0a4",
+  "92887a8d7969",
+  "941a4566c5ac",
+  "be7f96b10b44",
+  "dd581bb94e92",
+  "b46b46a3c1a8",
+  "221be16a2728",
+  "31d8a6f476fb",
+  "1125f62aa9c9",
+  "1a177be5a38e",
+  "009ef459f8f0",
+  "d10331d6af8c",
+  "069ad4362ae2",
+  "03b4636a275f",
+  "e5679c1bfe83",
+  "b2c120a39e85",
+  "6884c49aac90",
+  "0806f9889ac7",
+  "fae0b6aaef95",
+  "e736aa862aa4",
+  "4ebf4a91d5d0",
+  "1f432907c8ce",
+  "ddb9fee60075",
+  "53f94165b637",
+  "12629b3b90b9",
+  "e35aebb88d8d",
+  "3c44b23f3957",
+  "b19078775e56",
+  "d33bd8e02e41",
+  "37cd5e9fe2bf",
+  "5cce3dbe2963",
+  "568ce0e3b734",
+  "bb1baeabf136",
+  "a8f487f4c60f",
+  "a54b52d68155",
+  "7bcc0e47627f",
+  "9c9ba8afc15b",
+  "7702667b4d1e",
+  "4787f210f4a5",
+  "5fcb988b98e1",
+  "4e1ce569eac1",
+  "2c926f841433",
+  "a946b376f140",
+  "c25ea617c551",
+  "36c122a18082",
+  "efd3e9240344",
+  "a52bb81c571c",
+  "ae8105b73d8d",
+  "51dbb1f55171",
+  "ad4df9b3077e",
+  "2c937e58ad46",
+  "b84b16bf94df",
+  "7fb054fd0f6c",
+  "fe1fa52f1604",
+  "28247b18306d",
+  "6a4818ff1918",
+  "ff5b5bbd3369",
+  "79bc48303cb3",
+  "3e80d37ba66d",
+  "b28c39480f76",
+  "0786ad0b1555",
+  "a3ad11e9759e",
+  "55181ca50ad5",
+  "1fe34870d0dc",
+  "8cb4f4a8c7c2",
+  "ca7f992758bd",
+  "111147826283",
+  "06fb9d0aad17",
+  "5d896048f44e",
+  "1f7f85f9044d",
+  "decadcd24d38",
+  "59b3dd04d2eb",
+  "c673d9b1eec2",
+  "24a0d871c148",
+  "54e00f8717bb",
+  "e78b589d2b31",
+  "b5cc830fe224",
+  "5c1460cb2fe6",
+  "1cd96704f6e0",
+  "e3aff0eeadc3",
+  "197faf3d6780",
+  "4d17ccc20c45",
+  "0a18981734e3",
+  "14dde30ea7b2",
+  "e6086554681e",
+  "02d6cc78eae7",
+  "c81b5bc4f11e",
+  "06cb4d0904f1",
+  "1aaf64d2a5fa",
+  "10805f2bf921",
+  "8bed0ba9ea03",
+  "f3e6a4e2eea5",
+  "eaa44ee74c18",
+  "2f255a2146b9",
+  "9bb9ece0625e",
+  "c6d4810e9b6b",
+  "dd476f2e62b1",
+  "49bdd19f84dc",
+  "3279dc756274",
+  "d9050859a3a6",
+  "d96f21a0f43c",
+  "2bbd0646c121",
+  "57181e12be9c",
+  "55a0c15fca33",
+  "a05eb9022dcd",
+  "6fc254d8e12d",
+  "ecac6c0cfe1f",
+  "c2bd774fb108",
+  "95541453fbe7",
+  "167a7483df63",
+  "fd5282ed3df8",
+  "e65282daba9a",
+  "cf32c5ec6c0f",
+  "cd3fbddc26dd",
+  "eea6b9b0b5ab",
+  "260f06493818",
+  "ac677586aa5a",
+  "ef63e01500b3",
+  "de6f67d85e0a",
+  "6472b48a032b",
+  "0928a066d6f7",
+  "165489bdd980",
+  "781645a926b1",
+  "b29d9d3fc2e9",
+  "0255dac87e02",
+  "752b55bd8f17",
+  "c0502bfbc009",
+  "b31b4355eebc",
+  "32f56358768a",
+  "d75217d1d765",
+  "4775901bd6a0",
+  "1cf9a467cb78",
+  "78e4552681a8",
+  "766faf62ca98",
+  "20103b4b046c",
+  "f709dc34c85d",
+  "9ed444a4fcd1",
+  "dadb82e40151",
+  "2dcccd8aba5f",
+  "d07f6c588ff5",
+  "240b30f9ae12",
+  "58b044d44880",
+  "312a0b86cbfc",
+  "41b06bc54270",
+  "90b66b3e3bd0",
+  "42228a1ecb14",
+  "0b98b0429e2b",
+  "a8f90984131b",
+  "e74d47774576",
+  "c33277b5a7e4",
+  "9e764a2f0f6c",
+  "a6b20775a988",
+  "4d434e7e9af0"
+ ],
+ "gone_lines": [],
+ "outdated": [],
+ "to_check": [
+  "character/gear/",
+  "classes/",
+  "classes/druid/",
+  "classes/hunter/",
+  "classes/paladin/",
+  "classes/shaman/",
+  "classes/warrior/",
+  "guides/best-race/",
+  "guides/builds-druid/",
+  "guides/builds-hunter/",
+  "guides/builds-mage/",
+  "guides/builds-paladin/",
+  "guides/dungeons/blackmaw-hold/",
+  "guides/dungeons/ruins-of-lordaeron/",
+  "guides/dungeons/wailing-caverns/",
+  "guides/glossary/",
+  "guides/legacy/",
+  "guides/leveling-druid/",
+  "guides/leveling-hunter/",
+  "guides/leveling-paladin/",
+  "guides/leveling-warlock/",
+  "guides/leveling/",
+  "guides/pvp/",
+  "guides/raids/",
+  "guides/spec-druid-balance/",
+  "guides/spec-druid-feral/",
+  "guides/spec-druid-restoration/",
+  "guides/spec-hunter-beast-mastery/",
+  "guides/spec-hunter-marksmanship/",
+  "guides/spec-hunter-survival/",
+  "guides/spec-mage-arcane/",
+  "guides/spec-paladin-holy/",
+  "guides/spec-paladin-protection/",
+  "guides/spec-paladin-retribution/",
+  "races/skyborne-alliance/",
+  "races/troll/"
+ ],
+ "check": [
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Blackmaw Totemics’ Fire Nova",
+   "kind": "changed",
+   "pairs": [],
+   "h": "5b7bda984ff8",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Legashi Satyrs",
+   "kind": "changed",
+   "pairs": [],
+   "h": "0f76f498501f",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Health",
+   "kind": "changed",
+   "pairs": [],
+   "h": "d65a6a03dc39",
+   "findings": [
+    {
+     "page": "guides/leveling-warlock/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Health into mana"
+    },
+    {
+     "page": "races/skyborne-alliance/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Health and mana regeneration +50% for 15 sec"
+    },
+    {
+     "page": "races/troll/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Health regenerates in combat too"
+    }
+   ],
+   "sources": [
+    "i18n/en.txt:272",
+    "i18n/en.txt:315",
+    "i18n/en.txt:1194"
+   ]
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Melee",
+   "kind": "changed",
+   "pairs": [],
+   "h": "18eec914842f",
+   "findings": [
+    {
+     "page": "classes/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Melee damage RogueWarriorShaman Rogue: very high damage, stealth and control"
+    },
+    {
+     "page": "classes/hunter/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Melee and ranged, traps"
+    },
+    {
+     "page": "classes/paladin/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Melee damage"
+    },
+    {
+     "page": "classes/shaman/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Melee damage"
+    },
+    {
+     "page": "classes/warrior/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Melee damage (two-handed weapon)"
+    },
+    {
+     "page": "guides/builds-hunter/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Melee from level 30"
+    },
+    {
+     "page": "guides/builds-paladin/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Melee crit"
+    },
+    {
+     "page": "guides/dungeons/ruins-of-lordaeron/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Melee stay behind the boss"
+    },
+    {
+     "page": "guides/dungeons/wailing-caverns/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Melee take damage from the thorns"
+    },
+    {
+     "page": "guides/glossary/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Melee or ranged"
+    },
+    {
+     "page": "guides/spec-hunter-survival/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Melee from level 30. Build, talents, leveling and group on one page"
+    },
+    {
+     "page": "guides/spec-paladin-retribution/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Melee crit"
+    }
+   ],
+   "sources": [
+    "content/dungeon_pages.py:728",
+    "content/dungeon_pages.py:793",
+    "content/guides.py:3438",
+    "i18n/en.txt:145",
+    "i18n/en.txt:147",
+    "i18n/en.txt:156",
+    "i18n/en.txt:166",
+    "i18n/en.txt:189"
+   ]
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Blizzard’s",
+   "kind": "changed",
+   "pairs": [],
+   "h": "4a85041a44c2",
+   "findings": [
+    {
+     "page": "character/gear/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard’s Classic Era catalog"
+    },
+    {
+     "page": "guides/best-race/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard’s final racial changes on Oct 26: Orc lost Savage (+1% crit), Dwarf lost Earth Fury, and Human Ruthless dropped"
+    },
+    {
+     "page": "guides/dungeons/ruins-of-lordaeron/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard’s beta notes (Oct 1)"
+    },
+    {
+     "page": "guides/pvp/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Blizzard’s Oct 7 article"
+    }
+   ],
+   "sources": [
+    "content/dungeon_pages.py:372",
+    "content/guides.py:1626",
+    "content/guides.py:2029"
+   ]
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Health of Khalith the Dreadspinner",
+   "kind": "changed",
+   "pairs": [],
+   "h": "6a18154b0b03",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Health of Broodweaver Arrax",
+   "kind": "changed",
+   "pairs": [],
+   "h": "0cf24cfe3b3f",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Melee",
+   "kind": "changed",
+   "pairs": [],
+   "h": "a26c5bd3e352",
+   "findings": [
+    {
+     "page": "classes/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Melee damage RogueWarriorShaman Rogue: very high damage, stealth and control"
+    },
+    {
+     "page": "classes/hunter/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Melee and ranged, traps"
+    },
+    {
+     "page": "classes/paladin/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Melee damage"
+    },
+    {
+     "page": "classes/shaman/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Melee damage"
+    },
+    {
+     "page": "classes/warrior/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Melee damage (two-handed weapon)"
+    },
+    {
+     "page": "guides/builds-hunter/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Melee from level 30"
+    },
+    {
+     "page": "guides/builds-paladin/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Melee crit"
+    },
+    {
+     "page": "guides/dungeons/ruins-of-lordaeron/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Melee stay behind the boss"
+    },
+    {
+     "page": "guides/dungeons/wailing-caverns/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Melee take damage from the thorns"
+    },
+    {
+     "page": "guides/glossary/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Melee or ranged"
+    },
+    {
+     "page": "guides/spec-hunter-survival/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Melee from level 30. Build, talents, leveling and group on one page"
+    },
+    {
+     "page": "guides/spec-paladin-retribution/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Melee crit"
+    }
+   ],
+   "sources": [
+    "content/dungeon_pages.py:728",
+    "content/dungeon_pages.py:793",
+    "content/guides.py:3438",
+    "i18n/en.txt:145",
+    "i18n/en.txt:147",
+    "i18n/en.txt:156",
+    "i18n/en.txt:166",
+    "i18n/en.txt:189"
+   ]
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Periodic",
+   "kind": "changed",
+   "pairs": [],
+   "h": "1fa10c8bc14b",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Dreadful Pierce",
+   "kind": "changed",
+   "pairs": [],
+   "h": "bc3b667dda0b",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Jagged Wounds",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 15,
+     "old": 20,
+     "unit": "s",
+     "old_unit": "s"
+    }
+   ],
+   "h": "0c1661f5476d",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Unstable Amethyst Periodic Damage",
+   "kind": "changed",
+   "pairs": [],
+   "h": "fd2d7f100406",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Crystal Breaker",
+   "kind": "changed",
+   "pairs": [],
+   "h": "172c98424dd3",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Geode Pulse",
+   "kind": "changed",
+   "pairs": [],
+   "h": "65d80eddb123",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Reduced the",
+   "kind": "changed",
+   "pairs": [],
+   "h": "825ecb1d87b5",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Reduced the",
+   "kind": "changed",
+   "pairs": [],
+   "h": "f5a54367d83a",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Reduced the",
+   "kind": "changed",
+   "pairs": [],
+   "h": "fb72011f398b",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Reduced the",
+   "kind": "changed",
+   "pairs": [],
+   "h": "96ff33c3d2c9",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Reduced the",
+   "kind": "changed",
+   "pairs": [],
+   "h": "a4c77e839055",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Reduced the",
+   "kind": "changed",
+   "pairs": [],
+   "h": "b632c436f1fd",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Reduced the",
+   "kind": "changed",
+   "pairs": [],
+   "h": "94eca00d7386",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Reduced the",
+   "kind": "changed",
+   "pairs": [],
+   "h": "6203ae4ab0a4",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Runic Tempest",
+   "kind": "changed",
+   "pairs": [],
+   "h": "92887a8d7969",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Vengeance",
+   "kind": "changed",
+   "pairs": [],
+   "h": "1125f62aa9c9",
+   "findings": [
+    {
+     "page": "guides/builds-druid/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Vengeance 4. Icy Veins considers crit talents such as Vengeance weak while you have little crit"
+    },
+    {
+     "page": "guides/builds-paladin/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Vengeance 3 and one point in Champion of the Light, which turns part of your Intellect into spell power"
+    },
+    {
+     "page": "guides/leveling-paladin/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Vengeance 3"
+    },
+    {
+     "page": "guides/spec-druid-balance/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Vengeance 4. Icy Veins considers crit talents such as Vengeance weak while you have little crit"
+    },
+    {
+     "page": "guides/spec-paladin-holy/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Vengeance 3"
+    },
+    {
+     "page": "guides/spec-paladin-protection/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Vengeance 3"
+    },
+    {
+     "page": "guides/spec-paladin-retribution/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Vengeance 3 and one point in Champion of the Light, which turns part of your Intellect into spell power"
+    }
+   ],
+   "sources": [
+    "content/spec_builds.py:188",
+    "content/spec_builds.py:189",
+    "content/spec_builds.py:190",
+    "content/spec_builds.py:1368",
+    "content/spec_builds.py:1369",
+    "content/spec_builds.py:1370",
+    "content/class_guides.py:264"
+   ]
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Vengeance",
+   "kind": "changed",
+   "pairs": [],
+   "h": "1a177be5a38e",
+   "findings": [
+    {
+     "page": "guides/builds-druid/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Vengeance 4. Icy Veins considers crit talents such as Vengeance weak while you have little crit"
+    },
+    {
+     "page": "guides/builds-paladin/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Vengeance 3 and one point in Champion of the Light, which turns part of your Intellect into spell power"
+    },
+    {
+     "page": "guides/leveling-paladin/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Vengeance 3"
+    },
+    {
+     "page": "guides/spec-druid-balance/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Vengeance 4. Icy Veins considers crit talents such as Vengeance weak while you have little crit"
+    },
+    {
+     "page": "guides/spec-paladin-holy/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Vengeance 3"
+    },
+    {
+     "page": "guides/spec-paladin-protection/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Vengeance 3"
+    },
+    {
+     "page": "guides/spec-paladin-retribution/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Vengeance 3 and one point in Champion of the Light, which turns part of your Intellect into spell power"
+    }
+   ],
+   "sources": [
+    "content/spec_builds.py:188",
+    "content/spec_builds.py:189",
+    "content/spec_builds.py:190",
+    "content/spec_builds.py:1368",
+    "content/spec_builds.py:1369",
+    "content/spec_builds.py:1370",
+    "content/class_guides.py:264"
+   ]
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Deepening Shadows",
+   "kind": "changed",
+   "pairs": [],
+   "h": "e5679c1bfe83",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Reduced the",
+   "kind": "changed",
+   "pairs": [],
+   "h": "0806f9889ac7",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Reduced the",
+   "kind": "changed",
+   "pairs": [],
+   "h": "fae0b6aaef95",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Reduced the",
+   "kind": "changed",
+   "pairs": [],
+   "h": "e736aa862aa4",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Vaelorian Health",
+   "kind": "changed",
+   "pairs": [],
+   "h": "1f432907c8ce",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Vaelorian Melee",
+   "kind": "changed",
+   "pairs": [],
+   "h": "ddb9fee60075",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Basaltus Health",
+   "kind": "changed",
+   "pairs": [],
+   "h": "53f94165b637",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Basaltus Melee",
+   "kind": "changed",
+   "pairs": [],
+   "h": "12629b3b90b9",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Astraea Health",
+   "kind": "changed",
+   "pairs": [],
+   "h": "e35aebb88d8d",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Astraea Melee",
+   "kind": "changed",
+   "pairs": [],
+   "h": "3c44b23f3957",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Prismatic Aegis Absorb",
+   "kind": "changed",
+   "pairs": [],
+   "h": "b19078775e56",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Chaotic Attack",
+   "kind": "changed",
+   "pairs": [],
+   "h": "d33bd8e02e41",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Chaotic Attack Splash",
+   "kind": "changed",
+   "pairs": [],
+   "h": "37cd5e9fe2bf",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Fel Kindling Targets",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 5,
+     "old": 6,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "5cce3dbe2963",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Prismatic Aegis",
+   "kind": "changed",
+   "pairs": [],
+   "h": "568ce0e3b734",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Phasic Rend",
+   "kind": "changed",
+   "pairs": [],
+   "h": "bb1baeabf136",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Boulder Toss",
+   "kind": "changed",
+   "pairs": [],
+   "h": "a8f487f4c60f",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Claw",
+   "kind": "changed",
+   "pairs": [],
+   "h": "a54b52d68155",
+   "findings": [
+    {
+     "page": "guides/builds-druid/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Claw and Rake"
+    },
+    {
+     "page": "guides/leveling-druid/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Claw, Prowl, Rip, Shred"
+    },
+    {
+     "page": "guides/spec-druid-feral/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Claw and Rake"
+    }
+   ],
+   "sources": [
+    "content/spec_builds.py:1393",
+    "content/spec_builds.py:1397",
+    "content/spec_builds.py:1416",
+    "content/class_guides.py:1242",
+    "content/class_guides.py:1254"
+   ]
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Claw",
+   "kind": "changed",
+   "pairs": [],
+   "h": "7bcc0e47627f",
+   "findings": [
+    {
+     "page": "guides/builds-druid/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Claw and Rake"
+    },
+    {
+     "page": "guides/leveling-druid/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Claw, Prowl, Rip, Shred"
+    },
+    {
+     "page": "guides/spec-druid-feral/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Claw and Rake"
+    }
+   ],
+   "sources": [
+    "content/spec_builds.py:1393",
+    "content/spec_builds.py:1397",
+    "content/spec_builds.py:1416",
+    "content/class_guides.py:1242",
+    "content/class_guides.py:1254"
+   ]
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Reduced the",
+   "kind": "changed",
+   "pairs": [],
+   "h": "7702667b4d1e",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Reduced the",
+   "kind": "changed",
+   "pairs": [],
+   "h": "4787f210f4a5",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Health",
+   "kind": "changed",
+   "pairs": [],
+   "h": "2c926f841433",
+   "findings": [
+    {
+     "page": "guides/leveling-warlock/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Health into mana"
+    },
+    {
+     "page": "races/skyborne-alliance/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Health and mana regeneration +50% for 15 sec"
+    },
+    {
+     "page": "races/troll/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Health regenerates in combat too"
+    }
+   ],
+   "sources": [
+    "i18n/en.txt:272",
+    "i18n/en.txt:315",
+    "i18n/en.txt:1194"
+   ]
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Tortured Mind",
+   "kind": "changed",
+   "pairs": [],
+   "h": "c25ea617c551",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Tortured Mind",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 5,
+     "old": 7,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "36c122a18082",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Shrouding Bolt",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 15,
+     "old": 25,
+     "unit": "s",
+     "old_unit": "s"
+    }
+   ],
+   "h": "ae8105b73d8d",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Moonfire",
+   "kind": "changed",
+   "pairs": [],
+   "h": "28247b18306d",
+   "findings": [
+    {
+     "page": "guides/builds-druid/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Moonfire and Insect Swarm"
+    },
+    {
+     "page": "guides/dungeons/blackmaw-hold/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Moonfire, a very heavy hit plus a dangerous magic effect that deals damage over 12 seconds (Method)"
+    },
+    {
+     "page": "guides/leveling-druid/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Moonfire, Rejuvenation Instant damage and healing"
+    },
+    {
+     "page": "guides/spec-druid-balance/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Moonfire and Insect Swarm"
+    },
+    {
+     "page": "guides/spec-druid-restoration/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Moonfire (Icy Veins)"
+    }
+   ],
+   "sources": [
+    "content/spec_builds.py:1356",
+    "content/spec_builds.py:1357",
+    "content/spec_builds.py:1363",
+    "content/spec_builds.py:1376",
+    "content/spec_builds.py:1454",
+    "content/spec_builds.py:1455",
+    "content/class_guides.py:1254",
+    "content/class_guides.py:1261",
+    "content/dungeon_pages.py:1619",
+    "content/dungeon_pages.py:1620",
+    "content/dungeon_pages.py:1621"
+   ]
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Moonfire",
+   "kind": "changed",
+   "pairs": [],
+   "h": "6a4818ff1918",
+   "findings": [
+    {
+     "page": "guides/builds-druid/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Moonfire and Insect Swarm"
+    },
+    {
+     "page": "guides/dungeons/blackmaw-hold/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Moonfire, a very heavy hit plus a dangerous magic effect that deals damage over 12 seconds (Method)"
+    },
+    {
+     "page": "guides/leveling-druid/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Moonfire, Rejuvenation Instant damage and healing"
+    },
+    {
+     "page": "guides/spec-druid-balance/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Moonfire and Insect Swarm"
+    },
+    {
+     "page": "guides/spec-druid-restoration/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Moonfire (Icy Veins)"
+    }
+   ],
+   "sources": [
+    "content/spec_builds.py:1356",
+    "content/spec_builds.py:1357",
+    "content/spec_builds.py:1363",
+    "content/spec_builds.py:1376",
+    "content/spec_builds.py:1454",
+    "content/spec_builds.py:1455",
+    "content/class_guides.py:1254",
+    "content/class_guides.py:1261",
+    "content/dungeon_pages.py:1619",
+    "content/dungeon_pages.py:1620",
+    "content/dungeon_pages.py:1621"
+   ]
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Enfeeble’s",
+   "kind": "changed",
+   "pairs": [],
+   "h": "ff5b5bbd3369",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Wither",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 4,
+     "old": 5,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "79bc48303cb3",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Bloom",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 4,
+     "old": 5,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "3e80d37ba66d",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Huntress Glaives",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 2,
+     "old": 4,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "0786ad0b1555",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Blackthorne Sentinel",
+   "kind": "changed",
+   "pairs": [],
+   "h": "ca7f992758bd",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Claw",
+   "kind": "changed",
+   "pairs": [],
+   "h": "111147826283",
+   "findings": [
+    {
+     "page": "guides/builds-druid/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Claw and Rake"
+    },
+    {
+     "page": "guides/leveling-druid/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Claw, Prowl, Rip, Shred"
+    },
+    {
+     "page": "guides/spec-druid-feral/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Claw and Rake"
+    }
+   ],
+   "sources": [
+    "content/spec_builds.py:1393",
+    "content/spec_builds.py:1397",
+    "content/spec_builds.py:1416",
+    "content/class_guides.py:1242",
+    "content/class_guides.py:1254"
+   ]
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Hurricane",
+   "kind": "changed",
+   "pairs": [],
+   "h": "c673d9b1eec2",
+   "findings": [
+    {
+     "page": "guides/builds-druid/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Hurricane only unlocks at level 40 (Icy Veins)"
+    },
+    {
+     "page": "guides/spec-druid-balance/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Hurricane only unlocks at level 40 (Icy Veins)"
+    }
+   ],
+   "sources": [
+    "content/spec_builds.py:1356",
+    "content/spec_builds.py:1357",
+    "content/spec_builds.py:1464"
+   ]
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Dire Cat Form",
+   "kind": "changed",
+   "pairs": [],
+   "h": "54e00f8717bb",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Rake",
+   "kind": "changed",
+   "pairs": [],
+   "h": "e78b589d2b31",
+   "findings": [
+    {
+     "page": "guides/builds-druid/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Rake"
+    },
+    {
+     "page": "guides/leveling-druid/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Rake A bleed"
+    },
+    {
+     "page": "guides/spec-druid-feral/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Rake"
+    }
+   ],
+   "sources": [
+    "content/spec_builds.py:1397"
+   ]
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Maul",
+   "kind": "changed",
+   "pairs": [],
+   "h": "b5cc830fe224",
+   "findings": [
+    {
+     "page": "guides/builds-druid/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Maul, Primal Bite, Swipe, Claw and Rake"
+    },
+    {
+     "page": "guides/dungeons/blackmaw-hold/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Maul is a heavy physical hit on the tank (Method)"
+    },
+    {
+     "page": "guides/leveling-druid/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Maul, Demoralizing Roar The first form"
+    },
+    {
+     "page": "guides/spec-druid-feral/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Maul, Primal Bite, Swipe, Claw and Rake"
+    }
+   ],
+   "sources": [
+    "content/spec_builds.py:1393",
+    "content/spec_builds.py:1397",
+    "content/spec_builds.py:1418",
+    "content/class_guides.py:1237",
+    "content/class_guides.py:1258",
+    "content/dungeon_pages.py:1648",
+    "content/dungeon_pages.py:1649",
+    "content/dungeon_pages.py:1650",
+    "content/dungeon_pages.py:1651",
+    "content/dungeon_pages.py:1652",
+    "content/dungeon_pages.py:1653",
+    "content/dungeon_pages.py:1654",
+    "content/dungeon_pages.py:1655",
+    "content/dungeon_pages.py:1656"
+   ]
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Starsurge",
+   "kind": "changed",
+   "pairs": [],
+   "h": "5c1460cb2fe6",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Arcane Wrath",
+   "kind": "no_longer",
+   "pairs": [],
+   "h": "1cd96704f6e0",
+   "findings": [
+    {
+     "page": "guides/builds-mage/",
+     "status": "check",
+     "why": "post: no longer …",
+     "seen": "Arcane Wrath are talents that Classic did not have"
+    },
+    {
+     "page": "guides/spec-mage-arcane/",
+     "status": "check",
+     "why": "post: no longer …",
+     "seen": "Arcane Wrath are talents that Classic did not have"
+    }
+   ],
+   "sources": [
+    "content/spec_builds.py:446"
+   ]
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Damage of Mass Insect Swarm",
+   "kind": "changed",
+   "pairs": [],
+   "h": "e3aff0eeadc3",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Insect Swarm",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 5,
+     "old": 10,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "197faf3d6780",
+   "findings": [
+    {
+     "page": "classes/druid/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Insect Swarm Moved here from Restoration"
+    },
+    {
+     "page": "guides/builds-druid/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Insect Swarm"
+    },
+    {
+     "page": "guides/spec-druid-balance/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Insect Swarm"
+    },
+    {
+     "page": "guides/spec-druid-restoration/",
+     "status": "check",
+     "why": "number not shown next to the name",
+     "seen": "Insect Swarm from Balance first, then Restoration"
+    }
+   ],
+   "sources": [
+    "content/spec_builds.py:1343",
+    "content/spec_builds.py:1356",
+    "content/spec_builds.py:1357",
+    "content/spec_builds.py:1363",
+    "content/spec_builds.py:1364",
+    "content/spec_builds.py:1436",
+    "content/spec_builds.py:1437"
+   ]
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Reduced the",
+   "kind": "changed",
+   "pairs": [],
+   "h": "e6086554681e",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Reduced the",
+   "kind": "changed",
+   "pairs": [],
+   "h": "c81b5bc4f11e",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Spore Explosion",
+   "kind": "changed",
+   "pairs": [],
+   "h": "06cb4d0904f1",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Reduced the",
+   "kind": "changed",
+   "pairs": [],
+   "h": "10805f2bf921",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Reduced the",
+   "kind": "changed",
+   "pairs": [],
+   "h": "8bed0ba9ea03",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Reduced the",
+   "kind": "changed",
+   "pairs": [],
+   "h": "f3e6a4e2eea5",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Increased the",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 15,
+     "old": 10,
+     "unit": "s",
+     "old_unit": "s"
+    }
+   ],
+   "h": "eaa44ee74c18",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Ruination",
+   "kind": "changed",
+   "pairs": [],
+   "h": "9bb9ece0625e",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Reeking Miasma",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 2,
+     "old": 1.5,
+     "unit": "s",
+     "old_unit": "s"
+    }
+   ],
+   "h": "3279dc756274",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Reduced the",
+   "kind": "changed",
+   "pairs": [],
+   "h": "2bbd0646c121",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Lunar Mark",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 3,
+     "old": 6,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "a05eb9022dcd",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Lunar Fire",
+   "kind": "changed",
+   "pairs": [],
+   "h": "6fc254d8e12d",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Lunar Venting",
+   "kind": "changed",
+   "pairs": [],
+   "h": "ecac6c0cfe1f",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Lunar Expulsion",
+   "kind": "changed",
+   "pairs": [],
+   "h": "c2bd774fb108",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Starfall",
+   "kind": "changed",
+   "pairs": [],
+   "h": "167a7483df63",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Lunar Bombardment",
+   "kind": "changed",
+   "pairs": [],
+   "h": "fd5282ed3df8",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Umbral Expulsion",
+   "kind": "changed",
+   "pairs": [],
+   "h": "e65282daba9a",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Umbral Mark",
+   "kind": "changed",
+   "pairs": [],
+   "h": "cd3fbddc26dd",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Singularity",
+   "kind": "changed",
+   "pairs": [],
+   "h": "eea6b9b0b5ab",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Tracker Stillwind",
+   "kind": "no_longer",
+   "pairs": [],
+   "h": "ef63e01500b3",
+   "findings": [
+    {
+     "page": "guides/raids/",
+     "status": "check",
+     "why": "post: no longer …",
+     "seen": "Tracker Stillwind"
+    }
+   ],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Tracker Stillwind",
+   "kind": "no_longer",
+   "pairs": [],
+   "h": "de6f67d85e0a",
+   "findings": [
+    {
+     "page": "guides/raids/",
+     "status": "check",
+     "why": "post: no longer …",
+     "seen": "Tracker Stillwind"
+    }
+   ],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Serrated Barb",
+   "kind": "changed",
+   "pairs": [
+    {
+     "new": 5,
+     "old": 6,
+     "unit": "",
+     "old_unit": ""
+    }
+   ],
+   "h": "b29d9d3fc2e9",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Multi-Shot",
+   "kind": "changed",
+   "pairs": [],
+   "h": "0255dac87e02",
+   "findings": [
+    {
+     "page": "guides/builds-hunter/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Multi-Shot instead against a group"
+    },
+    {
+     "page": "guides/leveling-hunter/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Multi-Shot Several targets"
+    },
+    {
+     "page": "guides/spec-hunter-beast-mastery/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Multi-Shot instead against a group"
+    },
+    {
+     "page": "guides/spec-hunter-marksmanship/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Multi-Shot in dungeons, Rapid Killing and Efficiency"
+    }
+   ],
+   "sources": [
+    "content/spec_builds.py:589",
+    "content/spec_builds.py:613",
+    "content/spec_builds.py:614",
+    "content/spec_builds.py:622"
+   ]
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Reduced the",
+   "kind": "changed",
+   "pairs": [],
+   "h": "b31b4355eebc",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Reduced the",
+   "kind": "changed",
+   "pairs": [],
+   "h": "32f56358768a",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Reduced the",
+   "kind": "changed",
+   "pairs": [],
+   "h": "4775901bd6a0",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Nythus the Dreambound’s Crushing Brambles",
+   "kind": "no_longer",
+   "pairs": [],
+   "h": "78e4552681a8",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Reduced the",
+   "kind": "changed",
+   "pairs": [],
+   "h": "f709dc34c85d",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Reduced the",
+   "kind": "changed",
+   "pairs": [],
+   "h": "d07f6c588ff5",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Reduced the",
+   "kind": "changed",
+   "pairs": [],
+   "h": "58b044d44880",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Onyxia",
+   "kind": "changed",
+   "pairs": [],
+   "h": "312a0b86cbfc",
+   "findings": [
+    {
+     "page": "guides/legacy/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Onyxia”"
+    },
+    {
+     "page": "guides/raids/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Onyxia has three phases"
+    }
+   ],
+   "sources": [
+    "content/guides.py:1361",
+    "content/guides.py:1362",
+    "content/guides.py:1363",
+    "content/guides.py:2259",
+    "content/guides.py:2260",
+    "content/guides.py:2261",
+    "content/guides.py:3145",
+    "content/guides.py:3146",
+    "content/guides.py:3147",
+    "content/guides.py:3192",
+    "content/guides.py:3194",
+    "content/guides.py:3195",
+    "content/guides.py:3196"
+   ]
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Snowballs",
+   "kind": "no_longer",
+   "pairs": [],
+   "h": "42228a1ecb14",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Hyjal Berries",
+   "kind": "changed",
+   "pairs": [],
+   "h": "0b98b0429e2b",
+   "findings": [],
+   "sources": []
+  },
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Eastern Plaguelands",
+   "kind": "changed",
+   "pairs": [],
+   "h": "9e764a2f0f6c",
+   "findings": [
+    {
+     "page": "guides/leveling/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Eastern Plaguelands, Winterspring, Silithus"
+    }
+   ],
+   "sources": [
+    "content/guides.py:800",
+    "content/guides.py:801",
+    "content/guides.py:802",
+    "content/guides.py:820",
+    "content/guides.py:821",
+    "content/guides.py:822"
+   ]
+  }
+ ],
+ "detected_at": "2026-12-17T01:52:49Z"
+}
