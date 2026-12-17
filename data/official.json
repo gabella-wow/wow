@@ -1,5 +1,153 @@
 [
  {
+  "id": "us-2403040-27",
+  "sha": "e1ab6fb3",
+  "date": "2026-12-17",
+  "at": "2026-12-17T01:45:41Z",
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-16-2026/2403040/27",
+  "kind": "hotfixes",
+  "beta": false,
+  "title_en": "WoW: Forever Hotfixes - December 16, 2026",
+  "n": 188,
+  "t": {
+   "ru": {
+    "h": "Хотфиксы от 17.12",
+    "src": "Blizzard, на английском",
+    "sum": [
+     "Jagged Wounds: 20 с → 15 с",
+     "Fel Kindling Targets: 6 → 5",
+     "Tortured Mind: 7 → 5",
+     "Shrouding Bolt: 25 с → 15 с",
+     "Wither: 5 → 4",
+     "Bloom: 5 → 4"
+    ],
+    "more": "Ещё изменений: 182",
+    "site": "https://gabella.site/wow/guides/news/",
+    "site_t": "Подробнее на сайте"
+   },
+   "en": {
+    "h": "Hotfixes of Dec 17",
+    "src": "Blizzard",
+    "sum": [
+     "Jagged Wounds: 20 sec → 15 sec",
+     "Fel Kindling Targets: 6 → 5",
+     "Tortured Mind: 7 → 5",
+     "Shrouding Bolt: 25 sec → 15 sec",
+     "Wither: 5 → 4",
+     "Bloom: 5 → 4"
+    ],
+    "more": "182 more changes",
+    "site": "https://gabella.site/wow/en/guides/news/",
+    "site_t": "More on the site"
+   },
+   "uk": {
+    "h": "Хотфікси від 17.12",
+    "src": "Blizzard, англійською",
+    "sum": [
+     "Jagged Wounds: 20 с → 15 с",
+     "Fel Kindling Targets: 6 → 5",
+     "Tortured Mind: 7 → 5",
+     "Shrouding Bolt: 25 с → 15 с",
+     "Wither: 5 → 4",
+     "Bloom: 5 → 4"
+    ],
+    "more": "Ще змін: 182",
+    "site": "https://gabella.site/wow/uk/guides/news/",
+    "site_t": "Детальніше на сайті"
+   },
+   "de": {
+    "h": "Hotfixes vom 17.12",
+    "src": "Blizzard, auf Englisch",
+    "sum": [
+     "Jagged Wounds: 20 Sek. → 15 Sek.",
+     "Fel Kindling Targets: 6 → 5",
+     "Tortured Mind: 7 → 5",
+     "Shrouding Bolt: 25 Sek. → 15 Sek.",
+     "Wither: 5 → 4",
+     "Bloom: 5 → 4"
+    ],
+    "more": "Weitere Änderungen: 182",
+    "site": "https://gabella.site/wow/de/guides/news/",
+    "site_t": "Mehr auf der Seite"
+   },
+   "fr": {
+    "h": "Correctifs du 17.12",
+    "src": "Blizzard, en anglais",
+    "sum": [
+     "Jagged Wounds: 20 s → 15 s",
+     "Fel Kindling Targets: 6 → 5",
+     "Tortured Mind: 7 → 5",
+     "Shrouding Bolt: 25 s → 15 s",
+     "Wither: 5 → 4",
+     "Bloom: 5 → 4"
+    ],
+    "more": "Autres changements : 182",
+    "site": "https://gabella.site/wow/fr/guides/news/",
+    "site_t": "Plus sur le site"
+   },
+   "es": {
+    "h": "Correcciones del 17.12",
+    "src": "Blizzard, en inglés",
+    "sum": [
+     "Jagged Wounds: 20 s → 15 s",
+     "Fel Kindling Targets: 6 → 5",
+     "Tortured Mind: 7 → 5",
+     "Shrouding Bolt: 25 s → 15 s",
+     "Wither: 5 → 4",
+     "Bloom: 5 → 4"
+    ],
+    "more": "Más cambios: 182",
+    "site": "https://gabella.site/wow/es/guides/news/",
+    "site_t": "Más en la web"
+   },
+   "pt": {
+    "h": "Hotfixes de 17.12",
+    "src": "Blizzard, em inglês",
+    "sum": [
+     "Jagged Wounds: 20 s → 15 s",
+     "Fel Kindling Targets: 6 → 5",
+     "Tortured Mind: 7 → 5",
+     "Shrouding Bolt: 25 s → 15 s",
+     "Wither: 5 → 4",
+     "Bloom: 5 → 4"
+    ],
+    "more": "Mais mudanças: 182",
+    "site": "https://gabella.site/wow/pt/guides/news/",
+    "site_t": "Mais no site"
+   },
+   "it": {
+    "h": "Hotfix del 17.12",
+    "src": "Blizzard, in inglese",
+    "sum": [
+     "Jagged Wounds: 20 s → 15 s",
+     "Fel Kindling Targets: 6 → 5",
+     "Tortured Mind: 7 → 5",
+     "Shrouding Bolt: 25 s → 15 s",
+     "Wither: 5 → 4",
+     "Bloom: 5 → 4"
+    ],
+    "more": "Altre modifiche: 182",
+    "site": "https://gabella.site/wow/it/guides/news/",
+    "site_t": "Di più sul sito"
+   },
+   "pl": {
+    "h": "Hotfixy z 17.12",
+    "src": "Blizzard, po angielsku",
+    "sum": [
+     "Jagged Wounds: 20 s → 15 s",
+     "Fel Kindling Targets: 6 → 5",
+     "Tortured Mind: 7 → 5",
+     "Shrouding Bolt: 25 s → 15 s",
+     "Wither: 5 → 4",
+     "Bloom: 5 → 4"
+    ],
+    "more": "Więcej zmian: 182",
+    "site": "https://gabella.site/wow/pl/guides/news/",
+    "site_t": "Więcej na stronie"
+   }
+  }
+ },
+ {
   "id": "art-24319210",
   "sha": "352f88fe",
   "date": "2026-12-16",
@@ -3841,91 +3989,6 @@
    },
    "pl": {
     "h": "The WoW Forever Podcast: Episode 7 - Turbo Nerds Lore-ing Out ft. @Nobbel87 & Platinum WoW",
-    "en": 1,
-    "src": "Blizzard, po angielsku",
-    "sum": [],
-    "site": "https://gabella.site/wow/pl/guides/news/",
-    "site_t": "Więcej na stronie"
-   }
-  }
- },
- {
-  "id": "art-24316981",
-  "sha": "c84a3839",
-  "date": "2026-11-12",
-  "at": "2026-11-12T17:15:00Z",
-  "url": "https://worldofwarcraft.blizzard.com/en-us/news/24316981/watch-the-wow-forever-podcast-the-lore-episode",
-  "kind": "article",
-  "beta": false,
-  "title_en": "Watch the WoW: Forever Podcast – The Lore Episode",
-  "n": 0,
-  "t": {
-   "ru": {
-    "h": "Watch the WoW: Forever Podcast – The Lore Episode",
-    "en": 1,
-    "src": "Blizzard, на английском",
-    "sum": [],
-    "site": "https://gabella.site/wow/guides/news/",
-    "site_t": "Подробнее на сайте"
-   },
-   "en": {
-    "h": "Watch the WoW: Forever Podcast – The Lore Episode",
-    "en": 1,
-    "src": "Blizzard",
-    "sum": [],
-    "site": "https://gabella.site/wow/en/guides/news/",
-    "site_t": "More on the site"
-   },
-   "uk": {
-    "h": "Watch the WoW: Forever Podcast – The Lore Episode",
-    "en": 1,
-    "src": "Blizzard, англійською",
-    "sum": [],
-    "site": "https://gabella.site/wow/uk/guides/news/",
-    "site_t": "Детальніше на сайті"
-   },
-   "de": {
-    "h": "Watch the WoW: Forever Podcast – The Lore Episode",
-    "en": 1,
-    "src": "Blizzard, auf Englisch",
-    "sum": [],
-    "site": "https://gabella.site/wow/de/guides/news/",
-    "site_t": "Mehr auf der Seite"
-   },
-   "fr": {
-    "h": "Watch the WoW: Forever Podcast – The Lore Episode",
-    "en": 1,
-    "src": "Blizzard, en anglais",
-    "sum": [],
-    "site": "https://gabella.site/wow/fr/guides/news/",
-    "site_t": "Plus sur le site"
-   },
-   "es": {
-    "h": "Watch the WoW: Forever Podcast – The Lore Episode",
-    "en": 1,
-    "src": "Blizzard, en inglés",
-    "sum": [],
-    "site": "https://gabella.site/wow/es/guides/news/",
-    "site_t": "Más en la web"
-   },
-   "pt": {
-    "h": "Watch the WoW: Forever Podcast – The Lore Episode",
-    "en": 1,
-    "src": "Blizzard, em inglês",
-    "sum": [],
-    "site": "https://gabella.site/wow/pt/guides/news/",
-    "site_t": "Mais no site"
-   },
-   "it": {
-    "h": "Watch the WoW: Forever Podcast – The Lore Episode",
-    "en": 1,
-    "src": "Blizzard, in inglese",
-    "sum": [],
-    "site": "https://gabella.site/wow/it/guides/news/",
-    "site_t": "Di più sul sito"
-   },
-   "pl": {
-    "h": "Watch the WoW: Forever Podcast – The Lore Episode",
     "en": 1,
     "src": "Blizzard, po angielsku",
     "sum": [],
