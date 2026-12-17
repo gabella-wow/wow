@@ -1,6 +1,11 @@
 [
  {
   "date": "2026-12-16",
+  "title": "Blizzard Confirms Raid Lockouts Reset Correctly Despite Group Finder UI Showing Otherwise",
+  "url": "https://www.wowhead.com/news=384272/blizzard-confirms-raid-lockouts-reset-correctly-despite-group-finder-ui-showing"
+ },
+ {
+  "date": "2026-12-16",
   "title": "All New Items Discovered in WoW: Forever Yesterday - Barrow Deeps Final Bosses",
   "url": "https://www.wowhead.com/news=384265/all-new-items-discovered-in-wow-forever-yesterday-barrow-deeps-final-bosses"
  },
@@ -143,10 +148,5 @@
   "date": "2026-12-11",
   "title": "Mage and Priest Shields Buffed in Latest Hotfixes for WoW: Forever",
   "url": "https://www.wowhead.com/news=384196/mage-and-priest-shields-buffed-in-latest-hotfixes"
- },
- {
-  "date": "2026-12-11",
-  "title": "New Level 60 Only Zone Content Coming in Future Patch",
-  "url": "https://www.wowhead.com/news=384185/new-level-60-only-zone-content-coming-in-future-patch"
  }
 ]
