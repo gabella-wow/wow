@@ -1,5 +1,135 @@
 [
  {
+  "id": "us-2403040-28",
+  "sha": "c828b85c",
+  "date": "2026-12-18",
+  "at": "2026-12-18T01:04:17Z",
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-17-2026/2403040/28",
+  "kind": "hotfixes",
+  "beta": false,
+  "title_en": "WoW: Forever Hotfixes - December 17, 2026",
+  "n": 17,
+  "t": {
+   "ru": {
+    "h": "Хотфиксы от 18.12",
+    "src": "Blizzard, на английском",
+    "sum": [
+     "Dead Winter Revelers: ограничено",
+     "Venomhide Ravasaur: ограничено",
+     "Formula: ограничено",
+     "Archmage Xylem: ограничено"
+    ],
+    "more": "Ещё изменений: 13",
+    "site": "https://gabella.site/wow/guides/news/",
+    "site_t": "Подробнее на сайте"
+   },
+   "en": {
+    "h": "Hotfixes of Dec 18",
+    "src": "Blizzard",
+    "sum": [
+     "Dead Winter Revelers: narrowed",
+     "Venomhide Ravasaur: narrowed",
+     "Formula: narrowed",
+     "Archmage Xylem: narrowed"
+    ],
+    "more": "13 more changes",
+    "site": "https://gabella.site/wow/en/guides/news/",
+    "site_t": "More on the site"
+   },
+   "uk": {
+    "h": "Хотфікси від 18.12",
+    "src": "Blizzard, англійською",
+    "sum": [
+     "Dead Winter Revelers: обмежено",
+     "Venomhide Ravasaur: обмежено",
+     "Formula: обмежено",
+     "Archmage Xylem: обмежено"
+    ],
+    "more": "Ще змін: 13",
+    "site": "https://gabella.site/wow/uk/guides/news/",
+    "site_t": "Детальніше на сайті"
+   },
+   "de": {
+    "h": "Hotfixes vom 18.12",
+    "src": "Blizzard, auf Englisch",
+    "sum": [
+     "Dead Winter Revelers: eingeschränkt",
+     "Venomhide Ravasaur: eingeschränkt",
+     "Formula: eingeschränkt",
+     "Archmage Xylem: eingeschränkt"
+    ],
+    "more": "Weitere Änderungen: 13",
+    "site": "https://gabella.site/wow/de/guides/news/",
+    "site_t": "Mehr auf der Seite"
+   },
+   "fr": {
+    "h": "Correctifs du 18.12",
+    "src": "Blizzard, en anglais",
+    "sum": [
+     "Dead Winter Revelers: restreint",
+     "Venomhide Ravasaur: restreint",
+     "Formula: restreint",
+     "Archmage Xylem: restreint"
+    ],
+    "more": "Autres changements : 13",
+    "site": "https://gabella.site/wow/fr/guides/news/",
+    "site_t": "Plus sur le site"
+   },
+   "es": {
+    "h": "Correcciones del 18.12",
+    "src": "Blizzard, en inglés",
+    "sum": [
+     "Dead Winter Revelers: limitado",
+     "Venomhide Ravasaur: limitado",
+     "Formula: limitado",
+     "Archmage Xylem: limitado"
+    ],
+    "more": "Más cambios: 13",
+    "site": "https://gabella.site/wow/es/guides/news/",
+    "site_t": "Más en la web"
+   },
+   "pt": {
+    "h": "Hotfixes de 18.12",
+    "src": "Blizzard, em inglês",
+    "sum": [
+     "Dead Winter Revelers: restrito",
+     "Venomhide Ravasaur: restrito",
+     "Formula: restrito",
+     "Archmage Xylem: restrito"
+    ],
+    "more": "Mais mudanças: 13",
+    "site": "https://gabella.site/wow/pt/guides/news/",
+    "site_t": "Mais no site"
+   },
+   "it": {
+    "h": "Hotfix del 18.12",
+    "src": "Blizzard, in inglese",
+    "sum": [
+     "Dead Winter Revelers: limitato",
+     "Venomhide Ravasaur: limitato",
+     "Formula: limitato",
+     "Archmage Xylem: limitato"
+    ],
+    "more": "Altre modifiche: 13",
+    "site": "https://gabella.site/wow/it/guides/news/",
+    "site_t": "Di più sul sito"
+   },
+   "pl": {
+    "h": "Hotfixy z 18.12",
+    "src": "Blizzard, po angielsku",
+    "sum": [
+     "Dead Winter Revelers: ograniczone",
+     "Venomhide Ravasaur: ograniczone",
+     "Formula: ograniczone",
+     "Archmage Xylem: ograniczone"
+    ],
+    "more": "Więcej zmian: 13",
+    "site": "https://gabella.site/wow/pl/guides/news/",
+    "site_t": "Więcej na stronie"
+   }
+  }
+ },
+ {
   "id": "us-2403040-27",
   "sha": "e1ab6fb3",
   "date": "2026-12-17",
@@ -3907,91 +4037,6 @@
      "Shaman · Maelstrom Weapon: 4% → 20%, 20 → 10"
     ],
     "more": "Więcej zmian: 1",
-    "site": "https://gabella.site/wow/pl/guides/news/",
-    "site_t": "Więcej na stronie"
-   }
-  }
- },
- {
-  "id": "us-2412856-1",
-  "sha": "e3b0c442",
-  "date": "2026-11-12",
-  "at": "2026-11-12T17:46:04Z",
-  "url": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-podcast-episode-7-turbo-nerds-lore-ing-out-ft-nobbel87-platinum-wow/2412856/1",
-  "kind": "post",
-  "beta": false,
-  "title_en": "The WoW Forever Podcast: Episode 7 - Turbo Nerds Lore-ing Out ft. @Nobbel87 & Platinum WoW",
-  "n": 0,
-  "t": {
-   "ru": {
-    "h": "The WoW Forever Podcast: Episode 7 - Turbo Nerds Lore-ing Out ft. @Nobbel87 & Platinum WoW",
-    "en": 1,
-    "src": "Blizzard, на английском",
-    "sum": [],
-    "site": "https://gabella.site/wow/guides/news/",
-    "site_t": "Подробнее на сайте"
-   },
-   "en": {
-    "h": "The WoW Forever Podcast: Episode 7 - Turbo Nerds Lore-ing Out ft. @Nobbel87 & Platinum WoW",
-    "en": 1,
-    "src": "Blizzard",
-    "sum": [],
-    "site": "https://gabella.site/wow/en/guides/news/",
-    "site_t": "More on the site"
-   },
-   "uk": {
-    "h": "The WoW Forever Podcast: Episode 7 - Turbo Nerds Lore-ing Out ft. @Nobbel87 & Platinum WoW",
-    "en": 1,
-    "src": "Blizzard, англійською",
-    "sum": [],
-    "site": "https://gabella.site/wow/uk/guides/news/",
-    "site_t": "Детальніше на сайті"
-   },
-   "de": {
-    "h": "The WoW Forever Podcast: Episode 7 - Turbo Nerds Lore-ing Out ft. @Nobbel87 & Platinum WoW",
-    "en": 1,
-    "src": "Blizzard, auf Englisch",
-    "sum": [],
-    "site": "https://gabella.site/wow/de/guides/news/",
-    "site_t": "Mehr auf der Seite"
-   },
-   "fr": {
-    "h": "The WoW Forever Podcast: Episode 7 - Turbo Nerds Lore-ing Out ft. @Nobbel87 & Platinum WoW",
-    "en": 1,
-    "src": "Blizzard, en anglais",
-    "sum": [],
-    "site": "https://gabella.site/wow/fr/guides/news/",
-    "site_t": "Plus sur le site"
-   },
-   "es": {
-    "h": "The WoW Forever Podcast: Episode 7 - Turbo Nerds Lore-ing Out ft. @Nobbel87 & Platinum WoW",
-    "en": 1,
-    "src": "Blizzard, en inglés",
-    "sum": [],
-    "site": "https://gabella.site/wow/es/guides/news/",
-    "site_t": "Más en la web"
-   },
-   "pt": {
-    "h": "The WoW Forever Podcast: Episode 7 - Turbo Nerds Lore-ing Out ft. @Nobbel87 & Platinum WoW",
-    "en": 1,
-    "src": "Blizzard, em inglês",
-    "sum": [],
-    "site": "https://gabella.site/wow/pt/guides/news/",
-    "site_t": "Mais no site"
-   },
-   "it": {
-    "h": "The WoW Forever Podcast: Episode 7 - Turbo Nerds Lore-ing Out ft. @Nobbel87 & Platinum WoW",
-    "en": 1,
-    "src": "Blizzard, in inglese",
-    "sum": [],
-    "site": "https://gabella.site/wow/it/guides/news/",
-    "site_t": "Di più sul sito"
-   },
-   "pl": {
-    "h": "The WoW Forever Podcast: Episode 7 - Turbo Nerds Lore-ing Out ft. @Nobbel87 & Platinum WoW",
-    "en": 1,
-    "src": "Blizzard, po angielsku",
-    "sum": [],
     "site": "https://gabella.site/wow/pl/guides/news/",
     "site_t": "Więcej na stronie"
    }
