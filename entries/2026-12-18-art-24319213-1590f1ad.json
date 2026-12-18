@@ -1,0 +1,220 @@
+{
+ "event": "new",
+ "key": "art-24319213",
+ "source": "article",
+ "region": "us",
+ "topic": null,
+ "post": null,
+ "url": "https://worldofwarcraft.blizzard.com/en-us/news/24319213/wow-forever-hardcore-ruleset-goes-live-february-4-midnight-season-2-wrap-up-eclipse-update-and-more-in-wow-weekly",
+ "title": "WoW: Forever Hardcore Ruleset Goes Live February 4, Midnight Season 2 Wrap-Up, Eclipse Update, and More in WoW Weekly",
+ "author": "Blizzard Entertainment",
+ "role": "Blizzard News",
+ "created_at": "2026-12-18T18:00:00.000Z",
+ "updated_at": null,
+ "version": null,
+ "category": null,
+ "beta": false,
+ "sha": "1590f1ad05220a8ddda6f63d3fbc483fa0559149a4977490da84c2d45923d1ad",
+ "twin_of": null,
+ "also": [],
+ "short_news": {
+  "date": "2026-12-18",
+  "at": "2026-12-18T18:00:00Z",
+  "url": "https://worldofwarcraft.blizzard.com/en-us/news/24319213/wow-forever-hardcore-ruleset-goes-live-february-4-midnight-season-2-wrap-up-eclipse-update-and-more-in-wow-weekly",
+  "title_en": "WoW: Forever Hardcore Ruleset Goes Live February 4, Midnight Season 2 Wrap-Up, Eclipse Update, and More in WoW Weekly",
+  "kind": "article",
+  "beta": false
+ },
+ "changes": [
+  {
+   "path": [
+    "The WoW: Forever Hardcore Ruleset Goes Live February 4"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Azeroth"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [],
+   "text": "Face Azeroth’s dangers in WoW: Forever’s Hardcore Ruleset, where only the bold will see how far they can go. You have one life to live, and the Spirit Healers won’t send you back out into the world of the living when you die.",
+   "h": "ac279870c3c9"
+  },
+  {
+   "path": [
+    "The WoW: Forever Hardcore Ruleset Goes Live February 4"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "On the WoW",
+    "Azeroth"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [],
+   "text": "On the WoW: Forever Hardcore Ruleset, Azeroth is as beautiful as it is dangerous. Every step carries risk, and death is permanent, but once you’ve been bested by the environment (or even other players), you’ll need to dust yourself off and create a new character to try again. Prove you have the edge, the grit, and the will to survive.",
+   "h": "780c021bf292"
+  },
+  {
+   "path": [
+    "Complete Your WoW: Midnight Season 2 Tasks Before Time Runs Out"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "no_longer",
+   "pairs": [],
+   "nums": [
+    2,
+    3
+   ],
+   "text": "With Season 3 on the horizon, now is the time to finish any remaining Season 2 goals. The following Feats of Strength, achievements, and rewards will no longer be available once the season ends, so gather your allies, make your final push, and claim your rewards while you still can.",
+   "h": "2038ca5ed881"
+  },
+  {
+   "path": [
+    "Eclipse and the Road Ahead for The Worldsoul Saga"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Eclipse"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [],
+   "text": "Executive Producer Ion Hazzikostas shares why we're giving Eclipse more time, and how we're thinking about our update cadence going forward.",
+   "h": "f09c90f20089"
+  },
+  {
+   "path": [
+    "Eclipse and the Road Ahead for The Worldsoul Saga"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Azeroth",
+    "Eclipse"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [
+    12.1,
+    12.2,
+    16
+   ],
+   "text": "That rhythm kept Azeroth full of things to do. But quantity and frequency of updates don't mean much if quality suffers for it, and too often we feel that it has. With that in mind, our original plan had been to launch Eclipse(12.2) at the end of January, eight weeks after 12.1.7. But today I want to let you know well in advance that we're going to give this one a bit more time to bake, and will instead aim for a mid-February release (likely the 16th, subject to change). That extra time isn't going toward adding more to the patch; it's to make sure we deliver the polished experience it deserves.",
+   "h": "827cefa0d235"
+  },
+  {
+   "path": [
+    "Take a Walk on the Wild Side with the January Trading Post"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Orgrimmar"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [],
+   "text": "Visit T&W (Tawney and Wilder) just outside the Mage District in Stormwind, or the Zen’shiri Trading Post next to Grommash Hold in Orgrimmar, to check out the latest items they have available. Players can also visit the Trading Post in the capital cities of Dornogal (The Foregrounds) on the Isle of Dorn and in the renewed Silvermoon City, where representatives of both Tawney and Wilder as well as the Zen’shiri Trading Post are open for business.",
+   "h": "0161fa1ea891"
+  },
+  {
+   "path": [
+    "The Festive Feast of Winter Veil Fun Has Begun!"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Ironforge",
+    "Orgrimmar"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [
+    2,
+    15
+   ],
+   "text": "When: December 15 – January 2 Where: Holiday quests are in Orgrimmar and Ironforge",
+   "h": "4a6e584e872d"
+  },
+  {
+   "path": [
+    "The Festive Feast of Winter Veil Fun Has Begun!"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Winter Veil",
+    "Azeroth"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [],
+   "text": "Winter Veil has begun in Azeroth, and the fine folks of Smokywood Pastures aren't letting anything get in the way of spreading holiday cheer—or making a bit of profit from all the holiday fripperies, finery, festive decorations, and delectable comestibles found throughout Azeroth.",
+   "h": "f53211fbf711"
+  },
+  {
+   "path": [
+    "The Festive Feast of Winter Veil Fun Has Begun!"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Azeroth"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [
+    25
+   ],
+   "text": "And don’t forget, on December 25, Greatfather Winter spreads holiday cheer to Azeroth by leaving presents under the tree for heroes of every age. Be sure to check under the Winter Veil tree for your presents and see what surprises he has waiting for you!",
+   "h": "abdc9ec590a5"
+  }
+ ],
+ "new_lines": [
+  "ac279870c3c9",
+  "101153a9e432",
+  "780c021bf292",
+  "8ba01d5d5c1c",
+  "2038ca5ed881",
+  "1af73ed68cfd",
+  "b67dba195151",
+  "8ba01d5d5c1c",
+  "f09c90f20089",
+  "5aeb89516880",
+  "92f7e59e2fad",
+  "827cefa0d235",
+  "8ba01d5d5c1c",
+  "eb5a5e51fb58",
+  "0161fa1ea891",
+  "f3be8d1403b8",
+  "9d8280ccbb85",
+  "4a6e584e872d",
+  "f53211fbf711",
+  "abdc9ec590a5",
+  "8ba01d5d5c1c",
+  "620b823abfff",
+  "b6ba1ae6e291",
+  "214e0ff630a0",
+  "512a4286dee6"
+ ],
+ "gone_lines": [],
+ "outdated": [],
+ "to_check": [],
+ "check": [],
+ "detected_at": "2026-12-18T18:01:03Z"
+}
