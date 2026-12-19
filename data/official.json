@@ -86,18 +86,20 @@
  },
  {
   "id": "us-2403040-28",
-  "sha": "c828b85c",
+  "sha": "4ecd9b0e",
   "date": "2026-12-18",
   "at": "2026-12-18T01:04:17Z",
-  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-17-2026/2403040/28",
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-18-2026/2403040/28",
   "kind": "hotfixes",
   "beta": false,
-  "title_en": "WoW: Forever Hotfixes - December 17, 2026",
+  "title_en": "WoW: Forever Hotfixes - December 18, 2026",
   "n": 17,
+  "upd": "2026-12-19T01:23:01Z",
   "t": {
    "ru": {
     "h": "Хотфиксы от 18.12",
     "src": "Blizzard, на английском",
+    "upd": "обновлено 19.12",
     "sum": [
      "Dead Winter Revelers: ограничено",
      "Venomhide Ravasaur: ограничено",
@@ -111,6 +113,7 @@
    "en": {
     "h": "Hotfixes of Dec 18",
     "src": "Blizzard",
+    "upd": "updated Dec 19",
     "sum": [
      "Dead Winter Revelers: narrowed",
      "Venomhide Ravasaur: narrowed",
@@ -124,6 +127,7 @@
    "uk": {
     "h": "Хотфікси від 18.12",
     "src": "Blizzard, англійською",
+    "upd": "оновлено 19.12",
     "sum": [
      "Dead Winter Revelers: обмежено",
      "Venomhide Ravasaur: обмежено",
@@ -137,6 +141,7 @@
    "de": {
     "h": "Hotfixes vom 18.12",
     "src": "Blizzard, auf Englisch",
+    "upd": "aktualisiert am 19.12",
     "sum": [
      "Dead Winter Revelers: eingeschränkt",
      "Venomhide Ravasaur: eingeschränkt",
@@ -150,6 +155,7 @@
    "fr": {
     "h": "Correctifs du 18.12",
     "src": "Blizzard, en anglais",
+    "upd": "mis à jour le 19.12",
     "sum": [
      "Dead Winter Revelers: restreint",
      "Venomhide Ravasaur: restreint",
@@ -163,6 +169,7 @@
    "es": {
     "h": "Correcciones del 18.12",
     "src": "Blizzard, en inglés",
+    "upd": "actualizado el 19.12",
     "sum": [
      "Dead Winter Revelers: limitado",
      "Venomhide Ravasaur: limitado",
@@ -176,6 +183,7 @@
    "pt": {
     "h": "Hotfixes de 18.12",
     "src": "Blizzard, em inglês",
+    "upd": "atualizado em 19.12",
     "sum": [
      "Dead Winter Revelers: restrito",
      "Venomhide Ravasaur: restrito",
@@ -189,6 +197,7 @@
    "it": {
     "h": "Hotfix del 18.12",
     "src": "Blizzard, in inglese",
+    "upd": "aggiornato il 19.12",
     "sum": [
      "Dead Winter Revelers: limitato",
      "Venomhide Ravasaur: limitato",
@@ -202,6 +211,7 @@
    "pl": {
     "h": "Hotfixy z 18.12",
     "src": "Blizzard, po angielsku",
+    "upd": "zaktualizowano 19.12",
     "sum": [
      "Dead Winter Revelers: ograniczone",
      "Venomhide Ravasaur: ograniczone",
