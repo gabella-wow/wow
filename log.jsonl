@@ -366,3 +366,5 @@
 {"at": "2026-12-19T01:23:01Z", "event": "edit", "key": "eu-639885-1", "sha": "67e7892821e588c8", "url": "https://eu.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-18-2026/639885/1", "twin_of": "us-2403040-1", "outdated": 0}
 {"at": "2026-12-19T01:23:01Z", "event": "new", "key": "eu-639885-28", "sha": "74f0266ca3808531", "url": "https://eu.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-18-2026/639885/28", "twin_of": "us-2403040-29", "outdated": 0}
 {"at": "2026-12-19T01:23:01Z", "event": "edit", "key": "art-24315281", "sha": "4556e09b18006f02", "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-18-2026", "twin_of": "us-2403040-1", "outdated": 0}
+{"at": "2026-12-19T01:31:04Z", "event": "new", "key": "us-2455660-1", "sha": "013736b8acd2d3a6", "url": "https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660/1", "twin_of": null, "outdated": 0}
+{"at": "2026-12-19T01:31:04Z", "event": "new", "key": "eu-652370-1", "sha": "013736b8acd2d3a6", "url": "https://eu.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/652370/1", "twin_of": "us-2455660-1", "outdated": 0}

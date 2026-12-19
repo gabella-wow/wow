@@ -1,0 +1,37 @@
+{
+ "event": "new",
+ "key": "us-2455660-1",
+ "source": "forum",
+ "region": "us",
+ "topic": 2455660,
+ "post": 1,
+ "url": "https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660/1",
+ "title": "A Letter From the WoW Forever Team",
+ "author": "Kaivax",
+ "role": "Community Manager",
+ "created_at": "2026-12-19T01:26:25.028Z",
+ "updated_at": "2026-12-19T01:26:25.028Z",
+ "version": 1,
+ "category": 347,
+ "beta": false,
+ "sha": "013736b8acd2d3a6a8300a761d7cf27ed9ff33035b0464eb3361f8c4c63570e1",
+ "twin_of": null,
+ "also": [
+  "https://eu.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/652370/1"
+ ],
+ "short_news": {
+  "date": "2026-12-19",
+  "at": "2026-12-19T01:26:25Z",
+  "url": "https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660/1",
+  "title_en": "A Letter From the WoW Forever Team",
+  "kind": "post",
+  "beta": false
+ },
+ "changes": [],
+ "new_lines": [],
+ "gone_lines": [],
+ "outdated": [],
+ "to_check": [],
+ "check": [],
+ "detected_at": "2026-12-19T01:31:04Z"
+}
