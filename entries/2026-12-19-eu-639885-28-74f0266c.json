@@ -1,0 +1,256 @@
+{
+ "event": "new",
+ "key": "eu-639885-28",
+ "source": "forum",
+ "region": "eu",
+ "topic": 639885,
+ "post": 28,
+ "url": "https://eu.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-18-2026/639885/28",
+ "title": "WoW: Forever Hotfixes - December 18, 2026",
+ "author": "Kaivax",
+ "role": "Community Manager",
+ "created_at": "2026-12-19T01:18:37.284Z",
+ "updated_at": "2026-12-19T01:18:37.284Z",
+ "version": 1,
+ "category": 360,
+ "beta": false,
+ "sha": "74f0266ca380853190a3e9754a6e43e542fa908f5d3e4c0a702fbda54107519b",
+ "twin_of": "us-2403040-29",
+ "also": [],
+ "short_news": {
+  "date": "2026-12-19",
+  "at": "2026-12-19T01:18:37Z",
+  "url": "https://eu.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-18-2026/639885/28",
+  "title_en": "WoW: Forever Hotfixes - December 18, 2026",
+  "kind": "hotfixes",
+  "beta": false
+ },
+ "changes": [
+  {
+   "path": [
+    "Camping"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "no_longer",
+   "pairs": [],
+   "nums": [],
+   "text": "Camping buffs are no longer lost when a player receives a similar buff.",
+   "h": "78d3477215a1"
+  },
+  {
+   "path": [
+    "Camping",
+    "Camping buffs are no longer lost when a player receives a si"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Blessing of Wisdom",
+    "Mana Well"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [
+    0
+   ],
+   "text": "Developers’ notes: Now, the Camping buff shifts to provide 0 value while the non-Camping buff is active, but the Camping buff remains in place and resumes its effect once the non-Camping buff expires or is cancelled. For example, if a Paladin buffs a player with Blessing of Wisdom and the player has an active Mana Well buff, the Mana Well buff will be set to 0mp5 until the Blessing of Wisdom is removed. This applies to any rank of Blessing of Wisdom even if it is weaker than the currently active Mana Well buff.",
+   "h": "e020b2dcf516"
+  },
+  {
+   "path": [
+    "Classes",
+    "Warrior"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "warrior"
+   },
+   "abilities": [
+    "Iron Will"
+   ],
+   "kind": "fix",
+   "pairs": [],
+   "nums": [],
+   "text": "Fixed a bug where Iron Will was failing to grant reduction to fears and stuns.",
+   "h": "61b4be59f046"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Blackmaw Hold"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "The quest Item required for the quest “The Reliquary of Tyr” can now be looted by multiple players in the same party.",
+   "h": "079634303da5"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Gadgetzan"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "no_longer",
+   "pairs": [],
+   "nums": [],
+   "text": "Player spells should no longer behave erratically while in Gadgetzan.",
+   "h": "0687064b2bef"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "Mauraudon"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Shadowshard Fragments"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [],
+   "text": "Shadowshard Fragments now drop for all members of a group.",
+   "h": "e851da0bb181"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Sonya Darkhallow"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "no_longer",
+   "pairs": [],
+   "nums": [],
+   "text": "Players should no longer become stuck in combat while inside the Seat of the Raven.",
+   "h": "25c62adefa7b"
+  },
+  {
+   "path": [
+    "Dungeons and Raids",
+    "The Barrow Deeps",
+    "Sonya Darkhallow"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "no_longer",
+   "pairs": [],
+   "nums": [],
+   "text": "Cache of the Wardens should no longer be locked upon spawning and should correctly be lootable by all participants of the encounter.",
+   "h": "2e67b24207c4"
+  },
+  {
+   "path": [
+    "Holidays"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "fix",
+   "pairs": [],
+   "nums": [],
+   "text": "The goblins of Powderfuse Port have fixed their Winter Wonderform, begrudgingly allowing people to transform into winter helpers once again.",
+   "h": "d7b20c10ccc2"
+  },
+  {
+   "path": [
+    "Items"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "fix",
+   "pairs": [],
+   "nums": [],
+   "text": "Fixed a bug preventing some creature-specific Attack Power set bonuses from correctly affecting Ranged Attack Power.",
+   "h": "7639b2752b9d"
+  },
+  {
+   "path": [
+    "Mounts"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [],
+   "kind": "added",
+   "pairs": [],
+   "nums": [
+    40
+   ],
+   "text": "Added an option to various NPCs to allow paladins and warlocks who are missing their apprentice riding skill after completing their level 40 class quest to be given the training for free.",
+   "h": "40eebd46edb5"
+  },
+  {
+   "path": [
+    "Mounts",
+    "Added an option to various NPCs to allow paladins and warloc"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "Orgrimmar"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [],
+   "text": "Zevrost at the Cleft of Shadow in Orgrimmar (Horde Warlocks)",
+   "h": "bce89b320834"
+  }
+ ],
+ "new_lines": [
+  "78d3477215a1",
+  "e020b2dcf516",
+  "61b4be59f046",
+  "079634303da5",
+  "0687064b2bef",
+  "e851da0bb181",
+  "25c62adefa7b",
+  "2e67b24207c4",
+  "d7b20c10ccc2",
+  "7639b2752b9d",
+  "40eebd46edb5",
+  "84429aea2117",
+  "3e91a35a8bbd",
+  "bce89b320834",
+  "afe70c552015"
+ ],
+ "gone_lines": [],
+ "outdated": [],
+ "to_check": [],
+ "check": [
+  {
+   "subject": {
+    "type": "general"
+   },
+   "ability": "Shadowshard Fragments",
+   "kind": "changed",
+   "pairs": [],
+   "h": "e851da0bb181",
+   "findings": [],
+   "sources": []
+  }
+ ],
+ "detected_at": "2026-12-19T01:23:01Z"
+}
