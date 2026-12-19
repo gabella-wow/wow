@@ -1,5 +1,90 @@
 [
  {
+  "id": "us-2455660-1",
+  "sha": "013736b8",
+  "date": "2026-12-19",
+  "at": "2026-12-19T01:26:25Z",
+  "url": "https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660/1",
+  "kind": "post",
+  "beta": false,
+  "title_en": "A Letter From the WoW Forever Team",
+  "n": 0,
+  "t": {
+   "ru": {
+    "h": "A Letter From the WoW Forever Team",
+    "en": 1,
+    "src": "Blizzard, на английском",
+    "sum": [],
+    "site": "https://gabella.site/wow/guides/news/",
+    "site_t": "Подробнее на сайте"
+   },
+   "en": {
+    "h": "A Letter From the WoW Forever Team",
+    "en": 1,
+    "src": "Blizzard",
+    "sum": [],
+    "site": "https://gabella.site/wow/en/guides/news/",
+    "site_t": "More on the site"
+   },
+   "uk": {
+    "h": "A Letter From the WoW Forever Team",
+    "en": 1,
+    "src": "Blizzard, англійською",
+    "sum": [],
+    "site": "https://gabella.site/wow/uk/guides/news/",
+    "site_t": "Детальніше на сайті"
+   },
+   "de": {
+    "h": "A Letter From the WoW Forever Team",
+    "en": 1,
+    "src": "Blizzard, auf Englisch",
+    "sum": [],
+    "site": "https://gabella.site/wow/de/guides/news/",
+    "site_t": "Mehr auf der Seite"
+   },
+   "fr": {
+    "h": "A Letter From the WoW Forever Team",
+    "en": 1,
+    "src": "Blizzard, en anglais",
+    "sum": [],
+    "site": "https://gabella.site/wow/fr/guides/news/",
+    "site_t": "Plus sur le site"
+   },
+   "es": {
+    "h": "A Letter From the WoW Forever Team",
+    "en": 1,
+    "src": "Blizzard, en inglés",
+    "sum": [],
+    "site": "https://gabella.site/wow/es/guides/news/",
+    "site_t": "Más en la web"
+   },
+   "pt": {
+    "h": "A Letter From the WoW Forever Team",
+    "en": 1,
+    "src": "Blizzard, em inglês",
+    "sum": [],
+    "site": "https://gabella.site/wow/pt/guides/news/",
+    "site_t": "Mais no site"
+   },
+   "it": {
+    "h": "A Letter From the WoW Forever Team",
+    "en": 1,
+    "src": "Blizzard, in inglese",
+    "sum": [],
+    "site": "https://gabella.site/wow/it/guides/news/",
+    "site_t": "Di più sul sito"
+   },
+   "pl": {
+    "h": "A Letter From the WoW Forever Team",
+    "en": 1,
+    "src": "Blizzard, po angielsku",
+    "sum": [],
+    "site": "https://gabella.site/wow/pl/guides/news/",
+    "site_t": "Więcej na stronie"
+   }
+  }
+ },
+ {
   "id": "art-24319213",
   "sha": "1590f1ad",
   "date": "2026-12-18",
@@ -79,6 +164,164 @@
     "en": 1,
     "src": "Blizzard, po angielsku",
     "sum": [],
+    "site": "https://gabella.site/wow/pl/guides/news/",
+    "site_t": "Więcej na stronie"
+   }
+  }
+ },
+ {
+  "id": "art-24315281",
+  "sha": "e0f3291a",
+  "date": "2026-12-18",
+  "at": "2026-12-18T01:13:11Z",
+  "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-17-2026",
+  "kind": "hotfixes",
+  "beta": false,
+  "title_en": "WoW: Forever Hotfixes - December 17, 2026",
+  "n": 729,
+  "upd": "2026-12-18T01:21:37Z",
+  "t": {
+   "ru": {
+    "h": "Хотфиксы от 18.12",
+    "src": "Blizzard, на английском",
+    "upd": "обновлено 18.12",
+    "sum": [
+     "Jagged Wounds: 20 с → 15 с",
+     "Fel Kindling Targets: 6 → 5",
+     "Tortured Mind: 7 → 5",
+     "Shrouding Bolt: 25 с → 15 с",
+     "Wither: 5 → 4",
+     "Bloom: 5 → 4"
+    ],
+    "more": "Ещё изменений: 723",
+    "site": "https://gabella.site/wow/guides/news/",
+    "site_t": "Подробнее на сайте"
+   },
+   "en": {
+    "h": "Hotfixes of Dec 18",
+    "src": "Blizzard",
+    "upd": "updated Dec 18",
+    "sum": [
+     "Jagged Wounds: 20 sec → 15 sec",
+     "Fel Kindling Targets: 6 → 5",
+     "Tortured Mind: 7 → 5",
+     "Shrouding Bolt: 25 sec → 15 sec",
+     "Wither: 5 → 4",
+     "Bloom: 5 → 4"
+    ],
+    "more": "723 more changes",
+    "site": "https://gabella.site/wow/en/guides/news/",
+    "site_t": "More on the site"
+   },
+   "uk": {
+    "h": "Хотфікси від 18.12",
+    "src": "Blizzard, англійською",
+    "upd": "оновлено 18.12",
+    "sum": [
+     "Jagged Wounds: 20 с → 15 с",
+     "Fel Kindling Targets: 6 → 5",
+     "Tortured Mind: 7 → 5",
+     "Shrouding Bolt: 25 с → 15 с",
+     "Wither: 5 → 4",
+     "Bloom: 5 → 4"
+    ],
+    "more": "Ще змін: 723",
+    "site": "https://gabella.site/wow/uk/guides/news/",
+    "site_t": "Детальніше на сайті"
+   },
+   "de": {
+    "h": "Hotfixes vom 18.12",
+    "src": "Blizzard, auf Englisch",
+    "upd": "aktualisiert am 18.12",
+    "sum": [
+     "Jagged Wounds: 20 Sek. → 15 Sek.",
+     "Fel Kindling Targets: 6 → 5",
+     "Tortured Mind: 7 → 5",
+     "Shrouding Bolt: 25 Sek. → 15 Sek.",
+     "Wither: 5 → 4",
+     "Bloom: 5 → 4"
+    ],
+    "more": "Weitere Änderungen: 723",
+    "site": "https://gabella.site/wow/de/guides/news/",
+    "site_t": "Mehr auf der Seite"
+   },
+   "fr": {
+    "h": "Correctifs du 18.12",
+    "src": "Blizzard, en anglais",
+    "upd": "mis à jour le 18.12",
+    "sum": [
+     "Jagged Wounds: 20 s → 15 s",
+     "Fel Kindling Targets: 6 → 5",
+     "Tortured Mind: 7 → 5",
+     "Shrouding Bolt: 25 s → 15 s",
+     "Wither: 5 → 4",
+     "Bloom: 5 → 4"
+    ],
+    "more": "Autres changements : 723",
+    "site": "https://gabella.site/wow/fr/guides/news/",
+    "site_t": "Plus sur le site"
+   },
+   "es": {
+    "h": "Correcciones del 18.12",
+    "src": "Blizzard, en inglés",
+    "upd": "actualizado el 18.12",
+    "sum": [
+     "Jagged Wounds: 20 s → 15 s",
+     "Fel Kindling Targets: 6 → 5",
+     "Tortured Mind: 7 → 5",
+     "Shrouding Bolt: 25 s → 15 s",
+     "Wither: 5 → 4",
+     "Bloom: 5 → 4"
+    ],
+    "more": "Más cambios: 723",
+    "site": "https://gabella.site/wow/es/guides/news/",
+    "site_t": "Más en la web"
+   },
+   "pt": {
+    "h": "Hotfixes de 18.12",
+    "src": "Blizzard, em inglês",
+    "upd": "atualizado em 18.12",
+    "sum": [
+     "Jagged Wounds: 20 s → 15 s",
+     "Fel Kindling Targets: 6 → 5",
+     "Tortured Mind: 7 → 5",
+     "Shrouding Bolt: 25 s → 15 s",
+     "Wither: 5 → 4",
+     "Bloom: 5 → 4"
+    ],
+    "more": "Mais mudanças: 723",
+    "site": "https://gabella.site/wow/pt/guides/news/",
+    "site_t": "Mais no site"
+   },
+   "it": {
+    "h": "Hotfix del 18.12",
+    "src": "Blizzard, in inglese",
+    "upd": "aggiornato il 18.12",
+    "sum": [
+     "Jagged Wounds: 20 s → 15 s",
+     "Fel Kindling Targets: 6 → 5",
+     "Tortured Mind: 7 → 5",
+     "Shrouding Bolt: 25 s → 15 s",
+     "Wither: 5 → 4",
+     "Bloom: 5 → 4"
+    ],
+    "more": "Altre modifiche: 723",
+    "site": "https://gabella.site/wow/it/guides/news/",
+    "site_t": "Di più sul sito"
+   },
+   "pl": {
+    "h": "Hotfixy z 18.12",
+    "src": "Blizzard, po angielsku",
+    "upd": "zaktualizowano 18.12",
+    "sum": [
+     "Jagged Wounds: 20 s → 15 s",
+     "Fel Kindling Targets: 6 → 5",
+     "Tortured Mind: 7 → 5",
+     "Shrouding Bolt: 25 s → 15 s",
+     "Wither: 5 → 4",
+     "Bloom: 5 → 4"
+    ],
+    "more": "Więcej zmian: 723",
     "site": "https://gabella.site/wow/pl/guides/news/",
     "site_t": "Więcej na stronie"
    }
@@ -622,164 +865,6 @@
     "en": 1,
     "src": "Blizzard, po angielsku",
     "sum": [],
-    "site": "https://gabella.site/wow/pl/guides/news/",
-    "site_t": "Więcej na stronie"
-   }
-  }
- },
- {
-  "id": "art-24315281",
-  "sha": "dc77a0bf",
-  "date": "2026-12-15",
-  "at": "2026-12-15T21:50:00Z",
-  "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-15-2026",
-  "kind": "hotfixes",
-  "beta": false,
-  "title_en": "WoW: Forever Hotfixes - December 15, 2026",
-  "n": 524,
-  "upd": "2026-12-15T22:01:39Z",
-  "t": {
-   "ru": {
-    "h": "Хотфиксы от 15.12",
-    "src": "Blizzard, на английском",
-    "upd": "обновлено 15.12",
-    "sum": [
-     "Паладин · Свечение (Illumination): 50% → 70%",
-     "Жрец · Оберег души (Soul Warding): 15% → 60%",
-     "Шаман · Приливная хватка (Riptide): 12 с → 8 с, 10% → 20%",
-     "Шаман · Riptide’s: 25% → 50%",
-     "Шаман · Приливная концентрация (Tidal Focus): 1% → 10%",
-     "Воин · Spearing Strike: 20 с → 15 с"
-    ],
-    "more": "Ещё изменений: 518",
-    "site": "https://gabella.site/wow/guides/news/",
-    "site_t": "Подробнее на сайте"
-   },
-   "en": {
-    "h": "Hotfixes of Dec 15",
-    "src": "Blizzard",
-    "upd": "updated Dec 15",
-    "sum": [
-     "Paladin · Illumination: 50% → 70%",
-     "Priest · Soul Warding: 15% → 60%",
-     "Shaman · Riptide: 12 sec → 8 sec, 10% → 20%",
-     "Shaman · Riptide’s: 25% → 50%",
-     "Shaman · Tidal Focus: 1% → 10%",
-     "Warrior · Spearing Strike: 20 sec → 15 sec"
-    ],
-    "more": "518 more changes",
-    "site": "https://gabella.site/wow/en/guides/news/",
-    "site_t": "More on the site"
-   },
-   "uk": {
-    "h": "Хотфікси від 15.12",
-    "src": "Blizzard, англійською",
-    "upd": "оновлено 15.12",
-    "sum": [
-     "Паладин · Illumination: 50% → 70%",
-     "Жрець · Soul Warding: 15% → 60%",
-     "Шаман · Riptide: 12 с → 8 с, 10% → 20%",
-     "Шаман · Riptide’s: 25% → 50%",
-     "Шаман · Tidal Focus: 1% → 10%",
-     "Воїн · Spearing Strike: 20 с → 15 с"
-    ],
-    "more": "Ще змін: 518",
-    "site": "https://gabella.site/wow/uk/guides/news/",
-    "site_t": "Детальніше на сайті"
-   },
-   "de": {
-    "h": "Hotfixes vom 15.12",
-    "src": "Blizzard, auf Englisch",
-    "upd": "aktualisiert am 15.12",
-    "sum": [
-     "Paladin · Illumination: 50% → 70%",
-     "Priester · Seelenwehr: 15% → 60%",
-     "Schamane · Springflut: 12 Sek. → 8 Sek., 10% → 20%",
-     "Schamane · Riptide’s: 25% → 50%",
-     "Schamane · Gezeitenfokus: 1% → 10%",
-     "Krieger · Spearing Strike: 20 Sek. → 15 Sek."
-    ],
-    "more": "Weitere Änderungen: 518",
-    "site": "https://gabella.site/wow/de/guides/news/",
-    "site_t": "Mehr auf der Seite"
-   },
-   "fr": {
-    "h": "Correctifs du 15.12",
-    "src": "Blizzard, en anglais",
-    "upd": "mis à jour le 15.12",
-    "sum": [
-     "Paladin · Illumination: 50% → 70%",
-     "Prêtre · Protection de l’âme: 15% → 60%",
-     "Chaman · Remous: 12 s → 8 s, 10% → 20%",
-     "Chaman · Riptide’s: 25% → 50%",
-     "Chaman · Focalisation des flots: 1% → 10%",
-     "Guerrier · Spearing Strike: 20 s → 15 s"
-    ],
-    "more": "Autres changements : 518",
-    "site": "https://gabella.site/wow/fr/guides/news/",
-    "site_t": "Plus sur le site"
-   },
-   "es": {
-    "h": "Correcciones del 15.12",
-    "src": "Blizzard, en inglés",
-    "upd": "actualizado el 15.12",
-    "sum": [
-     "Paladín · Iluminación: 50% → 70%",
-     "Sacerdote · Amparo de alma: 15% → 60%",
-     "Chamán · Las Mareas Vivas: 12 s → 8 s, 10% → 20%",
-     "Chamán · Riptide’s: 25% → 50%",
-     "Chamán · Enfoque de las mareas: 1% → 10%",
-     "Guerrero · Spearing Strike: 20 s → 15 s"
-    ],
-    "more": "Más cambios: 518",
-    "site": "https://gabella.site/wow/es/guides/news/",
-    "site_t": "Más en la web"
-   },
-   "pt": {
-    "h": "Hotfixes de 15.12",
-    "src": "Blizzard, em inglês",
-    "upd": "atualizado em 15.12",
-    "sum": [
-     "Paladino · Iluminação: 50% → 70%",
-     "Sacerdote · Proteção Anímica: 15% → 60%",
-     "Xamã · Contracorrente: 12 s → 8 s, 10% → 20%",
-     "Xamã · Riptide’s: 25% → 50%",
-     "Xamã · Concentração das Marés: 1% → 10%",
-     "Guerreiro · Spearing Strike: 20 s → 15 s"
-    ],
-    "more": "Mais mudanças: 518",
-    "site": "https://gabella.site/wow/pt/guides/news/",
-    "site_t": "Mais no site"
-   },
-   "it": {
-    "h": "Hotfix del 15.12",
-    "src": "Blizzard, in inglese",
-    "upd": "aggiornato il 15.12",
-    "sum": [
-     "Paladino · Illumination: 50% → 70%",
-     "Sacerdote · Soul Warding: 15% → 60%",
-     "Sciamano · Marea Benefica: 12 s → 8 s, 10% → 20%",
-     "Sciamano · Riptide’s: 25% → 50%",
-     "Sciamano · Tidal Focus: 1% → 10%",
-     "Guerriero · Spearing Strike: 20 s → 15 s"
-    ],
-    "more": "Altre modifiche: 518",
-    "site": "https://gabella.site/wow/it/guides/news/",
-    "site_t": "Di più sul sito"
-   },
-   "pl": {
-    "h": "Hotfixy z 15.12",
-    "src": "Blizzard, po angielsku",
-    "upd": "zaktualizowano 15.12",
-    "sum": [
-     "Paladin · Illumination: 50% → 70%",
-     "Priest · Soul Warding: 15% → 60%",
-     "Shaman · Riptide: 12 s → 8 s, 10% → 20%",
-     "Shaman · Riptide’s: 25% → 50%",
-     "Shaman · Tidal Focus: 1% → 10%",
-     "Warrior · Spearing Strike: 20 s → 15 s"
-    ],
-    "more": "Więcej zmian: 518",
     "site": "https://gabella.site/wow/pl/guides/news/",
     "site_t": "Więcej na stronie"
    }
@@ -3923,91 +4008,6 @@
    },
    "pl": {
     "h": "WoW Weekly Highlights the WoW: Forever Podcast, a New Short Story, This Week’s Videos, and More!",
-    "en": 1,
-    "src": "Blizzard, po angielsku",
-    "sum": [],
-    "site": "https://gabella.site/wow/pl/guides/news/",
-    "site_t": "Więcej na stronie"
-   }
-  }
- },
- {
-  "id": "art-24316096",
-  "sha": "883b0fe8",
-  "date": "2026-11-13",
-  "at": "2026-11-13T18:00:00Z",
-  "url": "https://worldofwarcraft.blizzard.com/en-us/news/24316096/watch-the-wow-forever-short-story-cost-of-honor",
-  "kind": "article",
-  "beta": false,
-  "title_en": "Watch the WoW: Forever Short Story, “Cost of Honor”",
-  "n": 0,
-  "t": {
-   "ru": {
-    "h": "Watch the WoW: Forever Short Story, “Cost of Honor”",
-    "en": 1,
-    "src": "Blizzard, на английском",
-    "sum": [],
-    "site": "https://gabella.site/wow/guides/news/",
-    "site_t": "Подробнее на сайте"
-   },
-   "en": {
-    "h": "Watch the WoW: Forever Short Story, “Cost of Honor”",
-    "en": 1,
-    "src": "Blizzard",
-    "sum": [],
-    "site": "https://gabella.site/wow/en/guides/news/",
-    "site_t": "More on the site"
-   },
-   "uk": {
-    "h": "Watch the WoW: Forever Short Story, “Cost of Honor”",
-    "en": 1,
-    "src": "Blizzard, англійською",
-    "sum": [],
-    "site": "https://gabella.site/wow/uk/guides/news/",
-    "site_t": "Детальніше на сайті"
-   },
-   "de": {
-    "h": "Watch the WoW: Forever Short Story, “Cost of Honor”",
-    "en": 1,
-    "src": "Blizzard, auf Englisch",
-    "sum": [],
-    "site": "https://gabella.site/wow/de/guides/news/",
-    "site_t": "Mehr auf der Seite"
-   },
-   "fr": {
-    "h": "Watch the WoW: Forever Short Story, “Cost of Honor”",
-    "en": 1,
-    "src": "Blizzard, en anglais",
-    "sum": [],
-    "site": "https://gabella.site/wow/fr/guides/news/",
-    "site_t": "Plus sur le site"
-   },
-   "es": {
-    "h": "Watch the WoW: Forever Short Story, “Cost of Honor”",
-    "en": 1,
-    "src": "Blizzard, en inglés",
-    "sum": [],
-    "site": "https://gabella.site/wow/es/guides/news/",
-    "site_t": "Más en la web"
-   },
-   "pt": {
-    "h": "Watch the WoW: Forever Short Story, “Cost of Honor”",
-    "en": 1,
-    "src": "Blizzard, em inglês",
-    "sum": [],
-    "site": "https://gabella.site/wow/pt/guides/news/",
-    "site_t": "Mais no site"
-   },
-   "it": {
-    "h": "Watch the WoW: Forever Short Story, “Cost of Honor”",
-    "en": 1,
-    "src": "Blizzard, in inglese",
-    "sum": [],
-    "site": "https://gabella.site/wow/it/guides/news/",
-    "site_t": "Di più sul sito"
-   },
-   "pl": {
-    "h": "Watch the WoW: Forever Short Story, “Cost of Honor”",
     "en": 1,
     "src": "Blizzard, po angielsku",
     "sum": [],
