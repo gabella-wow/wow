@@ -1,0 +1,508 @@
+{
+ "event": "new",
+ "key": "us-2457893-1",
+ "source": "forum",
+ "region": "us",
+ "topic": 2457893,
+ "post": 1,
+ "url": "https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893/1",
+ "title": "Mage Tuning Incoming - December 22",
+ "author": "Kaivax",
+ "role": "Community Manager",
+ "created_at": "2026-12-21T18:54:02.650Z",
+ "updated_at": "2026-12-21T18:59:58.445Z",
+ "version": 2,
+ "category": 347,
+ "beta": false,
+ "sha": "b4ed9dde53c6f6f5220c13de8fac7e997e2fcf707f8b6b9fa12a376854ef8082",
+ "twin_of": null,
+ "also": [
+  "https://eu.forums.blizzard.com/en/wow/t/mage-tuning-incoming-23-december/653109/1"
+ ],
+ "short_news": {
+  "date": "2026-12-21",
+  "at": "2026-12-21T18:54:02Z",
+  "url": "https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893/1",
+  "title_en": "Mage Tuning Incoming - December 22",
+  "kind": "post",
+  "beta": false
+ },
+ "changes": [
+  {
+   "path": [
+    "Classes",
+    "Mage"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "mage"
+   },
+   "abilities": [
+    "Pyroblast"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    11
+   ],
+   "text": "Pyroblast (non-periodic) base impact damage increased by 11%.",
+   "h": "74fdf2b201cc"
+  },
+  {
+   "path": [
+    "Classes",
+    "Mage"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "mage"
+   },
+   "abilities": [
+    "Fire Blast"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    9
+   ],
+   "text": "Fire Blast base damage increased by 9%.",
+   "h": "16e028b526a4"
+  },
+  {
+   "path": [
+    "Classes",
+    "Mage"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "mage"
+   },
+   "abilities": [
+    "Fireball"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    13
+   ],
+   "text": "Fireball (non-periodic) base impact damage increased by 13%.",
+   "h": "1b08a66e01a8"
+  },
+  {
+   "path": [
+    "Classes",
+    "Mage"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "mage"
+   },
+   "abilities": [
+    "Scorch"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    12
+   ],
+   "text": "Scorch base damage increased by 12%",
+   "h": "a73b988b54ee"
+  },
+  {
+   "path": [
+    "Classes",
+    "Mage"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "mage"
+   },
+   "abilities": [
+    "Arcane Missiles"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    13
+   ],
+   "text": "Arcane Missiles base damage increased by 13%.",
+   "h": "4b7ec77337e6"
+  },
+  {
+   "path": [
+    "Classes",
+    "Mage"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "mage"
+   },
+   "abilities": [
+    "Arcane Blast"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    14
+   ],
+   "text": "Arcane Blast base damage increased by 14%.",
+   "h": "1256c220ee73"
+  },
+  {
+   "path": [
+    "Classes",
+    "Mage"
+   ],
+   "subject": {
+    "type": "class",
+    "id": "mage"
+   },
+   "abilities": [
+    "Arcane Wrath"
+   ],
+   "kind": "changed",
+   "pairs": [],
+   "nums": [
+    19
+   ],
+   "text": "Arcane Wrath base damage increased by 19%.",
+   "h": "46da53474463"
+  },
+  {
+   "path": [
+    "Classes"
+   ],
+   "subject": {
+    "type": "general"
+   },
+   "abilities": [
+    "We"
+   ],
+   "kind": "note",
+   "pairs": [],
+   "nums": [],
+   "text": "We will continue to monitor class performance, and we expect to make additional class changes in January, based on what we see after this adjustment.",
+   "h": "d726d0a3f774"
+  }
+ ],
+ "new_lines": [
+  "74fdf2b201cc",
+  "16e028b526a4",
+  "1b08a66e01a8",
+  "a73b988b54ee",
+  "4b7ec77337e6",
+  "1256c220ee73",
+  "46da53474463",
+  "d726d0a3f774"
+ ],
+ "gone_lines": [],
+ "outdated": [],
+ "to_check": [
+  "classes/mage/",
+  "guides/builds-mage/",
+  "guides/dungeons/alcaz-prison/",
+  "guides/dungeons/blackmaw-hold/",
+  "guides/dungeons/hall-of-thanes/",
+  "guides/leveling-mage/",
+  "guides/spec-mage-arcane/",
+  "guides/spec-mage-fire/",
+  "guides/tier-list/"
+ ],
+ "check": [
+  {
+   "subject": {
+    "type": "class",
+    "id": "mage"
+   },
+   "ability": "Pyroblast",
+   "kind": "changed",
+   "pairs": [],
+   "h": "74fdf2b201cc",
+   "findings": [
+    {
+     "page": "classes/mage/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Pyroblast"
+    },
+    {
+     "page": "guides/builds-mage/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Pyroblast"
+    },
+    {
+     "page": "guides/spec-mage-fire/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Pyroblast"
+    }
+   ],
+   "sources": [
+    "content/spec_builds.py:451",
+    "content/spec_builds.py:452",
+    "content/spec_builds.py:458",
+    "i18n/en.txt:838",
+    "content/talents/mage.json:349"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "mage"
+   },
+   "ability": "Fire Blast",
+   "kind": "changed",
+   "pairs": [],
+   "h": "16e028b526a4",
+   "findings": [
+    {
+     "page": "classes/mage/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Fire Blast after a kill"
+    },
+    {
+     "page": "guides/builds-mage/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Fire Blast: the stacks drop and the mana drain stops"
+    },
+    {
+     "page": "guides/leveling-mage/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Fire Blast, Comprehension Food, an instant strike, reading scrolls"
+    },
+    {
+     "page": "guides/spec-mage-arcane/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Fire Blast: the stacks drop and the mana drain stops"
+    },
+    {
+     "page": "guides/spec-mage-fire/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Fire Blast and Scorch cut the cast time of your next Pyroblast, up to three stacks"
+    }
+   ],
+   "sources": [
+    "content/class_guides.py:973",
+    "content/spec_builds.py:442",
+    "content/spec_builds.py:451",
+    "content/spec_builds.py:452",
+    "content/spec_builds.py:519",
+    "i18n/en.txt:839"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "mage"
+   },
+   "ability": "Fireball",
+   "kind": "changed",
+   "pairs": [],
+   "h": "1b08a66e01a8",
+   "findings": [
+    {
+     "page": "guides/builds-mage/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Fireball, Fire Blast and Scorch cut the cast time of your next Pyroblast, up to three stacks"
+    },
+    {
+     "page": "guides/dungeons/alcaz-prison/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Fireball on the tank cannot be interrupted, Flamestrike burns an area around her, and she stands in it"
+    },
+    {
+     "page": "guides/dungeons/blackmaw-hold/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Fireball, which can be interrupted (Method)"
+    },
+    {
+     "page": "guides/dungeons/hall-of-thanes/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Fireball and the summoning of a fire elemental"
+    },
+    {
+     "page": "guides/leveling-mage/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Fireball, Frost Armor, Arcane Intellect Damage until level 4, armor, a buff"
+    },
+    {
+     "page": "guides/spec-mage-fire/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Fireball, Fire Blast and Scorch cut the cast time of your next Pyroblast, up to three stacks"
+    }
+   ],
+   "sources": [
+    "content/spec_builds.py:451",
+    "content/spec_builds.py:452",
+    "content/spec_builds.py:455",
+    "content/dungeon_pages.py:121",
+    "content/dungeon_pages.py:122",
+    "content/dungeon_pages.py:123",
+    "content/dungeon_pages.py:1518",
+    "content/dungeon_pages.py:1519",
+    "content/dungeon_pages.py:1520",
+    "content/dungeon_pages.py:1683",
+    "content/dungeon_pages.py:1684",
+    "content/dungeon_pages.py:1685"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "mage"
+   },
+   "ability": "Scorch",
+   "kind": "changed",
+   "pairs": [],
+   "h": "a73b988b54ee",
+   "findings": [
+    {
+     "page": "guides/builds-mage/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Scorch cut the cast time of your next Pyroblast, up to three stacks"
+    },
+    {
+     "page": "guides/spec-mage-fire/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Scorch cut the cast time of your next Pyroblast, up to three stacks"
+    }
+   ],
+   "sources": [
+    "content/spec_builds.py:451",
+    "content/spec_builds.py:452"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "mage"
+   },
+   "ability": "Arcane Missiles",
+   "kind": "changed",
+   "pairs": [],
+   "h": "4b7ec77337e6",
+   "findings": [
+    {
+     "page": "guides/builds-mage/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Arcane Missiles are faster and free"
+    },
+    {
+     "page": "guides/leveling-mage/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Arcane Missiles Control of a dangerous enemy"
+    },
+    {
+     "page": "guides/spec-mage-arcane/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Arcane Missiles are faster and free"
+    }
+   ],
+   "sources": [
+    "content/spec_builds.py:424",
+    "content/spec_builds.py:425",
+    "content/spec_builds.py:440"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "mage"
+   },
+   "ability": "Arcane Blast",
+   "kind": "changed",
+   "pairs": [],
+   "h": "1256c220ee73",
+   "findings": [
+    {
+     "page": "classes/mage/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Arcane Blast"
+    },
+    {
+     "page": "guides/builds-mage/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Arcane Blast and procs"
+    },
+    {
+     "page": "guides/leveling-mage/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Arcane Blast"
+    },
+    {
+     "page": "guides/spec-mage-arcane/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Arcane Blast and procs"
+    },
+    {
+     "page": "guides/tier-list/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Arcane Blast was reworked on Oct 15. —"
+    }
+   ],
+   "sources": [
+    "content/class_guides.py:1011",
+    "content/spec_builds.py:424",
+    "content/spec_builds.py:425",
+    "content/spec_builds.py:428",
+    "content/spec_builds.py:518",
+    "i18n/en.txt:202",
+    "i18n/en.txt:830",
+    "i18n/en.txt:831",
+    "i18n/en.txt:847",
+    "content/talents/mage.json:124"
+   ]
+  },
+  {
+   "subject": {
+    "type": "class",
+    "id": "mage"
+   },
+   "ability": "Arcane Wrath",
+   "kind": "changed",
+   "pairs": [],
+   "h": "46da53474463",
+   "findings": [
+    {
+     "page": "guides/builds-mage/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Arcane Wrath are talents that Classic did not have"
+    },
+    {
+     "page": "guides/spec-mage-arcane/",
+     "status": "check",
+     "why": "mentioned, the post changes it",
+     "seen": "Arcane Wrath are talents that Classic did not have"
+    }
+   ],
+   "sources": [
+    "content/spec_builds.py:446",
+    "content/talents/mage.json:175"
+   ]
+  }
+ ],
+ "detected_at": "2026-12-21T19:01:10Z"
+}

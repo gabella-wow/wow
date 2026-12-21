@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-21T18:51:01Z",
+ "last_run": "2026-12-21T19:01:08Z",
  "posts": {
   "art-24301455": {
    "checked": "2026-10-29T20:21:03Z",
@@ -1597,7 +1597,7 @@
    "version": null
   },
   "art-24319213": {
-   "checked": "2026-12-21T18:51:01Z",
+   "checked": "2026-12-21T19:01:08Z",
    "lines": [
     "ac279870c3c9",
     "780c021bf292",
@@ -5490,7 +5490,7 @@
    "version": 1
   },
   "eu-652370-1": {
-   "checked": "2026-12-21T17:51:02Z",
+   "checked": "2026-12-21T19:01:08Z",
    "lines": [],
    "seen": "2026-12-19T01:31:03Z",
    "sha": "013736b8acd2d3a6a8300a761d7cf27ed9ff33035b0464eb3361f8c4c63570e1",
@@ -5498,6 +5498,25 @@
    "updated_at": "2026-12-19T01:26:38.588Z",
    "url": "https://eu.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/652370/1",
    "version": 1
+  },
+  "eu-653109-1": {
+   "checked": "2026-12-21T19:01:08Z",
+   "lines": [
+    "74fdf2b201cc",
+    "16e028b526a4",
+    "1b08a66e01a8",
+    "a73b988b54ee",
+    "4b7ec77337e6",
+    "1256c220ee73",
+    "46da53474463",
+    "d726d0a3f774"
+   ],
+   "seen": "2026-12-21T19:01:08Z",
+   "sha": "8881433b4d506738c53cb88943320aa190bcfe5ece52c70dae0c528284def5f4",
+   "title": "Mage Tuning Incoming - 23 December",
+   "updated_at": "2026-12-21T19:00:21.704Z",
+   "url": "https://eu.forums.blizzard.com/en/wow/t/mage-tuning-incoming-23-december/653109/1",
+   "version": 2
   },
   "us-2352595-1": {
    "checked": "2026-10-29T06:20:58Z",
@@ -9675,7 +9694,7 @@
    "version": 1
   },
   "us-2455660-1": {
-   "checked": "2026-12-21T18:51:01Z",
+   "checked": "2026-12-21T19:01:08Z",
    "lines": [],
    "seen": "2026-12-19T01:31:03Z",
    "sha": "013736b8acd2d3a6a8300a761d7cf27ed9ff33035b0464eb3361f8c4c63570e1",
@@ -9683,6 +9702,25 @@
    "updated_at": "2026-12-19T01:26:25.028Z",
    "url": "https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660/1",
    "version": 1
+  },
+  "us-2457893-1": {
+   "checked": "2026-12-21T19:01:08Z",
+   "lines": [
+    "74fdf2b201cc",
+    "16e028b526a4",
+    "1b08a66e01a8",
+    "a73b988b54ee",
+    "4b7ec77337e6",
+    "1256c220ee73",
+    "46da53474463",
+    "d726d0a3f774"
+   ],
+   "seen": "2026-12-21T19:01:08Z",
+   "sha": "b4ed9dde53c6f6f5220c13de8fac7e997e2fcf707f8b6b9fa12a376854ef8082",
+   "title": "Mage Tuning Incoming - December 22",
+   "updated_at": "2026-12-21T18:59:58.445Z",
+   "url": "https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893/1",
+   "version": 2
   }
  },
  "published": {
@@ -9750,9 +9788,10 @@
   "us-2447823-1": "b2882be6",
   "us-2447984-1": "f71f15c2",
   "us-2452302-1": "88c456c9",
-  "us-2455660-1": "013736b8"
+  "us-2455660-1": "013736b8",
+  "us-2457893-1": "b4ed9dde"
  },
- "requests": 15,
+ "requests": 19,
  "sources": {
   "articles:24301455": {
    "fails": 0,
@@ -9898,7 +9937,7 @@
    "err": "HTTPError: HTTP Error 502: Bad Gateway",
    "err_at": "2026-12-20T08:11:12Z",
    "fails": 0,
-   "ok": "2026-12-21T18:51:01Z"
+   "ok": "2026-12-21T19:01:08Z"
   },
   "articles:24320506": {
    "fails": 0,
@@ -9908,31 +9947,31 @@
    "err": "HTTPError: HTTP Error 403: Forbidden",
    "err_at": "2026-12-19T08:10:58Z",
    "fails": 0,
-   "ok": "2026-12-21T18:51:00Z"
+   "ok": "2026-12-21T19:01:08Z"
   },
   "eu:c/wow-forever-beta-discussion/362": {
    "err": "HTTPError: HTTP Error 404: Not Found",
-   "err_at": "2026-12-21T18:50:58Z",
-   "fails": 1003,
+   "err_at": "2026-12-21T19:01:02Z",
+   "fails": 1004,
    "ok": "2026-12-14T23:50:56Z"
   },
   "eu:c/wow-forever-beta-discussion/362/new": {
    "err": "HTTPError: HTTP Error 404: Not Found",
-   "err_at": "2026-12-21T18:50:59Z",
-   "fails": 1003,
+   "err_at": "2026-12-21T19:01:02Z",
+   "fails": 1004,
    "ok": "2026-12-14T23:50:58Z"
   },
   "eu:c/wow-forever/359": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-21T13:30:54Z",
    "fails": 0,
-   "ok": "2026-12-21T18:50:57Z"
+   "ok": "2026-12-21T19:01:00Z"
   },
   "eu:c/wow-forever/359/new": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-21T13:30:56Z",
    "fails": 0,
-   "ok": "2026-12-21T18:50:58Z"
+   "ok": "2026-12-21T19:01:01Z"
   },
   "eu:t/628701": {
    "fails": 0,
@@ -9988,8 +10027,8 @@
   },
   "eu:t/631316": {
    "err": "HTTPError: HTTP Error 404: Not Found",
-   "err_at": "2026-12-21T18:51:00Z",
-   "fails": 1003,
+   "err_at": "2026-12-21T19:01:03Z",
+   "fails": 1004,
    "ok": "2026-12-14T23:50:59Z"
   },
   "eu:t/631603": {
@@ -12142,11 +12181,11 @@
   },
   "eu:t/652370": {
    "fails": 0,
-   "ok": "2026-12-21T17:51:00Z"
+   "ok": "2026-12-21T19:01:05Z"
   },
   "eu:t/652370/posts": {
    "fails": 0,
-   "ok": "2026-12-21T17:51:01Z"
+   "ok": "2026-12-21T19:01:06Z"
   },
   "eu:t/652637": {
    "fails": 0,
@@ -12172,29 +12211,33 @@
    "fails": 0,
    "ok": "2026-12-21T13:20:59Z"
   },
+  "eu:t/653109": {
+   "fails": 0,
+   "ok": "2026-12-21T19:01:04Z"
+  },
   "us:c/wow-forever-beta-discussion/349": {
    "err": "HTTPError: HTTP Error 404: Not Found",
-   "err_at": "2026-12-21T18:50:52Z",
-   "fails": 1038,
+   "err_at": "2026-12-21T19:00:55Z",
+   "fails": 1039,
    "ok": "2026-12-14T18:00:48Z"
   },
   "us:c/wow-forever-beta-discussion/349/new": {
    "err": "HTTPError: HTTP Error 404: Not Found",
-   "err_at": "2026-12-21T18:50:53Z",
-   "fails": 1038,
+   "err_at": "2026-12-21T19:00:56Z",
+   "fails": 1039,
    "ok": "2026-12-14T18:00:49Z"
   },
   "us:c/wow-forever/346": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-09T08:41:00Z",
    "fails": 0,
-   "ok": "2026-12-21T18:50:51Z"
+   "ok": "2026-12-21T19:00:54Z"
   },
   "us:c/wow-forever/346/new": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-17T07:30:49Z",
    "fails": 0,
-   "ok": "2026-12-21T18:50:52Z"
+   "ok": "2026-12-21T19:00:55Z"
   },
   "us:t/2352595": {
    "fails": 0,
@@ -12258,8 +12301,8 @@
   },
   "us:t/2360696": {
    "err": "HTTPError: HTTP Error 404: Not Found",
-   "err_at": "2026-12-21T18:50:54Z",
-   "fails": 1038,
+   "err_at": "2026-12-21T19:00:56Z",
+   "fails": 1039,
    "ok": "2026-12-14T18:00:50Z"
   },
   "us:t/2361993": {
@@ -12330,7 +12373,7 @@
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-14T19:00:55Z",
    "fails": 0,
-   "ok": "2026-12-21T18:50:54Z"
+   "ok": "2026-12-21T19:00:57Z"
   },
   "us:t/2381433": {
    "fails": 0,
@@ -13836,11 +13879,11 @@
   },
   "us:t/2455660": {
    "fails": 0,
-   "ok": "2026-12-21T18:50:55Z"
+   "ok": "2026-12-21T19:00:58Z"
   },
   "us:t/2455660/posts": {
    "fails": 0,
-   "ok": "2026-12-21T18:50:56Z"
+   "ok": "2026-12-21T19:00:59Z"
   },
   "us:t/2455975": {
    "fails": 0,
@@ -13861,6 +13904,10 @@
   "us:t/2457832/posts": {
    "fails": 0,
    "ok": "2026-12-21T18:10:58Z"
+  },
+  "us:t/2457893": {
+   "fails": 0,
+   "ok": "2026-12-21T19:00:58Z"
   }
  },
  "topics": {
@@ -14314,13 +14361,14 @@
   "eu-652174": "2026-12-19T05:33:09.412Z|6",
   "eu-652212": "2026-12-19T11:48:02.755Z|10",
   "eu-652240": "2026-12-18T16:00:09.561Z|7",
-  "eu-652370": "2026-12-21T17:47:33.328Z|321",
+  "eu-652370": "2026-12-21T18:56:37.874Z|322",
   "eu-652637": "2026-12-21T05:22:40.385Z|9",
   "eu-652684": "2026-12-20T20:23:16.054Z|2",
   "eu-652732": "2026-12-20T20:37:19.550Z|2",
   "eu-652738": "2026-12-20T20:37:57.226Z|2",
   "eu-652988": "2026-12-21T11:36:44.579Z|2",
   "eu-653036": "2026-12-21T13:20:32.191Z|3",
+  "eu-653109": "2026-12-21T18:58:36.492Z|3",
   "us-2352595": "2026-10-29T06:19:20.777Z|92",
   "us-2352687": "2026-10-08T21:38:40.335Z|7",
   "us-2354050": "2026-11-02T18:17:46.443Z|730",
@@ -14575,9 +14623,10 @@
   "us-2454146": "2026-12-17T19:58:05.275Z|45",
   "us-2454732": "2026-12-18T18:30:23.556Z|8",
   "us-2455145": "2026-12-19T19:25:55.761Z|82",
-  "us-2455660": "2026-12-21T18:44:36.015Z|698",
+  "us-2455660": "2026-12-21T18:52:54.431Z|700",
   "us-2455975": "2026-12-19T14:41:32.748Z|3",
   "us-2456932": "2026-12-20T20:11:00.958Z|48",
-  "us-2457832": "2026-12-21T18:03:06.793Z|34"
+  "us-2457832": "2026-12-21T18:03:06.793Z|34",
+  "us-2457893": "2026-12-21T19:00:44.940Z|19"
  }
 }
