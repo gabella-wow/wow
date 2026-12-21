@@ -1,5 +1,90 @@
 [
  {
+  "id": "us-2457893-1",
+  "sha": "b4ed9dde",
+  "date": "2026-12-21",
+  "at": "2026-12-21T18:54:02Z",
+  "url": "https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893/1",
+  "kind": "post",
+  "beta": false,
+  "title_en": "Mage Tuning Incoming - December 22",
+  "n": 7,
+  "t": {
+   "ru": {
+    "h": "Mage Tuning Incoming - December 22",
+    "en": 1,
+    "src": "Blizzard, на английском",
+    "sum": [],
+    "site": "https://gabella.site/wow/guides/news/",
+    "site_t": "Подробнее на сайте"
+   },
+   "en": {
+    "h": "Mage Tuning Incoming - December 22",
+    "en": 1,
+    "src": "Blizzard",
+    "sum": [],
+    "site": "https://gabella.site/wow/en/guides/news/",
+    "site_t": "More on the site"
+   },
+   "uk": {
+    "h": "Mage Tuning Incoming - December 22",
+    "en": 1,
+    "src": "Blizzard, англійською",
+    "sum": [],
+    "site": "https://gabella.site/wow/uk/guides/news/",
+    "site_t": "Детальніше на сайті"
+   },
+   "de": {
+    "h": "Mage Tuning Incoming - December 22",
+    "en": 1,
+    "src": "Blizzard, auf Englisch",
+    "sum": [],
+    "site": "https://gabella.site/wow/de/guides/news/",
+    "site_t": "Mehr auf der Seite"
+   },
+   "fr": {
+    "h": "Mage Tuning Incoming - December 22",
+    "en": 1,
+    "src": "Blizzard, en anglais",
+    "sum": [],
+    "site": "https://gabella.site/wow/fr/guides/news/",
+    "site_t": "Plus sur le site"
+   },
+   "es": {
+    "h": "Mage Tuning Incoming - December 22",
+    "en": 1,
+    "src": "Blizzard, en inglés",
+    "sum": [],
+    "site": "https://gabella.site/wow/es/guides/news/",
+    "site_t": "Más en la web"
+   },
+   "pt": {
+    "h": "Mage Tuning Incoming - December 22",
+    "en": 1,
+    "src": "Blizzard, em inglês",
+    "sum": [],
+    "site": "https://gabella.site/wow/pt/guides/news/",
+    "site_t": "Mais no site"
+   },
+   "it": {
+    "h": "Mage Tuning Incoming - December 22",
+    "en": 1,
+    "src": "Blizzard, in inglese",
+    "sum": [],
+    "site": "https://gabella.site/wow/it/guides/news/",
+    "site_t": "Di più sul sito"
+   },
+   "pl": {
+    "h": "Mage Tuning Incoming - December 22",
+    "en": 1,
+    "src": "Blizzard, po angielsku",
+    "sum": [],
+    "site": "https://gabella.site/wow/pl/guides/news/",
+    "site_t": "Więcej na stronie"
+   }
+  }
+ },
+ {
   "id": "us-2455660-1",
   "sha": "013736b8",
   "date": "2026-12-19",
@@ -3923,91 +4008,6 @@
    },
    "pl": {
     "h": "Lost Training Purchase Refunds - November 13",
-    "en": 1,
-    "src": "Blizzard, po angielsku",
-    "sum": [],
-    "site": "https://gabella.site/wow/pl/guides/news/",
-    "site_t": "Więcej na stronie"
-   }
-  }
- },
- {
-  "id": "art-24315205",
-  "sha": "120d1ff3",
-  "date": "2026-11-13",
-  "at": "2026-11-13T18:01:00Z",
-  "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315205/wow-weekly-highlights-the-wow-forever-podcast-a-new-short-story-this-weeks-videos-and-more",
-  "kind": "article",
-  "beta": false,
-  "title_en": "WoW Weekly Highlights the WoW: Forever Podcast, a New Short Story, This Week’s Videos, and More!",
-  "n": 1,
-  "t": {
-   "ru": {
-    "h": "WoW Weekly Highlights the WoW: Forever Podcast, a New Short Story, This Week’s Videos, and More!",
-    "en": 1,
-    "src": "Blizzard, на английском",
-    "sum": [],
-    "site": "https://gabella.site/wow/guides/news/",
-    "site_t": "Подробнее на сайте"
-   },
-   "en": {
-    "h": "WoW Weekly Highlights the WoW: Forever Podcast, a New Short Story, This Week’s Videos, and More!",
-    "en": 1,
-    "src": "Blizzard",
-    "sum": [],
-    "site": "https://gabella.site/wow/en/guides/news/",
-    "site_t": "More on the site"
-   },
-   "uk": {
-    "h": "WoW Weekly Highlights the WoW: Forever Podcast, a New Short Story, This Week’s Videos, and More!",
-    "en": 1,
-    "src": "Blizzard, англійською",
-    "sum": [],
-    "site": "https://gabella.site/wow/uk/guides/news/",
-    "site_t": "Детальніше на сайті"
-   },
-   "de": {
-    "h": "WoW Weekly Highlights the WoW: Forever Podcast, a New Short Story, This Week’s Videos, and More!",
-    "en": 1,
-    "src": "Blizzard, auf Englisch",
-    "sum": [],
-    "site": "https://gabella.site/wow/de/guides/news/",
-    "site_t": "Mehr auf der Seite"
-   },
-   "fr": {
-    "h": "WoW Weekly Highlights the WoW: Forever Podcast, a New Short Story, This Week’s Videos, and More!",
-    "en": 1,
-    "src": "Blizzard, en anglais",
-    "sum": [],
-    "site": "https://gabella.site/wow/fr/guides/news/",
-    "site_t": "Plus sur le site"
-   },
-   "es": {
-    "h": "WoW Weekly Highlights the WoW: Forever Podcast, a New Short Story, This Week’s Videos, and More!",
-    "en": 1,
-    "src": "Blizzard, en inglés",
-    "sum": [],
-    "site": "https://gabella.site/wow/es/guides/news/",
-    "site_t": "Más en la web"
-   },
-   "pt": {
-    "h": "WoW Weekly Highlights the WoW: Forever Podcast, a New Short Story, This Week’s Videos, and More!",
-    "en": 1,
-    "src": "Blizzard, em inglês",
-    "sum": [],
-    "site": "https://gabella.site/wow/pt/guides/news/",
-    "site_t": "Mais no site"
-   },
-   "it": {
-    "h": "WoW Weekly Highlights the WoW: Forever Podcast, a New Short Story, This Week’s Videos, and More!",
-    "en": 1,
-    "src": "Blizzard, in inglese",
-    "sum": [],
-    "site": "https://gabella.site/wow/it/guides/news/",
-    "site_t": "Di più sul sito"
-   },
-   "pl": {
-    "h": "WoW Weekly Highlights the WoW: Forever Podcast, a New Short Story, This Week’s Videos, and More!",
     "en": 1,
     "src": "Blizzard, po angielsku",
     "sum": [],
