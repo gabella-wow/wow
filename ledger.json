@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-22T15:01:04Z",
+ "last_run": "2026-12-22T15:11:04Z",
  "posts": {
   "art-24301455": {
    "checked": "2026-10-29T20:21:03Z",
@@ -1597,7 +1597,7 @@
    "version": null
   },
   "art-24319213": {
-   "checked": "2026-12-22T15:01:04Z",
+   "checked": "2026-12-22T15:11:04Z",
    "lines": [
     "ac279870c3c9",
     "780c021bf292",
@@ -9704,7 +9704,7 @@
    "version": 1
   },
   "us-2457893-1": {
-   "checked": "2026-12-22T15:01:04Z",
+   "checked": "2026-12-22T15:11:04Z",
    "lines": [
     "74fdf2b201cc",
     "16e028b526a4",
@@ -9937,7 +9937,7 @@
    "err": "HTTPError: HTTP Error 502: Bad Gateway",
    "err_at": "2026-12-20T08:11:12Z",
    "fails": 0,
-   "ok": "2026-12-22T15:01:04Z"
+   "ok": "2026-12-22T15:11:04Z"
   },
   "articles:24320506": {
    "fails": 0,
@@ -9947,31 +9947,31 @@
    "err": "HTTPError: HTTP Error 403: Forbidden",
    "err_at": "2026-12-19T08:10:58Z",
    "fails": 0,
-   "ok": "2026-12-22T15:01:03Z"
+   "ok": "2026-12-22T15:11:04Z"
   },
   "eu:c/wow-forever-beta-discussion/362": {
    "err": "HTTPError: HTTP Error 404: Not Found",
-   "err_at": "2026-12-22T15:01:01Z",
-   "fails": 1127,
+   "err_at": "2026-12-22T15:11:02Z",
+   "fails": 1128,
    "ok": "2026-12-14T23:50:56Z"
   },
   "eu:c/wow-forever-beta-discussion/362/new": {
    "err": "HTTPError: HTTP Error 404: Not Found",
-   "err_at": "2026-12-22T15:01:01Z",
-   "fails": 1127,
+   "err_at": "2026-12-22T15:11:02Z",
+   "fails": 1128,
    "ok": "2026-12-14T23:50:58Z"
   },
   "eu:c/wow-forever/359": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-21T13:30:54Z",
    "fails": 0,
-   "ok": "2026-12-22T15:00:59Z"
+   "ok": "2026-12-22T15:11:00Z"
   },
   "eu:c/wow-forever/359/new": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-21T13:30:56Z",
    "fails": 0,
-   "ok": "2026-12-22T15:01:00Z"
+   "ok": "2026-12-22T15:11:01Z"
   },
   "eu:t/628701": {
    "fails": 0,
@@ -10027,8 +10027,8 @@
   },
   "eu:t/631316": {
    "err": "HTTPError: HTTP Error 404: Not Found",
-   "err_at": "2026-12-22T15:01:02Z",
-   "fails": 1127,
+   "err_at": "2026-12-22T15:11:03Z",
+   "fails": 1128,
    "ok": "2026-12-14T23:50:59Z"
   },
   "eu:t/631603": {
@@ -12241,27 +12241,27 @@
   },
   "us:c/wow-forever-beta-discussion/349": {
    "err": "HTTPError: HTTP Error 404: Not Found",
-   "err_at": "2026-12-22T15:00:53Z",
-   "fails": 1162,
+   "err_at": "2026-12-22T15:10:54Z",
+   "fails": 1163,
    "ok": "2026-12-14T18:00:48Z"
   },
   "us:c/wow-forever-beta-discussion/349/new": {
    "err": "HTTPError: HTTP Error 404: Not Found",
-   "err_at": "2026-12-22T15:00:54Z",
-   "fails": 1162,
+   "err_at": "2026-12-22T15:10:55Z",
+   "fails": 1163,
    "ok": "2026-12-14T18:00:49Z"
   },
   "us:c/wow-forever/346": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-09T08:41:00Z",
    "fails": 0,
-   "ok": "2026-12-22T15:00:52Z"
+   "ok": "2026-12-22T15:10:53Z"
   },
   "us:c/wow-forever/346/new": {
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-17T07:30:49Z",
    "fails": 0,
-   "ok": "2026-12-22T15:00:53Z"
+   "ok": "2026-12-22T15:10:54Z"
   },
   "us:t/2352595": {
    "fails": 0,
@@ -12325,8 +12325,8 @@
   },
   "us:t/2360696": {
    "err": "HTTPError: HTTP Error 404: Not Found",
-   "err_at": "2026-12-22T15:00:54Z",
-   "fails": 1162,
+   "err_at": "2026-12-22T15:10:55Z",
+   "fails": 1163,
    "ok": "2026-12-14T18:00:50Z"
   },
   "us:t/2361993": {
@@ -12397,7 +12397,7 @@
    "err": "HTTPError: HTTP Error 503: Service Unavailable",
    "err_at": "2026-12-14T19:00:55Z",
    "fails": 0,
-   "ok": "2026-12-22T15:00:55Z"
+   "ok": "2026-12-22T15:10:56Z"
   },
   "us:t/2381433": {
    "fails": 0,
@@ -13931,19 +13931,19 @@
   },
   "us:t/2457893": {
    "fails": 0,
-   "ok": "2026-12-22T15:00:57Z"
+   "ok": "2026-12-22T15:10:58Z"
   },
   "us:t/2457893/posts": {
    "fails": 0,
-   "ok": "2026-12-22T15:00:58Z"
+   "ok": "2026-12-22T15:10:59Z"
   },
   "us:t/2457954": {
    "fails": 0,
-   "ok": "2026-12-22T15:00:56Z"
+   "ok": "2026-12-22T15:10:57Z"
   },
   "us:t/2457954/posts": {
    "fails": 0,
-   "ok": "2026-12-22T15:00:56Z"
+   "ok": "2026-12-22T15:10:57Z"
   }
  },
  "topics": {
@@ -14668,7 +14668,7 @@
   "us-2455975": "2026-12-19T14:41:32.748Z|3",
   "us-2456932": "2026-12-20T20:11:00.958Z|48",
   "us-2457832": "2026-12-21T20:17:36.063Z|76",
-  "us-2457893": "2026-12-22T14:57:42.026Z|630",
-  "us-2457954": "2026-12-22T15:00:39.409Z|272"
+  "us-2457893": "2026-12-22T15:09:07.940Z|632",
+  "us-2457954": "2026-12-22T15:10:23.499Z|278"
  }
 }
