@@ -371,3 +371,4 @@
 {"at": "2026-12-21T19:01:10Z", "event": "new", "key": "us-2457893-1", "sha": "b4ed9dde53c6f6f5", "url": "https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893/1", "twin_of": null, "outdated": 0}
 {"at": "2026-12-21T19:01:10Z", "event": "new", "key": "eu-653109-1", "sha": "8881433b4d506738", "url": "https://eu.forums.blizzard.com/en/wow/t/mage-tuning-incoming-23-december/653109/1", "twin_of": "us-2457893-1", "outdated": 0}
 {"at": "2026-12-28T08:21:02Z", "event": "new", "key": "eu-654087-22", "sha": "8070b954516a48fc", "url": "https://eu.forums.blizzard.com/en/wow/t/false-bans/654087/22", "twin_of": null, "outdated": 0}
+{"at": "2026-12-30T10:01:02Z", "event": "new", "key": "eu-654630-33", "sha": "749e1aa394ba4b46", "url": "https://eu.forums.blizzard.com/en/wow/t/just-got-suspended-for-receiving-mats-from-a-friend/654630/33", "twin_of": null, "outdated": 0}
